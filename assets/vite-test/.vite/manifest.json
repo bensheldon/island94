@@ -6,12 +6,12 @@
     "isDynamicEntry": true
   },
   "../../engines/editor/app/javascript/editor-legacy.js": {
-    "file": "assets/editor-legacy-BIc5yLx7.js",
+    "file": "assets/editor-legacy-B58To7iR.js",
     "name": "engines/editor/app/javascript/editor.js",
     "src": "../../engines/editor/app/javascript/editor-legacy.js",
     "isEntry": true,
     "imports": [
-      "_dist-legacy-CEvILvca.js"
+      "_dist-legacy-COZnWKex.js"
     ],
     "dynamicImports": [
       "../../__vite-optional-peer-dep:@rails/activestorage:@37signals/lexxy-legacy"
@@ -24,25 +24,25 @@
     "isDynamicEntry": true
   },
   "../../vite/legacy-polyfills-legacy": {
-    "file": "assets/polyfills-legacy-Dvf1MhFV.js",
+    "file": "assets/polyfills-legacy-Cm6WbT8K.js",
     "name": "polyfills",
     "src": "../../vite/legacy-polyfills-legacy",
     "isEntry": true
   },
-  "_dist-legacy-CEvILvca.js": {
-    "file": "assets/dist-legacy-CEvILvca.js",
+  "_dist-legacy-COZnWKex.js": {
+    "file": "assets/dist-legacy-COZnWKex.js",
     "name": "dist",
     "dynamicImports": [
       "../../node_modules/@rails/actioncable/src/index-legacy.js"
     ]
   },
   "entrypoints/application-legacy.js": {
-    "file": "assets/application-legacy-C5g4Vrzh.js",
+    "file": "assets/application-legacy-CNzWmSuX.js",
     "name": "entrypoints/application.js",
     "src": "entrypoints/application-legacy.js",
     "isEntry": true,
     "imports": [
-      "_dist-legacy-CEvILvca.js"
+      "_dist-legacy-COZnWKex.js"
     ]
   },
   "../../__vite-optional-peer-dep:@rails/activestorage:@37signals/lexxy": {
@@ -52,21 +52,21 @@
     "isDynamicEntry": true
   },
   "../../engines/editor/app/javascript/editor.js": {
-    "file": "assets/editor-BDtXA72K.js",
+    "file": "assets/editor-BiEmAPuJ.js",
     "name": "engines/editor/app/javascript/editor.js",
     "src": "../../engines/editor/app/javascript/editor.js",
     "isEntry": true,
     "imports": [
-      "_dist-CwA416jF.js"
+      "_dist-CnXreZ_5.js"
     ],
     "dynamicImports": [
       "../../__vite-optional-peer-dep:@rails/activestorage:@37signals/lexxy"
     ],
     "css": [
-      "assets/editor-BfKs_qN2.css"
+      "assets/editor--do-0pvw.css"
     ],
     "assets": [
-      "assets/harper_wasm_bg-BEyNQVrT.wasm"
+      "assets/harper_wasm_bg-BnO2gAsz.wasm"
     ]
   },
   "../../node_modules/@rails/actioncable/src/index.js": {
@@ -76,23 +76,23 @@
     "isDynamicEntry": true
   },
   "../../node_modules/harper.js/dist/harper_wasm_bg.wasm": {
-    "file": "assets/harper_wasm_bg-BEyNQVrT.wasm",
+    "file": "assets/harper_wasm_bg-BnO2gAsz.wasm",
     "src": "../../node_modules/harper.js/dist/harper_wasm_bg.wasm"
   },
-  "_dist-CwA416jF.js": {
-    "file": "assets/dist-CwA416jF.js",
+  "_dist-CnXreZ_5.js": {
+    "file": "assets/dist-CnXreZ_5.js",
     "name": "dist",
     "dynamicImports": [
       "../../node_modules/@rails/actioncable/src/index.js"
     ]
   },
   "entrypoints/application.js": {
-    "file": "assets/application-BUyKokQ-.js",
+    "file": "assets/application-CqyPxXAN.js",
     "name": "entrypoints/application.js",
     "src": "entrypoints/application.js",
     "isEntry": true,
     "imports": [
-      "_dist-CwA416jF.js"
+      "_dist-CnXreZ_5.js"
     ]
   }
 }
