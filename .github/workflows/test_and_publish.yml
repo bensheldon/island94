@@ -42,7 +42,7 @@ jobs:
           name: screenshots
           path: tmp/capybara/
       - name: "Embeddings: Cache model"
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/informers
           key: informers-all-MiniLM-L6-v2-1110a243
