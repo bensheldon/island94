@@ -38,7 +38,7 @@ jobs:
           POST_BODY: ${{ github.event.inputs.post_body }}
         run: bundle exec rake new_post
       - name: "Embeddings: Cache model"
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/informers
           key: informers-all-MiniLM-L6-v2-1110a243
