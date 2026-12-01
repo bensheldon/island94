@@ -5,8 +5,8 @@ version: 2
 multi-ecosystem-groups:
   all-dependencies:
     schedule:
-      interval: "monthly"
-      time: "08:55"
+      interval: "cron"
+      cronjob: "55 8 1 * *"
       timezone: "America/Los_Angeles"
 
 updates:
