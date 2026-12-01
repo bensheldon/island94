@@ -15,7 +15,7 @@ gem "front_matter_parser"
 gem "informers", require: false # on-device embeddings for related content
 gem "kramdown"
 gem "kramdown-parser-gfm"
-gem "metainspector", "~> 5.17" # for fetching bookmarks
+gem "metainspector", "~> 6.0" # for fetching bookmarks
 gem "numo-narray-alt", require: "numo/narray" # vector math for related content
 gem "puma"
 gem "rake"
