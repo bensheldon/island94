@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Island94.org</title>
+  
+
+  <link rel="stylesheet" href="/assets/application-df623bac5932735f2233bc0da4d3c90eabc5f327e595626c76bf47e8ff98405b.css" data-turbo-track="reload" />
+  
+  <script src="/assets/vite/assets/application-u6kkpKc5.js" crossorigin="" type="module"></script>
+
+  <script type="text/javascript">
+    function setTheme() {
+      let theme = localStorage.getItem('theme');
+      if (!["light", "dark"].includes(theme)) {
+        theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-bs-theme', theme);
+    }
+
+    setTheme();
+    document.addEventListener('turbo:load', setTheme);
+  </script>
+
+  <link rel="alternate" type="application/rss+xml" title="Island94.org" href="https://island94.org/feed.xml">
+
+  
+</head>
+<body data-controller="search">
+  <nav class="navbar navbar-expand-lg navbar-light mb-2 flex-column">
+  <div class="container">
+    <a class="navbar-brand" href="/">Island94.org</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="/about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="/archives">Archives</a></li>
+        <li class="nav-item"><a class="nav-link" href="/tags">Tags</a></li>
+        <li class="nav-item"><a class="nav-link" href="/feed.xml">RSS Feed <i class="bi bi-rss-fill"></i></a></li>
+
+        <li class="nav-item py-2 py-lg-1 col-12 col-lg-auto">
+          <div class="vr d-none d-lg-flex h-100 mx-lg-2 text-light-500"></div>
+          <hr class="d-lg-none my-0 text-light-500">
+        </li>
+
+        <li class="nav-item">
+          <button
+            type="button"
+            class="btn btn-link nav-link"
+            data-controller="theme"
+            data-action="theme#toggle">
+            <i class="bi bi-sun-fill theme-toggle-sun" aria-hidden="true"></i>
+            <i class="bi bi-moon-stars-fill theme-toggle-moon" aria-hidden="true"></i>
+            <span class="visually-hidden">Toggle theme</span>
+          </button>
+        </li>
+
+      </ul>
+
+      <form id="search" class="d-flex" action="/search" method="get">
+        <div class="input-group">
+          <input data-search-target="input" data-action="input->search#syncInputs" id="search-box" class="form-control search" role="search" name="q" placeholder="Search" aria-label="Search" results="0" type="text" autocomplete="off">
+          <button type="submit" class="btn btn-outline-secondary">
+            <i class="bi bi-search"></i>
+            <span class="visually-hidden">Search</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <div class="container">
+    <div class="text-muted fst-italic">
+      — Ben Sheldon's personal blog and <a href="/2012/04/a-commonplace-book">commonplace book</a>.
+    </div>
+  </div>
+</nav>
+
+  
+  <article class="post" itemscope itemtype="http://schema.org/BlogPosting">
+  <header class="post-header">
+    <h1 class="post-title" itemprop="name headline">
+      <a class="post-link" href="/bookmarks/2026/12/lizengland-com-blog-the-door-problem">“The Door Problem” – Liz England</a>
+    </h1>
+    <small><a href="https://lizengland.com/blog/the-door-problem/">https://lizengland.com/blog/the-door-problem/</a></small>
+    <p>
+        <time datetime="2026-12-06T15:38:00+00:00" itemprop="datePublished">
+          December 6, 2026
+        </time>
+    </p>
+  </header>
+
+  <div class="post-content" itemprop="articleBody">
+    <p>whom don’t know anything about games.</p>
+
+<p>The Door Problem<br />
+I like to describe my job in terms of “The Door Problem”.</p>
+
+<p>Premise: You are making a game.</p>
+
+<p>Are there doors in your game?<br />
+Can the player open them?<br />
+Can the player open every door in the game?<br />
+Or are some doors for decoration?<br />
+How does the player know the difference?<br />
+Are doors you can open green and ones you can’t red? Is there trash piled up in front of doors you can’t use? Did you just remove the doorknobs and call it a day?<br />
+Can doors be locked and unlocked?<br />
+What tells a player a door is locked and will open, as opposed to a door that they will never open?<br />
+Does a player know how to unlock a door? Do they need a key? To hack a console? To solve a puzzle? To wait until a story moment passes?<br />
+Are there doors that can open but the player can never enter them?<br />
+Where do enemies come from? Do they run in from doors? Do those doors lock afterwards?<br />
+How does the player open a door? Do they just walk up to it and it slides open? Does it swing open? Does the player have to press a button to open it?<br />
+Do doors lock behind the player?<br />
+What happens if there are two players? Does it only lock after both players pass through the door?<br />
+What if the level is REALLY BIG and can’t all exist at the same time? If one player stays behind, the floor might disappear from under them. What do you do?<br />
+Do you stop one player from progressing any further until both are together in the same room?<br />
+Do you teleport the player that stayed behind?<br />
+What size is a door?<br />
+Does it have to be big enough for a player to get through?<br />
+What about co-op players? What if player 1 is standing in the doorway – does that block player 2?<br />
+What about allies following you? How many of them need to get through the door without getting stuck?<br />
+What about enemies? Do mini-bosses that are larger than a person also need to fit through the door?<br />
+It’s a pretty classic design problem. SOMEONE has to solve The Door Problem, and that someone is a designer.</p>
+
+  </div>
+
+    <hr>
+    <h5>Related Bookmarks</h5>
+    <ul>
+        <li><a href="/bookmarks/2018/09/medium-com-mode7games-the-10-secrets-to-indie-game-success-and-why-they-do-not-exist-8d5acdff703d">The 10 Secrets to Indie Game Success (and Why They Do Not Exist)</a></li>
+        <li><a href="/bookmarks/2011/05/feeds-boingboing-net-r-boingboing-ibag-3-l8kussrxxai-gamesave-hackathon-t-html">GameSave: hackathon to design emergency-relief games</a></li>
+        <li><a href="/bookmarks/2011/04/arstechnica-com-gaming-news-2011-04-educational-building-blocks-how-minecraft-is-being-used-in-the-classroom-ars-utm-source-rss-utm-medium-r">Educational building blocks: how Minecraft is used in classrooms</a></li>
+        <li><a href="/bookmarks/2007/08/stronsay-ldc-upenn-edu-myl-facilityfocus-html">The Legend of FacilityFocus: An Underground Guide</a></li>
+        <li><a href="/bookmarks/2010/12/home-comcast-net-jpittman2-pacman-pacmandossier-html">The Pac-Man Dossier</a></li>
+    </ul>
+</article>
+
+
+  <script nomodule="nomodule" src="/assets/vite/assets/polyfills-legacy-zY_85uQ1.js"></script><script nomodule="nomodule">System.import('/assets/vite/assets/application-legacy-pJ6BP9_B.js')</script>
+</body>
+</html>
