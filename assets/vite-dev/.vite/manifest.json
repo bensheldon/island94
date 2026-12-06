@@ -6,7 +6,7 @@
     "isDynamicEntry": true
   },
   "../../engines/editor/app/javascript/editor-legacy.js": {
-    "file": "assets/editor-legacy-CMz80Mzq.js",
+    "file": "assets/editor-legacy-CCoUYII6.js",
     "name": "engines/editor/app/javascript/editor.js",
     "src": "../../engines/editor/app/javascript/editor-legacy.js",
     "isEntry": true,
@@ -52,7 +52,7 @@
     "isDynamicEntry": true
   },
   "../../engines/editor/app/javascript/editor.js": {
-    "file": "assets/editor-C8dBNMcy.js",
+    "file": "assets/editor-EiaNUuVI.js",
     "name": "engines/editor/app/javascript/editor.js",
     "src": "../../engines/editor/app/javascript/editor.js",
     "isEntry": true,
