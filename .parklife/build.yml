@@ -22,7 +22,7 @@ paths:
     etag: W/"66dd544a2530b4dec1feb5a6475050fa"
   "/sitemap.xml":
     build_path: sitemap.xml
-    etag: W/"7dfbb4cd79a207faa77f28896a69970c"
+    etag: W/"22c74725a84b1aec343ce9f3b7fa944b"
   "/robots.txt":
     build_path: robots.txt
     etag: W/"bc3f5f94fa4fb061f9ba0cfdb5c499cf"
@@ -6787,7 +6787,7 @@ paths:
     etag: W/"f77754e8bb43eefa51be5355b31e5a34"
   "/bookmarks/2020/10/jakobgreenfeld-com-gut":
     build_path: bookmarks/2020/10/jakobgreenfeld-com-gut.html
-    etag: W/"9920586d5a0ba220e7cc38b881d5bd09"
+    etag: W/"4640f13ded198e070d9676791aef9eff"
   "/bookmarks/2020/10/thoughtbot-com-blog-beyond-best-intentions":
     build_path: bookmarks/2020/10/thoughtbot-com-blog-beyond-best-intentions.html
     etag: W/"597a76000730e56ba55f6d1f6c537c2c"
