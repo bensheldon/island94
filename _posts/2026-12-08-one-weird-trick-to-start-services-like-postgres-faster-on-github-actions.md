@@ -4,8 +4,8 @@ date: 2026-12-08 09:08 -0800
 published: true
 embedding:
   model: "sentence-transformers/all-MiniLM-L6-v2@1110a243:v3"
-  digest: "92f966c54b388730"
-  vector: "Av/4AAj39QEJAf8I/fsB9Qr69gX2/wAG+/r0+P0DCfwMBAAWA/r1Bgj4/wQM/fn4BAL+/QX6BAL+APsAAPz/+gIBA/YI/wQGAAD1BQH8Au8A+gUH9QgHBAL9BQn7AQsA9wP9/gT+AwUK+f4H/wEN/AgKAw3//AUAEf0A7/0FBQAE9BL9B/b48wQF9wP7APz2/QADAwnq8/8E/f8AAf8ABvf7//MFB//6AAL8Agv6/AAJCgsFA/j2AgUB9Q3//gL/AAb5BAEJ/gb6+QP7CwD1/AYA+gb8/AAC8v78CQED/QAD8QEOCf4EAQYEBwD5AvwF/vwBBggKAAf5BwL5A/gDAv0I/v/5BAABEfj+//sCAvryAwH9AhAF+vv78wMC+/4B/fsG/gX+AgX1APf39vX6APgF/vn4Bv8KDAoD/PkG9QAHBAABAfcECAAABAgD/QX+/vwB+/H//ff2AgUDA/0H//QC/f/+/QsE+v38Afr6/QYD+QYC/AQGBwL4BAb99wH9"
+  digest: "8cfd7e2b3d25b904"
+  vector: "Af/4/wb59QAIAv8I/fwD9Qz69gX3/v8G+fr1+PwDCPwLBP8VAvr2CAn3/gQL/fn4BAL//QX5BgL+APsAAPwA+QEBBPYIAAQG/wD0BQL8Ae8A+gUI9ggHBAX9BAr7AAwB9wP8/QX9BAUK9/4I/wEN/AkKAg7//QYBEP4B8f0GBgAD8xL8Bvb39AMF+QP7Af31//8EAgrr8/8F+wAA//8BBfb8/vIDCP/6/wL7Awv6/f8ICQwGA/b3AgYB9QwA/AEAAQX5AwEI/wX6+gP6DAD1+gX/+gX9/AAC8v38CAEE/gAE8AEOCf8EAQYDBgD6AvwE/v4CBQcJAQf6BwL5AvcDAv0H/v/6BP8DEfj+//oDAvrxBAD8AxAF+vv89QQD+wAB/vsF/wX/AgX1APf39vX6APgF/fn3Bv8MDQkE/PkH9QAGAwABAvgFCAAABQgE/QX///sB/PEA/fj2AwQEAv0GAPUB/P/8/QoD/P77Afv6/QYC+gQC/gUHBwP4BAf+9wL9"
 ---
 
 The TLDR: If you're using a service with a ready-check on GitHub Actions, you might be able to speed up startup by ~10 seconds by choosing a shorter readiness interval.
@@ -32,8 +32,8 @@ You likely have code that looks like this because the `10s` value is [straight o
 
 As explained in [this `actions/runner` comment](https://github.com/actions/runner/issues/496#issuecomment-634735909) and [this one](https://github.com/actions/runner/issues/496#issuecomment-649957114), there's two different healthchecks happening in a GitHub Action:
 
-> * Docker's built in health check system
-> * The runner polling the docker container health via the `docker inspect` command
+> * Docker's built in health check system [which you can configure as `options`]
+> * The runner polling the docker container health via the `docker inspect` command [which you can't configure]
 
 The runner service performs an incremental backoff at intervals of approximately 2, 4, 8, 16, 32 seconds. This means that the check-in points are:
 
