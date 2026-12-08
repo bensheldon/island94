@@ -85,6 +85,65 @@
 <article class="post" itemscope itemtype="http://schema.org/BlogPosting">
   <header class="post-header">
     <h1 class="post-title" itemprop="name headline">
+      <a class="post-link" href="/2026/12/one-weird-trick-to-start-services-like-postgres-faster-on-github-actions"><p>One weird trick to start services like Postgres faster on GitHub Actions</p>
+</a>
+    </h1>
+    <p class="post-meta text-muted">
+        <time datetime="2026-12-08T17:08:00Z" itemprop="datePublished">December 8, 2026</time>
+
+    </p>
+  </header>
+
+  <div class="post-content" itemprop="articleBody">
+    <p>The TLDR: If you’re using a service with a ready-check on GitHub Actions, you might be able to speed up startup by ~10 seconds by choosing a shorter readiness interval.</p>
+
+<p>…because the GitHub Actions platform has a separate and unconfigurable readiness-check with an aggressive incremental backoff formula that will almost certainly overshoot your service’s actual readiness.</p>
+
+<p>The change, using Postgres as an example, looks like this, changing the health interval from 10 seconds to 1 second:</p>
+
+<div class="language-diff highlighter-rouge"><div class="highlight"><pre class="highlight"><code>  services:
+    postgres:
+      image: postgres:18
+      options: &gt;-
+        --health-cmd pg_isready
+<span class="gd">-       --health-interval 10s
+</span><span class="gi">+       --health-interval 1s
+</span>        --health-timeout 5s
+        --health-retries 5
+</code></pre></div></div>
+
+<p>You likely have code that looks like this because the <code>10s</code> value is <a href="https://github.com/github/docs/pull/43243">straight out of the GitHub Actions documentation and I have suggested to change it</a>.</p>
+
+<h3 id="getting-into-the-details">Getting into the details</h3>
+
+<p>As explained in <a href="https://github.com/actions/runner/issues/496#issuecomment-634735909">this <code>actions/runner</code> comment</a> and <a href="https://github.com/actions/runner/issues/496#issuecomment-649957114">this one</a>, there’s two different healthchecks happening in a GitHub Action:</p>
+
+<blockquote>
+  <ul>
+    <li>Docker’s built in health check system [which you can configure as <code>options</code>]</li>
+    <li>The runner polling the docker container health via the <code>docker inspect</code> command [which you can’t configure]</li>
+  </ul>
+</blockquote>
+
+<p>The runner service performs an incremental backoff at intervals of approximately 2, 4, 8, 16, 32 seconds. This means that the check-in points are:</p>
+
+<ol>
+  <li>+2 seconds</li>
+  <li>+6 seconds (2 + 4 seconds)</li>
+  <li>+14 seconds (2 + 4 + 8 seconds)</li>
+  <li>+30 seconds (2 + 4 + 8 + 16 seconds)</li>
+  <li>+62 seconds (2 + 4 + 8 + 16 + 32 seconds)</li>
+  <li>+94 seconds (2 + 4 + 8 + 16 + 32 + 32 seconds)</li>
+  <li>… and so forth at +32 every interval</li>
+</ol>
+
+<p>So that means if you use a 10 second readiness interval on your docker health check, the GitHub Actions runner won’t see that it’s ready until +14 seconds. Which might be unnecessarily long depending on when your service actually started.</p>
+
+  </div>
+</article>
+<article class="post" itemscope itemtype="http://schema.org/BlogPosting">
+  <header class="post-header">
+    <h1 class="post-title" itemprop="name headline">
       <a class="post-link" href="/2026/10/bad-requests-and-the-dream-of-a-quiet-rails-app"><p>Bad requests and the dream of a quiet Rails app</p>
 </a>
     </h1>
@@ -1329,57 +1388,6 @@ curl <span class="nt">-s</span> <span class="s2">"https://uploads.github.com/use
 </code></pre></div></div>
 
 <p>Now anytime that Capybara does a click event, it will first wait for Turbo to do its thing.</p>
-
-  </div>
-</article>
-<article class="post" itemscope itemtype="http://schema.org/BlogPosting">
-  <header class="post-header">
-    <h1 class="post-title" itemprop="name headline">
-      <a class="post-link" href="/2026/03/war"><p>War</p>
-</a>
-    </h1>
-    <p class="post-meta text-muted">
-        <time datetime="2026-03-04T15:18:00Z" itemprop="datePublished">March 4, 2026</time>
-
-    </p>
-  </header>
-
-  <div class="post-content" itemprop="articleBody">
-    <p>The second Iraq War started during Spring Break of my sophomore year of university. It was coming. The one international relations class I have ever taken, an honors seminar on US interventionism, had wrapped up several weeks prematurely. The classes’s teacher, Ambassador Barbara Bodine, had been recalled to Washington.</p>
-
-<p>I spent that Spring Break week on campus alone with my thoughts, as <em>any</em> romantic 20-year old I imagine would be. The woman I had just begun dating, who I had met in that same university class, was traveling in Germany. That relationship would last another three years; the Iraq war would last eight.</p>
-
-<p>I did not sign up. My best friend had been exercising with the ROTC cadets. I remember him explaining that the army’s current slogan “Army of ONE” was terrible. He not sign his paperwork. He lives in Germany now.</p>
-
-<p>Another member of our same high school friend group did serve. While on leave later that year, he would kill a man outside his hotel, presumed to have been caught stealing from his car, and then would kill himself.</p>
-
-<p>My grandfather served in the Army, in Alaska, during World War 2. The family lore is that while courting my grandmother, he briefly snuck off base for a date. My grandfather being the model of a loyal, hardworking, reliable private, caused the base commander to exclaim: “AWOL? Not Jerome!”</p>
-
-<p>My other grandfather served during the last days of World War One in his native Hungary, before Trianon. He would go to Spain as an American communist to report on the civil war against fascism. He came back a liberal anti-communist and <a href="https://americancommissar.wordpress.com/">wrote a book about it</a>. The US government would later prevent him from returning to Hungary to cover the revolution against the Soviets for Newsweek.</p>
-
-<p>My dad fell off a cable car as a teenager and messed up his knees. That led to a draft deferment. His knees still cause him pain.</p>
-
-<p>My uncle was drafted and served in Vietnam. We don’t talk about it.</p>
-
-<p>I can check online to see that yes, I did register for Selective Service a week after my 18th birthday.</p>
-
-<p>My father-in-law served in the US Army in Germany after Korea and before Vietnam, paving the way for his US citizenship. His father served in the Chaco War, which would kill 2% of the population of his home nation, Bolivia.</p>
-
-<p>When I was 5, we hosted a family from the Soviet Union through MEND, Mothers Embracing Nuclear Disarmament. One of their gifts was a matryoshka nesting doll. It sits on my piano today.</p>
-
-<p>During my last year working at UMass Boston’s College of Public and Community Service, 2011-ish, I started taking my lunch on a newly-installed bench overlooking Dorchester Bay. The bench had a plaque remembering a US soldier killed in Kandahar Province, Afghanistan.</p>
-
-<p>In the acknowledgements of Spencer Ackerman’s book, <em>Reign of Terror</em>, he writes:</p>
-
-<blockquote>
-  <p>Yes, I know this book is incomplete.</p>
-
-  <p>There’s not enough in <em>Reign</em> about the pivotal role of the media in manufacturing consent for the War on Terror. There’s nowhere <em>near</em> enough about the economic forces driving the war, both specific and structural. Ultimately, I found that attempting either analysis swallowed the actual narrative events of the war and <em>still</em> felt superficial. These subjects require books in their own right—particularly one I’m tossing around in my head called <em>Capitalism and Terrorism.</em> (That book is the forum to go into the U.S.–Saudi relationship and its place in all this, I found . . . after failing to get it into <em>Reign</em> satisfactorily.) I chose to attempt to do one thing well instead of three things badly.</p>
-
-  <p>That leads to the second way <em>Reign</em> is incomplete. I had to make a lot of cuts. They were a function of <em>Reign</em>’s particular critique, as well as the unavoidable reality that I have a twenty-year palette of events and a contractually stipulated word limit. (Someone have me on their podcast to talk about Michelle Malkin bullying Dunkin’ Donuts because she was mad Rachael Ray appeared in a commercial wearing a scarf that looked kind of like a kaffiyeh.) Even after all those cuts, at all times writing this book, a voice in my head objects that I’m presenting the “We Didn’t Start the Fire” version of the Forever War. So if I didn’t dwell long enough on events you think are crucial, know that I tried, and please research and write your own versions that outdo mine.</p>
-
-  <p>The third way <em>Reign</em> is incomplete is that much of what I write about remains an official secret. The façade of the War on Terror has been cracked, but we won’t know what the war truly was for decades. I frankly don’t think anything we discover will undermine the critique of <em>Reign</em>. I expect what we learn to reinforce my critique. Consider that at least eighteen hundred photographs of military torture have been barred from public release after a yearslong legal battle. Not even Dan Jones’s torture report could tell the story of CIA renditions, operations that we know applied to more people than the CIA directly jailed and tortured. Some aspects of the War on Terror are likely lost to history forever.</p>
-</blockquote>
 
   </div>
 </article>

@@ -4,7 +4,7 @@ config:
 paths:
   "/":
     build_path: index.html
-    etag: W/"e35bca580afc0dcfe4a8ba112f3fe210"
+    etag: W/"afd70bd4e401f7611b0c65a67fc40585"
   "/redirects":
     build_path: redirects.html
     etag: W/"c65d6b2a50a008b551b1640f07fe5db5"
@@ -16,13 +16,13 @@ paths:
     etag: W/"a372308d622f573ab4125efbe1287c7b"
   "/search.json":
     build_path: search.json
-    etag: W/"587cfc0b77bfa282a82b6e417f8b3556"
+    etag: W/"725cab3b44aa6afe9edd583c45a0f07e"
   "/feed.xml":
     build_path: feed.xml
-    etag: W/"66dd544a2530b4dec1feb5a6475050fa"
+    etag: W/"31edaa6e79c41fc7c10c60ffd3fd3c57"
   "/sitemap.xml":
     build_path: sitemap.xml
-    etag: W/"6a81027d036a084e5507f49bee36cebe"
+    etag: W/"54837534c299dc98a34c86117b3667aa"
   "/robots.txt":
     build_path: robots.txt
     etag: W/"bc3f5f94fa4fb061f9ba0cfdb5c499cf"
@@ -33,13 +33,16 @@ paths:
     etag: W/"7a026f17e7df2681dc125cb04440979f"
   "/archives":
     build_path: archives.html
-    etag: W/"94e09aa90295b57a1a789cd9933e0a31"
+    etag: W/"3b348d29146a5d8711f21a147c624094"
   "/tags":
     build_path: tags.html
     etag: W/"e4f1b16b5fafbce64daed3f344a5c738"
   "/2012/04/a-commonplace-book":
     build_path: 2012/04/a-commonplace-book.html
     etag: W/"6c663ec8faad3825788d371e47a4a174"
+  "/2026/12/one-weird-trick-to-start-services-like-postgres-faster-on-github-actions":
+    build_path: 2026/12/one-weird-trick-to-start-services-like-postgres-faster-on-github-actions.html
+    etag: W/"6de6a9845060d73cd0fc2db269fbfa3a"
   "/2026/10/bad-requests-and-the-dream-of-a-quiet-rails-app":
     build_path: 2026/10/bad-requests-and-the-dream-of-a-quiet-rails-app.html
     etag: W/"0cf43df2a56e4cd1e9e2dda04831d710"
@@ -73,12 +76,9 @@ paths:
   "/2026/03/a-bulletproof-wait_for_turbo-test-helper":
     build_path: 2026/03/a-bulletproof-wait_for_turbo-test-helper.html
     etag: W/"aad2bd9aaca758b89f32a637f581bbde"
-  "/2026/03/war":
-    build_path: 2026/03/war.html
-    etag: W/"f885556c8d12d7eb9fc2a988967feb1c"
   "/posts/2":
     build_path: posts/2.html
-    etag: W/"0292a2371d8f13951f85d81b78522eda"
+    etag: W/"84eeac9c04faf2fe7d2e09f1f7712603"
   "/posts":
     build_path: posts.html
   "/articles/pool-soup":
@@ -1288,7 +1288,7 @@ paths:
     build_path: node/167.html
   "/2007/11/chill-units":
     build_path: 2007/11/chill-units.html
-    etag: W/"0b9edb7579ad57719bf6f2485e0504a2"
+    etag: W/"cd5657343688d3b7bd4fef431da4c758"
   "/2007/11/Chill-Units":
     build_path: 2007/11/Chill-Units.html
   "/node/168":
@@ -18662,6 +18662,9 @@ paths:
   "/bookmarks/2005/04/blog-atomicworkshop-org":
     build_path: bookmarks/2005/04/blog-atomicworkshop-org.html
     etag: W/"20f898ca7ac579023c15fb622d022969"
+  "/2026/03/war":
+    build_path: 2026/03/war.html
+    etag: W/"f885556c8d12d7eb9fc2a988967feb1c"
   "/2026/02/post-your-prompts":
     build_path: 2026/02/post-your-prompts.html
     etag: W/"29118a026105e8aa4bb236c90a7c14ab"
@@ -22204,10 +22207,10 @@ paths:
     etag: W/"c5846e7366817cb0fb499f7d264584eb"
   "/posts/1":
     build_path: posts/1.html
-    etag: W/"e35bca580afc0dcfe4a8ba112f3fe210"
+    etag: W/"afd70bd4e401f7611b0c65a67fc40585"
   "/posts/3":
     build_path: posts/3.html
-    etag: W/"862e1b03ef48bff83195bb5db1c73d5c"
+    etag: W/"5a1de5523abaf0fb317265167a7a3b35"
   "/uploads/2005/poolsoup.mp4":
     build_path: uploads/2005/poolsoup.mp4
   "/uploads/2006-03/digitalbicycle-guy.jpg":
@@ -22459,211 +22462,211 @@ paths:
     build_path: uploads/2008-08-10-Drupal-theme-override-for-Uploadmodules-attachments-list/shiny_upload.zip
   "/posts/4":
     build_path: posts/4.html
-    etag: W/"24191a4720d31b19017a598380b8f5d2"
+    etag: W/"0d26fac5e4f053002db0258d65e6620e"
   "/posts/5":
     build_path: posts/5.html
-    etag: W/"7c4d9d708a40d3780cb7eb927071a029"
+    etag: W/"49839b2342b99024c0a66c48f2e11f88"
   "/posts/6":
     build_path: posts/6.html
-    etag: W/"1df450e1402ee07958b4d02c7071463c"
+    etag: W/"086b7b97e2d83d247da92d935c7e5452"
   "/posts/7":
     build_path: posts/7.html
-    etag: W/"ad7d4662534f9f2eeabd2972f21ef40a"
+    etag: W/"e4ccd458720556c9ab02f97a285f40c2"
   "/posts/8":
     build_path: posts/8.html
-    etag: W/"d44eeae3fda5f95b213ae727af789601"
+    etag: W/"f15c8ba86553a1016ad114ee18cc85d0"
   "/posts/9":
     build_path: posts/9.html
-    etag: W/"765b34700a21173d1b91a6522bd52f3d"
+    etag: W/"6f08076a6f4d4cac108dbb8acb9f5127"
   "/posts/10":
     build_path: posts/10.html
-    etag: W/"c1c8d6bc3fa42c80380f667c8607e1c3"
+    etag: W/"3d487a925cef9fde3f55198d558f9838"
   "/posts/11":
     build_path: posts/11.html
-    etag: W/"dc44c38df4d415103d24f3a7f7972dc4"
+    etag: W/"33cc0b10d3aa4aa21b445fa313091447"
   "/posts/12":
     build_path: posts/12.html
-    etag: W/"e8ca2344de2d1b391e8d5d0a4331355c"
+    etag: W/"a375a3f760ae4793e00b135e7a12c7b0"
   "/posts/13":
     build_path: posts/13.html
-    etag: W/"48caa5412a26ac6ac9110d2b696ff159"
+    etag: W/"c893ce1438f803569733e5d7011015bb"
   "/posts/14":
     build_path: posts/14.html
-    etag: W/"ad6d9b35676f3ca58d42995b83616feb"
+    etag: W/"9a5bfd4f3955ddb02f8b747b2c409d2d"
   "/posts/15":
     build_path: posts/15.html
-    etag: W/"1f8c5cf88a5c20d6b802bc6595eadb9e"
+    etag: W/"5069b1042bf54cd10d05f76b6977cd66"
   "/posts/16":
     build_path: posts/16.html
-    etag: W/"023c1c0779512a24f90141d3b5a3505d"
+    etag: W/"68f51464f3d0ed4c67baaed6064e265f"
   "/posts/17":
     build_path: posts/17.html
-    etag: W/"182fc3fe97d9c10c474d74ef0e6e3682"
+    etag: W/"2d991bb890be32fa3e71b6693b4e61d5"
   "/posts/18":
     build_path: posts/18.html
-    etag: W/"4dbef3b457a7b1b893ece2a66754a014"
+    etag: W/"1fadb3d85c107460630dbe3f069faf15"
   "/posts/19":
     build_path: posts/19.html
-    etag: W/"d3319b0a686b17f6ee8648cea77faac7"
+    etag: W/"02f23b830af5a03e2d31cbc602793edf"
   "/posts/20":
     build_path: posts/20.html
-    etag: W/"900662521bebd881f20d2ff4319691b7"
+    etag: W/"f1d40abd4858ead5bf32660ee8c4e5a8"
   "/posts/21":
     build_path: posts/21.html
-    etag: W/"9b12390eecff545446fbe6be65304185"
+    etag: W/"e42312909800d36350c39cd539c179e7"
   "/posts/22":
     build_path: posts/22.html
-    etag: W/"07c57d5583158d82ecd7688e7f198ea4"
+    etag: W/"863cdd670f8e705fd4f58fba54207175"
   "/posts/23":
     build_path: posts/23.html
-    etag: W/"d11d77305c498510763fffda15f49e37"
+    etag: W/"7adebd03424cc0f994c3cad19ed40948"
   "/posts/24":
     build_path: posts/24.html
-    etag: W/"b20d0e07bb8a2836de577613014e6a34"
+    etag: W/"63e201777ebd0fff78c5a0d97268ff3a"
   "/posts/25":
     build_path: posts/25.html
-    etag: W/"d677f5eea8d9ca9697f161273ae782a1"
+    etag: W/"ab389d9dcdfd21b22cc2e28e2a159796"
   "/posts/26":
     build_path: posts/26.html
-    etag: W/"841cd5646be3d61ab351cd372e3b54a0"
+    etag: W/"4b0bb9915682337c3d03f168366a538d"
   "/posts/27":
     build_path: posts/27.html
-    etag: W/"77314e9823a61a9f1efecfe22ca58a9e"
+    etag: W/"9f09b54a980e1df754444da389db66e3"
   "/posts/28":
     build_path: posts/28.html
-    etag: W/"747af1dff553ba58c209550949238773"
+    etag: W/"be4b7074a352900ff774529f2b486e48"
   "/posts/29":
     build_path: posts/29.html
-    etag: W/"886e8b2247d0a9ca24eabb96f494e36b"
+    etag: W/"7d54dee17d82d422ac74b04ea51eb2da"
   "/posts/30":
     build_path: posts/30.html
-    etag: W/"72f02090f1ed44f64bce06af350818dc"
+    etag: W/"382c5d2915ef8a502435bd390f2e2fd3"
   "/posts/31":
     build_path: posts/31.html
-    etag: W/"730689b617d752dfc6ed4e1f8a951e39"
+    etag: W/"f508786f482bd0ad082fe89dcefcda52"
   "/posts/32":
     build_path: posts/32.html
-    etag: W/"4d1ee442c1a44d99c8b226513720317e"
+    etag: W/"6acbc2346a97e696f733acf4bd46fdbf"
   "/posts/33":
     build_path: posts/33.html
-    etag: W/"68e805b00493533e940741ec462850d4"
+    etag: W/"c829e19f15b32aeb14f965c1807607e7"
   "/posts/34":
     build_path: posts/34.html
-    etag: W/"b113570a085a8794e3496012ffd8a5ad"
+    etag: W/"93adf0309dc551a9ad9e8c9e7d1a7c9c"
   "/posts/35":
     build_path: posts/35.html
-    etag: W/"4ce1a7ccfbe4fe991b795dac9250feaa"
+    etag: W/"d3bfddcee8ab0a1758bc53aaf3b42891"
   "/posts/36":
     build_path: posts/36.html
-    etag: W/"2e72f44aa34e23af036f349bed4f92a1"
+    etag: W/"db083720ca8bf04d34b7222af79de707"
   "/posts/37":
     build_path: posts/37.html
-    etag: W/"f6713dd0fd1db8c3f46a7fcb47022dd0"
+    etag: W/"90178c1673617859a41ff2d55aa59866"
   "/posts/38":
     build_path: posts/38.html
-    etag: W/"fbb4ac91cb2aaa41c7804d650f03d164"
+    etag: W/"38274a0ed12d9382591ad2eb1f9ff675"
   "/posts/39":
     build_path: posts/39.html
-    etag: W/"db6f971be7ebf32d49f50fecd2c894b7"
+    etag: W/"dc412da4a2b53f385ee303967ef4b3c4"
   "/posts/40":
     build_path: posts/40.html
-    etag: W/"04ebd2206f38346337100d2d5493d042"
+    etag: W/"738344d69168867a0af6b56c47c96938"
   "/posts/41":
     build_path: posts/41.html
-    etag: W/"4f6e46e617c62106577e9946f6e894bb"
+    etag: W/"63afb6524ca264f06c404241ecf232fb"
   "/posts/42":
     build_path: posts/42.html
-    etag: W/"03c74f219beb8821228d9608078bd77f"
+    etag: W/"370421355a3eb8922e4167c488381eae"
   "/posts/43":
     build_path: posts/43.html
-    etag: W/"cb25f11c8cce67b1e6fd2b461870ab3e"
+    etag: W/"d6e5072a1b6f317a51e3343d99cd7f2e"
   "/posts/44":
     build_path: posts/44.html
-    etag: W/"4481cb81f535c4a8930f4e9391ef2aa6"
+    etag: W/"7457dcfdf151665bcc835f732d930308"
   "/posts/45":
     build_path: posts/45.html
-    etag: W/"b7d49f4f9ae89b838d504b78851d91d0"
+    etag: W/"4ff9391cb24977308ea03669892d801e"
   "/posts/46":
     build_path: posts/46.html
-    etag: W/"8c1056c30b03ccc99eeb076f4e960279"
+    etag: W/"bed06f719d75773ee8d33c3b2d7910eb"
   "/posts/47":
     build_path: posts/47.html
-    etag: W/"877eb7495c08a3361300054b3dbc7a1e"
+    etag: W/"6bae87896c2aa7225177b9648a776e29"
   "/posts/48":
     build_path: posts/48.html
-    etag: W/"982d05ea2e0ef310b86ec94b43fb19ba"
+    etag: W/"75da74864a336e76fbff93fbabea5044"
   "/posts/49":
     build_path: posts/49.html
-    etag: W/"d26cce79886dd6f316933477efebfbe3"
+    etag: W/"c1338993d57d32b5ca2fdcf3bff41110"
   "/posts/50":
     build_path: posts/50.html
-    etag: W/"3dcfb1d0982665537232bf31817c634b"
+    etag: W/"5eef6b355629716ec5ca3666d8876c93"
   "/posts/51":
     build_path: posts/51.html
-    etag: W/"83533a5d9c0848fead859b5d728b301e"
+    etag: W/"2d1183921a3b69ca51b40ce3f328abd8"
   "/posts/52":
     build_path: posts/52.html
-    etag: W/"a58c45ce2f3034c2b6a64de491d1286c"
+    etag: W/"a2e15f92b47acfd57b404cac7d8c3ad5"
   "/posts/53":
     build_path: posts/53.html
-    etag: W/"cd02f0b0215a8ad160aaefe65eceab19"
+    etag: W/"c652a7c565ecb0f592d6d7a857418d43"
   "/posts/54":
     build_path: posts/54.html
-    etag: W/"1502b848fd58c84dac058fdfbdc9d7fa"
+    etag: W/"993321d882d61a57579e4ce3392e9595"
   "/posts/55":
     build_path: posts/55.html
-    etag: W/"d60ad67c239ab7c53926bcacbbee0d59"
+    etag: W/"d6eb8a876772b13a75b9d314f44ee9fa"
   "/posts/56":
     build_path: posts/56.html
-    etag: W/"6b42abdf05c831c971a634e3ed76fa65"
+    etag: W/"7dd8040dc49b0f371739ae2787ba1647"
   "/posts/57":
     build_path: posts/57.html
-    etag: W/"af51b63c3507744e0a43222e60f3dc05"
+    etag: W/"90636fe3530fd9e1bf7ae504f6689f29"
   "/posts/58":
     build_path: posts/58.html
-    etag: W/"f8ab23bb4ac3fac22f8f1ec59cd2a411"
+    etag: W/"8e7be8bbbfcf19555ccf13730e93a484"
   "/posts/59":
     build_path: posts/59.html
-    etag: W/"6711f38adc80703cf36c18ef9b578861"
+    etag: W/"2e6e69d0f7f6e239d9407a452c4fc58c"
   "/posts/60":
     build_path: posts/60.html
-    etag: W/"9d3b9bf36760545a20dbb3a83c311f8a"
+    etag: W/"713b2596362d1c32ebfddf2e7ba96e6d"
   "/posts/61":
     build_path: posts/61.html
-    etag: W/"21b6e7eff318a4db4127e1807270c350"
+    etag: W/"4dcc118ca09432032794f0bc3861a1e9"
   "/posts/62":
     build_path: posts/62.html
-    etag: W/"c9377b6fa34433d6505155df7cb7db2c"
+    etag: W/"916d4cfc2f6768f928fc12bf2200ca31"
   "/posts/63":
     build_path: posts/63.html
-    etag: W/"e33f2e57722b89ddfe8a4ebe3304ffbc"
+    etag: W/"350c46c2afd6003e7279be771d3fe02d"
   "/posts/64":
     build_path: posts/64.html
-    etag: W/"3e2bcab58e634d9b0056f908d152bfbb"
+    etag: W/"9c7f2382e0e297e0e8829368ea995a76"
   "/posts/65":
     build_path: posts/65.html
-    etag: W/"207f127136d0a353f832e0b2d3bb8076"
+    etag: W/"2d1cb79e024fe52d5c0fbaf0ed8f6381"
   "/posts/66":
     build_path: posts/66.html
-    etag: W/"87a3701f93e1788febf751a5b8828cfb"
+    etag: W/"f1d119035284aa1a7c5b7b778b696ef9"
   "/posts/67":
     build_path: posts/67.html
-    etag: W/"181e69f2421f4b11f821a20a948ae055"
+    etag: W/"fc1f5e90cc4cba5ec13c38a816d90a5d"
   "/posts/68":
     build_path: posts/68.html
-    etag: W/"49eddfbff519517d2472db83c22b8b3b"
+    etag: W/"f17ac033ff312661827c4e5629ae216d"
   "/posts/69":
     build_path: posts/69.html
-    etag: W/"f7be30e3ee64390cbdd18057d18f81af"
+    etag: W/"8ac24ca40b4e8517a1fc77a9feda28d8"
   "/posts/70":
     build_path: posts/70.html
-    etag: W/"f90a339b530f0ca7405f93df1a3c0920"
+    etag: W/"26589f46deef5e35fdd9405aa8c13240"
   "/posts/71":
     build_path: posts/71.html
-    etag: W/"d44dd4ae98492c355ab606b8245773cd"
+    etag: W/"f4adb56cd159f79a1800871c46e40d09"
   "/posts/72":
     build_path: posts/72.html
-    etag: W/"25249f6d7e25d585c51ced3cf8df6696"
+    etag: W/"909922c949fca0d80fcdf081dab1670f"
   "/posts/73":
     build_path: posts/73.html
-    etag: W/"fa972a2770d00b5d2ec38edbccedfafe"
+    etag: W/"7fc918246e70030820fc0c1e71de066a"

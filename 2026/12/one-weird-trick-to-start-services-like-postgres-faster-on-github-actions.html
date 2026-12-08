@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>One weird trick to start services like Postgres faster on GitHub Actions | Island94.org</title>
+  
+
+  <link rel="stylesheet" href="/assets/application-df623bac5932735f2233bc0da4d3c90eabc5f327e595626c76bf47e8ff98405b.css" data-turbo-track="reload" />
+  
+  <script src="/assets/vite/assets/application-u6kkpKc5.js" crossorigin="" type="module"></script>
+
+  <script type="text/javascript">
+    function setTheme() {
+      let theme = localStorage.getItem('theme');
+      if (!["light", "dark"].includes(theme)) {
+        theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-bs-theme', theme);
+    }
+
+    setTheme();
+    document.addEventListener('turbo:load', setTheme);
+  </script>
+
+  <link rel="alternate" type="application/rss+xml" title="Island94.org" href="https://island94.org/feed.xml">
+
+  
+</head>
+<body data-controller="search">
+  <nav class="navbar navbar-expand-lg navbar-light mb-2 flex-column">
+  <div class="container">
+    <a class="navbar-brand" href="/">Island94.org</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="/about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="/archives">Archives</a></li>
+        <li class="nav-item"><a class="nav-link" href="/tags">Tags</a></li>
+        <li class="nav-item"><a class="nav-link" href="/feed.xml">RSS Feed <i class="bi bi-rss-fill"></i></a></li>
+
+        <li class="nav-item py-2 py-lg-1 col-12 col-lg-auto">
+          <div class="vr d-none d-lg-flex h-100 mx-lg-2 text-light-500"></div>
+          <hr class="d-lg-none my-0 text-light-500">
+        </li>
+
+        <li class="nav-item">
+          <button
+            type="button"
+            class="btn btn-link nav-link"
+            data-controller="theme"
+            data-action="theme#toggle">
+            <i class="bi bi-sun-fill theme-toggle-sun" aria-hidden="true"></i>
+            <i class="bi bi-moon-stars-fill theme-toggle-moon" aria-hidden="true"></i>
+            <span class="visually-hidden">Toggle theme</span>
+          </button>
+        </li>
+
+      </ul>
+
+      <form id="search" class="d-flex" action="/search" method="get">
+        <div class="input-group">
+          <input data-search-target="input" data-action="input->search#syncInputs" id="search-box" class="form-control search" role="search" name="q" placeholder="Search" aria-label="Search" results="0" type="text" autocomplete="off">
+          <button type="submit" class="btn btn-outline-secondary">
+            <i class="bi bi-search"></i>
+            <span class="visually-hidden">Search</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <div class="container">
+    <div class="text-muted fst-italic">
+      — Ben Sheldon's personal blog and <a href="/2012/04/a-commonplace-book">commonplace book</a>.
+    </div>
+  </div>
+</nav>
+
+  
+  <div class="container container-body">
+    
+<article class="post" itemscope itemtype="http://schema.org/BlogPosting">
+  <header class="post-header">
+    <h1 class="post-title" itemprop="name headline">
+      <a class="post-link" href="/2026/12/one-weird-trick-to-start-services-like-postgres-faster-on-github-actions"><p>One weird trick to start services like Postgres faster on GitHub Actions</p>
+</a>
+    </h1>
+    <p class="post-meta text-muted">
+        <time datetime="2026-12-08T17:08:00Z" itemprop="datePublished">December 8, 2026</time>
+
+    </p>
+  </header>
+
+  <div class="post-content" itemprop="articleBody">
+    <p>The TLDR: If you’re using a service with a ready-check on GitHub Actions, you might be able to speed up startup by ~10 seconds by choosing a shorter readiness interval.</p>
+
+<p>…because the GitHub Actions platform has a separate and unconfigurable readiness-check with an aggressive incremental backoff formula that will almost certainly overshoot your service’s actual readiness.</p>
+
+<p>The change, using Postgres as an example, looks like this, changing the health interval from 10 seconds to 1 second:</p>
+
+<div class="language-diff highlighter-rouge"><div class="highlight"><pre class="highlight"><code>  services:
+    postgres:
+      image: postgres:18
+      options: &gt;-
+        --health-cmd pg_isready
+<span class="gd">-       --health-interval 10s
+</span><span class="gi">+       --health-interval 1s
+</span>        --health-timeout 5s
+        --health-retries 5
+</code></pre></div></div>
+
+<p>You likely have code that looks like this because the <code>10s</code> value is <a href="https://github.com/github/docs/pull/43243">straight out of the GitHub Actions documentation and I have suggested to change it</a>.</p>
+
+<h3 id="getting-into-the-details">Getting into the details</h3>
+
+<p>As explained in <a href="https://github.com/actions/runner/issues/496#issuecomment-634735909">this <code>actions/runner</code> comment</a> and <a href="https://github.com/actions/runner/issues/496#issuecomment-649957114">this one</a>, there’s two different healthchecks happening in a GitHub Action:</p>
+
+<blockquote>
+  <ul>
+    <li>Docker’s built in health check system [which you can configure as <code>options</code>]</li>
+    <li>The runner polling the docker container health via the <code>docker inspect</code> command [which you can’t configure]</li>
+  </ul>
+</blockquote>
+
+<p>The runner service performs an incremental backoff at intervals of approximately 2, 4, 8, 16, 32 seconds. This means that the check-in points are:</p>
+
+<ol>
+  <li>+2 seconds</li>
+  <li>+6 seconds (2 + 4 seconds)</li>
+  <li>+14 seconds (2 + 4 + 8 seconds)</li>
+  <li>+30 seconds (2 + 4 + 8 + 16 seconds)</li>
+  <li>+62 seconds (2 + 4 + 8 + 16 + 32 seconds)</li>
+  <li>+94 seconds (2 + 4 + 8 + 16 + 32 + 32 seconds)</li>
+  <li>… and so forth at +32 every interval</li>
+</ol>
+
+<p>So that means if you use a 10 second readiness interval on your docker health check, the GitHub Actions runner won’t see that it’s ready until +14 seconds. Which might be unnecessarily long depending on when your service actually started.</p>
+
+  </div>
+</article>
+
+
+<div class="card my-4">
+  <div class="card-body">
+    Discuss this with me on
+      <a href="https://ruby.social/@bensheldon"><i class="bi bi-mastodon" style="margin-right: 0.2em"></i>Mastodon</a>,
+      <a href="https://bensheldon.bsky.social"><i class="bi bi-bluesky" style="margin-right: 0.2em"></i>Bluesky</a>,
+      or suggest a change on
+      <a href="https://github.com/bensheldon/island94.org/blob/main/_posts/2026-12-08-one-weird-trick-to-start-services-like-postgres-faster-on-github-actions.md" style="text-wrap: nowrap"><i class="bi bi-github" style="margin-right: 0.2em"></i>GitHub</a>.
+  </div>
+    <hr>
+    <div class="card-body">
+      <h5>Related Posts</h5>
+      <ul>
+          <li><a href="/2020/08/goodjob-v1-2-multithreaded-queue-isolation-and-listen-notify">GoodJob v1.2: Multithreaded queue isolation and LISTEN/NOTIFY</a></li>
+          <li><a href="/2024/07/introducing-goodjob-v4">Introducing GoodJob v4</a></li>
+          <li><a href="/2023/11/rails-executor-increasingly-everywhere">The Rails Executor: increasingly everywhere</a></li>
+          <li><a href="/2025/07/consider-thruster-with-puma-on-heroku">Consider Thruster with Puma on Heroku</a></li>
+          <li><a href="/2023/06/rebuilding-concurrent-ruby-scheduledtask-event-and-timerset">Rebuilding Concurrent Ruby: ScheduledTask, Event, and TimerSet</a></li>
+      </ul>
+    </div>
+</div>
+
+  </div>
+
+  <script nomodule="nomodule" src="/assets/vite/assets/polyfills-legacy-zY_85uQ1.js"></script><script nomodule="nomodule">System.import('/assets/vite/assets/application-legacy-pJ6BP9_B.js')</script>
+</body>
+</html>
