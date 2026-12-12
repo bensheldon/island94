@@ -22,7 +22,7 @@ paths:
     etag: W/"31edaa6e79c41fc7c10c60ffd3fd3c57"
   "/sitemap.xml":
     build_path: sitemap.xml
-    etag: W/"9c5d17ec30f834797cef9846a23c1fc3"
+    etag: W/"23e155299076e0db101bf5d08f0a2458"
   "/robots.txt":
     build_path: robots.txt
     etag: W/"bc3f5f94fa4fb061f9ba0cfdb5c499cf"
@@ -5854,7 +5854,7 @@ paths:
     etag: W/"d36de673acc87ad28a3450735bc386da"
   "/bookmarks/2023/07/allaboutcoding-ghinda-com-where-to-promote-an-article-about-ruby":
     build_path: bookmarks/2023/07/allaboutcoding-ghinda-com-where-to-promote-an-article-about-ruby.html
-    etag: W/"d511f8cd28c9ec8cf00f3a040fceb728"
+    etag: W/"207e8f1a9877a990367a1e7649e3249b"
   "/bookmarks/2023/07/www-readtpa-com-p-against-the-eat-your-vegetables-approach":
     build_path: bookmarks/2023/07/www-readtpa-com-p-against-the-eat-your-vegetables-approach.html
     etag: W/"21d40ab76e951c5bd474e329631daabe"
@@ -6814,7 +6814,7 @@ paths:
     etag: W/"f77754e8bb43eefa51be5355b31e5a34"
   "/bookmarks/2020/10/jakobgreenfeld-com-gut":
     build_path: bookmarks/2020/10/jakobgreenfeld-com-gut.html
-    etag: W/"4640f13ded198e070d9676791aef9eff"
+    etag: W/"9920586d5a0ba220e7cc38b881d5bd09"
   "/bookmarks/2020/10/thoughtbot-com-blog-beyond-best-intentions":
     build_path: bookmarks/2020/10/thoughtbot-com-blog-beyond-best-intentions.html
     etag: W/"597a76000730e56ba55f6d1f6c537c2c"
