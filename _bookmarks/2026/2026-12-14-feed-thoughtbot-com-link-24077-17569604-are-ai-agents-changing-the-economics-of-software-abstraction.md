@@ -6,8 +6,8 @@ title: Are AI agents changing the economics of software abstraction?
 tags: []
 embedding:
   model: "sentence-transformers/all-MiniLM-L6-v2@1110a243:v3"
-  digest: "e342d8507a3f1c10"
-  vector: "/P3/+w77+QoH//cCAgIQ/QT7+fn8/foBBAL39AUABQoFBvkC+gH9/fAC+AEC/AL5/QH6+wH3/gQDBQME+vYEBgD/+fwD+Aj/AvEB/QQIA/v+/vkO//4D/QL+BP4I/wcA+v/7B/j//Pv9Agv/Bwb/AAUAA///CAoMAwEB/AoJ+QD4BPwCAvQIAAP6/RP/BhT9+gEIA/74BP/9BQL6BgACBvwK/AT+9wkL9wP7AQX7/P/7+AAJEPsF+P39BAX8AgIM/QoIBgQF/AX9//z4//kH+vcEAf7/+QAB/gv1/AAHAwD89/f5A/v99wID9QAG/vn7//cI9gUJ/gIJA/L6CvcE+gACCgv4Af7/+vH+/wUI8wQH9A8F/vL0/wcAAQIG+wAA+QUG+///Afv3B/4T/vz29/kFCvwEAPsA+gX0/P8H9AANAQgF/Pv/AwUJ+gT9EAcP9/wBAAr78Pn8+vgE/An/AQYEDfoF/f/9+wYB/gX19f8DAAUC8QUJAAHxAgED/Af8"
+  digest: "68e40220f79edf04"
+  vector: "+foC+gn7+f8B/AAJBQYQ/QX4/f8B+vkCA//5+gUBAwr8B/oD///9+fv79//5+wP8/fsD+/77BP79AQEG+/sABAj/+gH8/wj/Af4BAAAH/Pr+AvoEBPr99QX4/wIP/QgB/wYBA/gABP/5/fz7BgH7AgMF/wICAgsJA/kD+wgE9QD2B/z/AvgAAQL++BX/CA/7AAcFAwT7BgMCAAT5DwEEA/8L9wwB9AMJ/QT6Agv3Av/6+QIMBfgE9v36BwT6A/8MAw4OC/0CAQH2AP34//oM+vUBAAD9+gT7+wf7AgADBQD49vkA//wB8/wA8wIG/fj7AvkD9QkL/wcDB+fzCPr//P7+CQr5BP4C//X6AwMD+gcG9A0K9vD0/wsG/vwI/QAFAf4I/QP+B/31/vwNBgL9//oAC/wEAf78/gLw+/oI9QAMAQIE9vT9BQMJ/QD+DgQO/f33BgQE9AH4//gBBgn9+wELD/gBA/74/fz9BA318vwABAMF+wIL/AH3CAIB9g0E"
 ---
 
 Increasing levels of abstraction also provided a framework for reusing established software designs. Opinionated frameworks such as Ruby on Rails allowed developers to adopt architectural conventions, established patterns and integrated tooling without having to make every decision independently. Rather than repeatedly solving problems around routing, persistence, validation and application structure, teams could concentrate on the business problems they were trying to solve.
@@ -19,3 +19,7 @@ These frameworks did not simply hide complexity. They encoded decisions and impl
 There is a common economic argument behind these developments: they reduced the amount of specialised knowledge, implementation effort or repeated decision-making required to deliver software. Businesses could build applications with smaller teams, shorten development cycles and direct more engineering effort towards capturing business value.
 
 But these benefits came with trade-offs.
+
+---
+
+In that sense, Shopify is exchanging one form of dependency for another. Rather than depending on a cross-platform framework to minimise duplicated work, it is increasingly depending on agents and the infrastructure around them to make that duplication economically acceptable. That may prove to be a worthwhile trade-off.
