@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Island94.org</title>
+  
+
+  <link rel="stylesheet" href="/assets/application-df623bac5932735f2233bc0da4d3c90eabc5f327e595626c76bf47e8ff98405b.css" data-turbo-track="reload" />
+  
+  <script src="/assets/vite/assets/application-u6kkpKc5.js" crossorigin="" type="module"></script>
+
+  <script type="text/javascript">
+    function setTheme() {
+      let theme = localStorage.getItem('theme');
+      if (!["light", "dark"].includes(theme)) {
+        theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-bs-theme', theme);
+    }
+
+    setTheme();
+    document.addEventListener('turbo:load', setTheme);
+  </script>
+
+  <link rel="alternate" type="application/rss+xml" title="Island94.org" href="https://island94.org/feed.xml">
+
+  
+</head>
+<body data-controller="search">
+  <nav class="navbar navbar-expand-lg navbar-light mb-2 flex-column">
+  <div class="container">
+    <a class="navbar-brand" href="/">Island94.org</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="/about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="/archives">Archives</a></li>
+        <li class="nav-item"><a class="nav-link" href="/tags">Tags</a></li>
+        <li class="nav-item"><a class="nav-link" href="/feed.xml">RSS Feed <i class="bi bi-rss-fill"></i></a></li>
+
+        <li class="nav-item py-2 py-lg-1 col-12 col-lg-auto">
+          <div class="vr d-none d-lg-flex h-100 mx-lg-2 text-light-500"></div>
+          <hr class="d-lg-none my-0 text-light-500">
+        </li>
+
+        <li class="nav-item">
+          <button
+            type="button"
+            class="btn btn-link nav-link"
+            data-controller="theme"
+            data-action="theme#toggle">
+            <i class="bi bi-sun-fill theme-toggle-sun" aria-hidden="true"></i>
+            <i class="bi bi-moon-stars-fill theme-toggle-moon" aria-hidden="true"></i>
+            <span class="visually-hidden">Toggle theme</span>
+          </button>
+        </li>
+
+      </ul>
+
+      <form id="search" class="d-flex" action="/search" method="get">
+        <div class="input-group">
+          <input data-search-target="input" data-action="input->search#syncInputs" id="search-box" class="form-control search" role="search" name="q" placeholder="Search" aria-label="Search" results="0" type="text" autocomplete="off">
+          <button type="submit" class="btn btn-outline-secondary">
+            <i class="bi bi-search"></i>
+            <span class="visually-hidden">Search</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <div class="container">
+    <div class="text-muted fst-italic">
+      — Ben Sheldon's personal blog and <a href="/2012/04/a-commonplace-book">commonplace book</a>.
+    </div>
+  </div>
+</nav>
+
+  
+  <article class="post" itemscope itemtype="http://schema.org/BlogPosting">
+  <header class="post-header">
+    <h1 class="post-title" itemprop="name headline">
+      <a class="post-link" href="/bookmarks/2026/12/feed-thoughtbot-com-link-24077-17569604-are-ai-agents-changing-the-economics-of-software-abstraction">Are AI agents changing the economics of software abstraction?</a>
+    </h1>
+    <small><a href="https://feed.thoughtbot.com/link/24077/17569604/are-ai-agents-changing-the-economics-of-software-abstraction">https://feed.thoughtbot.com/link/24077/17569604/are-ai-agents-changing-the-economics-of-software-abstraction</a></small>
+    <p>
+        <time datetime="2026-12-14T16:15:00+00:00" itemprop="datePublished">
+          December 14, 2026
+        </time>
+    </p>
+  </header>
+
+  <div class="post-content" itemprop="articleBody">
+    <p>Increasing levels of abstraction also provided a framework for reusing established software designs. Opinionated frameworks such as Ruby on Rails allowed developers to adopt architectural conventions, established patterns and integrated tooling without having to make every decision independently. Rather than repeatedly solving problems around routing, persistence, validation and application structure, teams could concentrate on the business problems they were trying to solve.</p>
+
+<p>Cross-platform frameworks such as React Native offered a similar benefit through implementation reuse. By sharing application logic and user interface code between iOS and Android, teams could reduce duplicated engineering effort and the need for separate platform-specific implementations.</p>
+
+<p>These frameworks did not simply hide complexity. They encoded decisions and implementations that individual teams would otherwise have had to reproduce.</p>
+
+<p>There is a common economic argument behind these developments: they reduced the amount of specialised knowledge, implementation effort or repeated decision-making required to deliver software. Businesses could build applications with smaller teams, shorten development cycles and direct more engineering effort towards capturing business value.</p>
+
+<p>But these benefits came with trade-offs.</p>
+
+  </div>
+
+    <hr>
+    <h5>Related Bookmarks</h5>
+    <ul>
+        <li><a href="/bookmarks/2026/09/aicoding-leaflet-pub-3mtmk6ot6oc2i">Most of Your Architecture Was Just Expensive Code - The Phoenix Architecture</a></li>
+        <li><a href="/bookmarks/2026/10/rubyai-beehiiv-com-p-ruby-ai-news-october-2nd-2026">Ruby AI News - October 2nd, 2026</a></li>
+        <li><a href="/bookmarks/2026/08/martinfowler-com-rachels-ramblings-citizens-agents-experts-html">Citizens Build, Agents Execute, Experts Govern</a></li>
+        <li><a href="/bookmarks/2026/11/www-lukew-com-ff-2170-design-feedback-for-ai-agents">LukeW | Design Feedback for AI Agents</a></li>
+        <li><a href="/bookmarks/2008/11/www-joelonsoftware-com-articles-developmentabstraction-html">The Development Abstraction Layer - Joel on Software</a></li>
+    </ul>
+</article>
+
+
+  <script nomodule="nomodule" src="/assets/vite/assets/polyfills-legacy-zY_85uQ1.js"></script><script nomodule="nomodule">System.import('/assets/vite/assets/application-legacy-pJ6BP9_B.js')</script>
+</body>
+</html>
