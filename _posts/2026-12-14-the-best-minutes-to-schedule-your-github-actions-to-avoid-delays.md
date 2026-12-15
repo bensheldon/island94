@@ -34,6 +34,6 @@ A brief disclosure: I worked at GitHub from 2023-2025. I don't have any propriet
 
 I created a lot of scheduled workflows: one for each minute of the hour, and a bunch more that wrote the same schedules in different ways, such as with a timezone or a list of minutes, From November 24 to December 15, 2026, I compared when each run started with when it was scheduled
 
-The workflows, scripts and data are all in [bensheldon/gha-delays](https://github.com/bensheldon/gha-delays). The charts are the meaningful bit.
+The workflows, scripts and data are all in [`bensheldon/gha-delays`](https://github.com/bensheldon/gha-delays). The charts are the meaningful bit.
 
-Aside: I assume that by sharing this, if it causes people to redistribute their schedules, it will change the answer for what are the best minutes in the future.
+Aside: I assume that by sharing this it will cause developers to redistribute their schedules and that will change the answer for what are the best minutes in the future.
