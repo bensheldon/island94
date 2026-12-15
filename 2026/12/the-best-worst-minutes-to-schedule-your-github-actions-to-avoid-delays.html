@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The best and worst minutes to schedule your GitHub Actions to avoid delays | Island94.org</title>
+  
+
+  <link rel="stylesheet" href="/assets/application-df623bac5932735f2233bc0da4d3c90eabc5f327e595626c76bf47e8ff98405b.css" data-turbo-track="reload" />
+  
+  <script src="/assets/vite/assets/application-u6kkpKc5.js" crossorigin="" type="module"></script>
+
+  <script type="text/javascript">
+    function setTheme() {
+      let theme = localStorage.getItem('theme');
+      if (!["light", "dark"].includes(theme)) {
+        theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-bs-theme', theme);
+    }
+
+    setTheme();
+    document.addEventListener('turbo:load', setTheme);
+  </script>
+
+  <link rel="alternate" type="application/rss+xml" title="Island94.org" href="https://island94.org/feed.xml">
+
+  
+</head>
+<body data-controller="search">
+  <nav class="navbar navbar-expand-lg navbar-light mb-2 flex-column">
+  <div class="container">
+    <a class="navbar-brand" href="/">Island94.org</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="/about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="/archives">Archives</a></li>
+        <li class="nav-item"><a class="nav-link" href="/tags">Tags</a></li>
+        <li class="nav-item"><a class="nav-link" href="/feed.xml">RSS Feed <i class="bi bi-rss-fill"></i></a></li>
+
+        <li class="nav-item py-2 py-lg-1 col-12 col-lg-auto">
+          <div class="vr d-none d-lg-flex h-100 mx-lg-2 text-light-500"></div>
+          <hr class="d-lg-none my-0 text-light-500">
+        </li>
+
+        <li class="nav-item">
+          <button
+            type="button"
+            class="btn btn-link nav-link"
+            data-controller="theme"
+            data-action="theme#toggle">
+            <i class="bi bi-sun-fill theme-toggle-sun" aria-hidden="true"></i>
+            <i class="bi bi-moon-stars-fill theme-toggle-moon" aria-hidden="true"></i>
+            <span class="visually-hidden">Toggle theme</span>
+          </button>
+        </li>
+
+      </ul>
+
+      <form id="search" class="d-flex" action="/search" method="get">
+        <div class="input-group">
+          <input data-search-target="input" data-action="input->search#syncInputs" id="search-box" class="form-control search" role="search" name="q" placeholder="Search" aria-label="Search" results="0" type="text" autocomplete="off">
+          <button type="submit" class="btn btn-outline-secondary">
+            <i class="bi bi-search"></i>
+            <span class="visually-hidden">Search</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <div class="container">
+    <div class="text-muted fst-italic">
+      — Ben Sheldon's personal blog and <a href="/2012/04/a-commonplace-book">commonplace book</a>.
+    </div>
+  </div>
+</nav>
+
+  
+  <div class="container container-body">
+    
+<article class="post" itemscope itemtype="http://schema.org/BlogPosting">
+  <header class="post-header">
+    <h1 class="post-title" itemprop="name headline">
+      <a class="post-link" href="/2026/12/the-best-worst-minutes-to-schedule-your-github-actions-to-avoid-delays"><p>The best and worst minutes to schedule your GitHub Actions to avoid delays</p>
+</a>
+    </h1>
+    <p class="post-meta text-muted">
+        <time datetime="2026-12-14T17:00:00Z" itemprop="datePublished">December 14, 2026</time>
+
+    </p>
+  </header>
+
+  <div class="post-content" itemprop="articleBody">
+    <p><a href="/uploads/2026/gha-delay-heatmap.png"><img src="/uploads/2026/gha-delay-heatmap.png" alt="Heatmap of median delay for each minute and hour UTC. Green is a short delay and red is a long delay." /></a></p>
+
+<p>GitHub Actions allow you to schedule when an action will be repeatedly triggered. For example she’ll see how, every morning GitHub Actions automatically scans my Docker images for CVEs using Trivvy, with a configuration block like this:</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">on</span><span class="pi">:</span>
+  <span class="na">schedule</span><span class="pi">:</span>
+    <span class="pi">-</span> <span class="na">cron</span><span class="pi">:</span> <span class="s2">"</span><span class="s">55</span><span class="nv"> </span><span class="s">6</span><span class="nv"> </span><span class="s">*</span><span class="nv"> </span><span class="s">*</span><span class="nv"> </span><span class="s">*"</span>
+      <span class="na">timezone</span><span class="pi">:</span> <span class="s2">"</span><span class="s">America/Los_Angeles"</span>
+</code></pre></div></div>
+
+<p>Because GitHub’s platform is running zillions of scheduled jobs all the time, they sometimes get a little… backed up and delayed. Sometimes for hours, usually tens of minutes. I did some empirical research to figure out the best times to schedule GitHub Actions to minimize delays.</p>
+
+<p>Takeaways:</p>
+
+<ul>
+  <li>The <strong>best minute</strong> to minimize delay is <code>:55</code>. Runs at <code>:55</code> started about 2 minutes late. 90% of them started within 4 minutes. The longest delay was 28 minutes. <code>:41</code> has a slightly lower median delay, but 10% of its runs started more than 10 minutes late.</li>
+  <li>The <strong>worst minutes</strong> for schedule delay are <code>:59</code> through <code>:13</code>. They typically start 9 to 14 minutes late; sometimes more than 40 minutes late.</li>
+  <li>The UTC hours of <code>00:00</code>, <code>06:00</code> and <code>12:00</code> <strong>had the longest delays</strong>.</li>
+  <li>Hourly workflows never had a <strong>run skipped</strong>. Workflows scheduled more often than every 15 minutes saw runs skipped. Actions skipped ~60% of the runs of workflows scheduled every 5 minutes. It skipped 92% of the runs of workflows scheduled every minute. No workflow ran more often than about once every 10 minutes.</li>
+  <li>The <strong>cron expression format</strong> made no difference. Ranges, lists, named days or timezone all had similar schedule delays.</li>
+  <li><strong>Dependabot</strong> schedules had similar delays to Actions schedules at the same minutes.</li>
+</ul>
+
+<p><a href="/uploads/2026/gha-delay-spread-by-minute.png"><img src="/uploads/2026/gha-delay-spread-by-minute.png" alt="Box-and-whisker chart of delay for each minute of the hour." /></a></p>
+
+<h3 id="methodology-briefly">Methodology, briefly</h3>
+
+<p>A brief disclosure: I worked at GitHub from 2023-2025. I don’t have any proprietary knowledge of how GitHub Actions work.</p>
+
+<p>I created a lot of scheduled workflows: one for each minute of the hour, and a bunch more that wrote the same schedules in different ways, such as with a timezone or a list of minutes, From November 24 to December 15, 2026, I compared when each run started with when it was scheduled.</p>
+
+<p>The workflows, scripts and data are all in <a href="https://github.com/bensheldon/gha-delays"><code>bensheldon/gha-delays</code></a>. The charts are the meaningful bit.</p>
+
+<p>Aside: I assume that by sharing this it will cause developers to redistribute their schedules and that will change the answer for what are the best minutes in the future.</p>
+
+  </div>
+</article>
+
+
+<div class="card my-4">
+  <div class="card-body">
+    Discuss this with me on
+      <a href="https://ruby.social/@bensheldon"><i class="bi bi-mastodon" style="margin-right: 0.2em"></i>Mastodon</a>,
+      <a href="https://bensheldon.bsky.social"><i class="bi bi-bluesky" style="margin-right: 0.2em"></i>Bluesky</a>,
+      or suggest a change on
+      <a href="https://github.com/bensheldon/island94.org/blob/main/_posts/2026-12-14-the-best-worst-minutes-to-schedule-your-github-actions-to-avoid-delays.md" style="text-wrap: nowrap"><i class="bi bi-github" style="margin-right: 0.2em"></i>GitHub</a>.
+  </div>
+    <hr>
+    <div class="card-body">
+      <h5>Related Posts</h5>
+      <ul>
+          <li><a href="/2026/12/one-weird-trick-to-start-services-like-postgres-faster-on-github-actions">One weird trick to start services like Postgres faster on GitHub Actions</a></li>
+          <li><a href="/2023/10/reflections-on-good-job-for-solid-queue">Reflections on GoodJob for Solid Queue</a></li>
+          <li><a href="/2023/06/rebuilding-concurrent-ruby-scheduledtask-event-and-timerset">Rebuilding Concurrent Ruby: ScheduledTask, Event, and TimerSet</a></li>
+          <li><a href="/2009/07/different-strokes">Different Strokes</a></li>
+          <li><a href="/2023/01/how-goodjob-s-cron-does-distributed-locks">How GoodJob&#39;s Cron does distributed locks</a></li>
+      </ul>
+    </div>
+</div>
+
+  </div>
+
+  <script nomodule="nomodule" src="/assets/vite/assets/polyfills-legacy-zY_85uQ1.js"></script><script nomodule="nomodule">System.import('/assets/vite/assets/application-legacy-pJ6BP9_B.js')</script>
+</body>
+</html>

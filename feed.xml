@@ -5,8 +5,54 @@
     <description>A Lost and Found</description>
     <link>https://island94.org/</link>
     <atom:link href="https://island94.org/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Tue, 08 Dec 2026 17:08:00 +0000</pubDate>
+    <pubDate>Mon, 14 Dec 2026 17:00:00 +0000</pubDate>
     <generator>Ruby on Rails</generator>
+      <item>
+        <title>The best and worst minutes to schedule your GitHub Actions to avoid delays</title>
+        <description>
+          <![CDATA[
+          <p><a href="https://island94.org/uploads/2026/gha-delay-heatmap.png"><img src="https://island94.org/uploads/2026/gha-delay-heatmap.png" alt="Heatmap of median delay for each minute and hour UTC. Green is a short delay and red is a long delay."></a></p>
+
+<p>GitHub Actions allow you to schedule when an action will be repeatedly triggered. For example she’ll see how, every morning GitHub Actions automatically scans my Docker images for CVEs using Trivvy, with a configuration block like this:</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">on</span><span class="pi">:</span>
+  <span class="na">schedule</span><span class="pi">:</span>
+    <span class="pi">-</span> <span class="na">cron</span><span class="pi">:</span> <span class="s2">"</span><span class="s">55</span><span class="nv"> </span><span class="s">6</span><span class="nv"> </span><span class="s">*</span><span class="nv"> </span><span class="s">*</span><span class="nv"> </span><span class="s">*"</span>
+      <span class="na">timezone</span><span class="pi">:</span> <span class="s2">"</span><span class="s">America/Los_Angeles"</span>
+</code></pre></div></div>
+
+<p>Because GitHub’s platform is running zillions of scheduled jobs all the time, they sometimes get a little… backed up and delayed. Sometimes for hours, usually tens of minutes. I did some empirical research to figure out the best times to schedule GitHub Actions to minimize delays.</p>
+
+<p>Takeaways:</p>
+
+<ul>
+  <li>The <strong>best minute</strong> to minimize delay is <code>:55</code>. Runs at <code>:55</code> started about 2 minutes late. 90% of them started within 4 minutes. The longest delay was 28 minutes. <code>:41</code> has a slightly lower median delay, but 10% of its runs started more than 10 minutes late.</li>
+  <li>The <strong>worst minutes</strong> for schedule delay are <code>:59</code> through <code>:13</code>. They typically start 9 to 14 minutes late; sometimes more than 40 minutes late.</li>
+  <li>The UTC hours of <code>00:00</code>, <code>06:00</code> and <code>12:00</code> <strong>had the longest delays</strong>.</li>
+  <li>Hourly workflows never had a <strong>run skipped</strong>. Workflows scheduled more often than every 15 minutes saw runs skipped. Actions skipped ~60% of the runs of workflows scheduled every 5 minutes. It skipped 92% of the runs of workflows scheduled every minute. No workflow ran more often than about once every 10 minutes.</li>
+  <li>The <strong>cron expression format</strong> made no difference. Ranges, lists, named days or timezone all had similar schedule delays.</li>
+  <li>
+<strong>Dependabot</strong> schedules had similar delays to Actions schedules at the same minutes.</li>
+</ul>
+
+<p><a href="https://island94.org/uploads/2026/gha-delay-spread-by-minute.png"><img src="https://island94.org/uploads/2026/gha-delay-spread-by-minute.png" alt="Box-and-whisker chart of delay for each minute of the hour."></a></p>
+
+<h3 id="methodology-briefly">Methodology, briefly</h3>
+
+<p>A brief disclosure: I worked at GitHub from 2023-2025. I don’t have any proprietary knowledge of how GitHub Actions work.</p>
+
+<p>I created a lot of scheduled workflows: one for each minute of the hour, and a bunch more that wrote the same schedules in different ways, such as with a timezone or a list of minutes, From November 24 to December 15, 2026, I compared when each run started with when it was scheduled.</p>
+
+<p>The workflows, scripts and data are all in <a href="https://github.com/bensheldon/gha-delays"><code>bensheldon/gha-delays</code></a>. The charts are the meaningful bit.</p>
+
+<p>Aside: I assume that by sharing this it will cause developers to redistribute their schedules and that will change the answer for what are the best minutes in the future.</p>
+
+          ]]>
+        </description>
+        <link>https://island94.org/2026/12/the-best-worst-minutes-to-schedule-your-github-actions-to-avoid-delays</link>
+        <guid isPermaLink="true">https://island94.org/2026/12/the-best-worst-minutes-to-schedule-your-github-actions-to-avoid-delays</guid>
+        <pubDate>Mon, 14 Dec 2026 17:00:00 +0000</pubDate>
+      </item>
       <item>
         <title>One weird trick to start services like Postgres faster on GitHub Actions</title>
         <description>
@@ -1176,116 +1222,6 @@ curl <span class="nt">-s</span> <span class="s2">"https://uploads.github.com/use
         <link>https://island94.org/2026/05/one-year-of-ruby-on-rails-configuration</link>
         <guid isPermaLink="true">https://island94.org/2026/05/one-year-of-ruby-on-rails-configuration</guid>
         <pubDate>Thu, 14 May 2026 19:13:00 +0000</pubDate>
-      </item>
-      <item>
-        <title>A bulletproof `wait_for_turbo` test helper</title>
-        <description>
-          <![CDATA[
-          <p>I like Hotwired Turbo like I liked UJS (Unobtrusive Javascript): it adds a few small but helpful tricks to my application’s toolbox. One problem though with adding any javascript is that because the webpage is more dynamic, writing full-browser system tests becomes harder because we need to make sure the webpage is in <em>just the right state</em> to interact with it in tests. It’s annoying to write tests super defensively to avoid flakey tests.</p>
-
-<h3 id="enumerating-states-turbo-can-be-in">Enumerating states Turbo can be in</h3>
-
-<p>Turbo adds some attributes to the webpage DOM that we can look for in our tests to ensure that things are in the right state. But it’s tricky. Let’s start with the trickiest thing first.</p>
-
-<p>Turbo sets <code>aria-busy</code> when navigation is happening:</p>
-
-<ul>
-  <li>Turbo Drive sets <code>html[aria-busy]</code> when navigating</li>
-  <li>Turbo Frames set <code>turbo-frame[aria-busy]</code> when navigating</li>
-  <li>Turbo forms set <code>form[aria-busy]</code> when submitting</li>
-</ul>
-
-<p>…but when doing a very typical Submit-a-Form-and-Redirect operation, Turbo drops the <code>[aria-busy]</code> for a brief moment after the form submit returns a redirect response but before navigating to the redirected page sets the <code>[aria-busy]</code> again. That sucks.</p>
-
-<p>The other things we need to be aware of and wait for are more pedestrian:</p>
-
-<ul>
-  <li>The first time a page is loaded and Turbo hasn’t been loaded at all yet. This probably wouldn’t matter because, of course, we’re all using progressive enhancement so nothing is functionally inaccessible when javascript isn’t loaded. But our tests should be deterministic. And we have the non-browser Rack Test driver to cover the non-javascript scenario (which are super fast too). To handle this scenario, we’ll add an attribute to our server-rendered HTML layout, and then remove it after Turbo has loaded.</li>
-  <li>Turbo Previews. Which is like a weird cached version of the page Turbo will show, but might get yanked away when the <em>actual</em> response finishes and Turbo swaps them. Fortunately turbo adds a <code>data-turbo-preview</code> attribute we can test for.</li>
-</ul>
-
-<h3 id="doing-the-simplest-thing-about-it">Doing the simplest thing about it</h3>
-
-<p>Let’s start with the test helper, and then we’ll wire up the pieces:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">def</span> <span class="nf">wait_for_turbo</span>
-  <span class="k">return</span> <span class="k">unless</span> <span class="no">Capybara</span><span class="p">.</span><span class="nf">current_driver</span> <span class="o">!=</span> <span class="ss">:rack_test</span>
-
-  <span class="n">page</span><span class="p">.</span><span class="nf">assert_no_selector</span> <span class="s2">"html[aria-busy], form[aria-busy], turbo-frame[aria-busy], html[data-turbo-not-loaded], html[data-turbo-loading], html[data-turbo-preview]"</span><span class="p">,</span> <span class="ss">visible: :all</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>Not bad! It simply waits, because <code>assert_no_selector</code> uses Capybara’s async timeout, until the page doesn’t have any of the “I’m loading” attributes on it. Easy.</p>
-
-<p>To handle the <code>turbo-not-loaded</code> attribute, add something like this to your layout(s):</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="o">&lt;!--</span> <span class="n">app</span><span class="o">/</span><span class="n">views</span><span class="o">/</span><span class="n">layouts</span><span class="o">/</span><span class="n">application</span><span class="p">.</span><span class="nf">html</span><span class="p">.</span><span class="nf">erb</span> <span class="o">--&gt;</span>
-<span class="o">&lt;</span><span class="n">html</span> <span class="n">data</span><span class="o">-</span><span class="n">turbo</span><span class="o">-</span><span class="ow">not</span><span class="o">-</span><span class="n">loaded</span><span class="o">=</span><span class="s2">"1"</span><span class="o">&gt;</span>
-</code></pre></div></div>
-
-<p>And then in your javascript, at the very bottom after you’ve loaded Turbo and everything else:</p>
-
-<div class="language-javascript highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1">// app/javascript/application.js</span>
-
-<span class="k">import</span> <span class="dl">"</span><span class="s2">@hotwired/turbo-rails</span><span class="dl">"</span>
-<span class="c1">// ...</span>
-
-<span class="nb">document</span><span class="p">.</span><span class="nf">addEventListener</span><span class="p">(</span><span class="dl">"</span><span class="s2">turbo:load</span><span class="dl">"</span><span class="p">,</span> <span class="kd">function</span><span class="p">()</span> <span class="p">{</span>
-  <span class="nb">document</span><span class="p">.</span><span class="nx">documentElement</span><span class="p">.</span><span class="nf">removeAttribute</span><span class="p">(</span><span class="dl">"</span><span class="s2">data-turbo-not-loaded</span><span class="dl">"</span><span class="p">)</span>
-  <span class="nb">document</span><span class="p">.</span><span class="nx">documentElement</span><span class="p">.</span><span class="nf">removeAttribute</span><span class="p">(</span><span class="dl">"</span><span class="s2">data-turbo-loading</span><span class="dl">"</span><span class="p">)</span>
-<span class="p">})</span>
-
-<span class="nb">document</span><span class="p">.</span><span class="nf">addEventListener</span><span class="p">(</span><span class="dl">"</span><span class="s2">turbo:submit-start</span><span class="dl">"</span><span class="p">,</span> <span class="kd">function</span><span class="p">()</span> <span class="p">{</span>
-  <span class="k">if </span><span class="p">(</span><span class="o">!</span><span class="nx">event</span><span class="p">.</span><span class="nx">target</span><span class="p">.</span><span class="nf">closest</span><span class="p">(</span><span class="dl">"</span><span class="s2">turbo-frame</span><span class="dl">"</span><span class="p">)</span> <span class="p">{</span>
-    <span class="nb">document</span><span class="p">.</span><span class="nx">documentElement</span><span class="p">.</span><span class="nf">setAttribute</span><span class="p">(</span><span class="dl">"</span><span class="s2">data-turbo-loading</span><span class="dl">"</span><span class="p">,</span> <span class="dl">"</span><span class="s2">1</span><span class="dl">"</span><span class="p">)</span>
-  <span class="p">}</span>
-<span class="p">})</span>
-<span class="nb">document</span><span class="p">.</span><span class="nf">addEventListener</span><span class="p">(</span><span class="dl">"</span><span class="s2">turbo:submit-end</span><span class="dl">"</span><span class="p">,</span> <span class="kd">function</span><span class="p">(</span><span class="nx">event</span><span class="p">)</span> <span class="p">{</span>
-   <span class="k">if </span><span class="p">(</span><span class="o">!</span><span class="nx">event</span><span class="p">.</span><span class="nx">detail</span><span class="p">.</span><span class="nx">fetchResponse</span><span class="p">?.</span><span class="nx">redirected</span><span class="p">)</span> <span class="p">{</span>
-    <span class="nb">document</span><span class="p">.</span><span class="nx">documentElement</span><span class="p">.</span><span class="nf">removeAttribute</span><span class="p">(</span><span class="dl">"</span><span class="s2">data-turbo-loading</span><span class="dl">"</span><span class="p">)</span>
-  <span class="p">}</span>
-<span class="p">})</span>
-</code></pre></div></div>
-
-<p>The carve-out logic for setting <code>data-turbo-loading</code> on <code>turbo:submit-start</code> and removing it on <code>turbo:submit-end</code> is a bit complicated:</p>
-
-<ul>
-  <li>We don’t want to set <code>data-turbo-loading</code> on Turbo Frames because Turbo Frames don’t emit <code>turbo:load</code> events so the attribute would never be removed. More importantly and fortunately, Turbo Frames don’t suffer from an <code>aria-busy</code> gap.</li>
-  <li>And we don’t want to remove <code>data-turbo-loading</code> if it’s a redirect, to bridge the <code>aria-busy</code> gap mentioned earlier. We’ll wait for the subsequent <code>turbo:load</code> to clean it up.</li>
-</ul>
-
-<p>There it is. Now you just need to put <code>wait_for_turbo</code> before any action that could potentially engage Turbo e.g.</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># ...</span>
-<span class="n">click_on</span> <span class="s2">"Do something"</span>
-<span class="n">wait_for_turbo</span>
-<span class="n">click_on</span> <span class="s2">"The result"</span>
-<span class="c1">#...</span>
-</code></pre></div></div>
-
-<h3 id="i-hate-it">I hate it</h3>
-
-<p>Yeah, that’s awful. We want our system tests to invoke declarative behavior, not be littered with “wait for it….”. So… we’re going to patch Capybara. Here we go…:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">module</span> <span class="nn">SystemTurboClick</span>
-  <span class="k">def</span> <span class="nf">click</span><span class="p">(</span><span class="o">...</span><span class="p">)</span>
-    <span class="k">unless</span> <span class="n">session</span><span class="p">.</span><span class="nf">driver</span><span class="p">.</span><span class="nf">is_a?</span><span class="p">(</span><span class="no">Capybara</span><span class="o">::</span><span class="no">RackTest</span><span class="o">::</span><span class="no">Driver</span><span class="p">)</span>
-      <span class="n">assert_no_ancestor</span><span class="p">(</span><span class="s2">"[aria-busy], html[data-turbo-not-loaded], html[data-turbo-loading], html[data-turbo-preview]"</span><span class="p">,</span> <span class="ss">visible: :all</span><span class="p">)</span>
-    <span class="k">end</span>
-    <span class="k">super</span>
-  <span class="k">end</span>
-<span class="k">end</span>
-
-<span class="no">Capybara</span><span class="o">::</span><span class="no">Node</span><span class="o">::</span><span class="no">Element</span><span class="p">.</span><span class="nf">prepend</span> <span class="no">SystemTurboClick</span>
-</code></pre></div></div>
-
-<p>Now anytime that Capybara does a click event, it will first wait for Turbo to do its thing.</p>
-
-          ]]>
-        </description>
-        <link>https://island94.org/2026/03/a-bulletproof-wait_for_turbo-test-helper</link>
-        <guid isPermaLink="true">https://island94.org/2026/03/a-bulletproof-wait_for_turbo-test-helper</guid>
-        <pubDate>Fri, 06 Mar 2026 00:18:00 +0000</pubDate>
       </item>
   </channel>
 </rss>
