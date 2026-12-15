@@ -1,5 +1,5 @@
 ---
-title: "The best minutes to schedule your GitHub Actions to avoid delays"
+title: "The best and worst minutes to schedule your GitHub Actions to avoid delays"
 date: 2026-12-14 09:00 -0800
 published: true
 ---
