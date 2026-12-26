@@ -6,8 +6,14 @@ title: Contemporary Web Architecture - Infrequently Noted
 tags: []
 embedding:
   model: "sentence-transformers/all-MiniLM-L6-v2@1110a243:v3"
-  digest: "0a94a0cb87b05327"
-  vector: "/P/2Cg/5AP76AwEABvoA/wT8+/P2+/8C/ggE/QP9AgIECf/9/fkE//MD/Qr+9+78/P/8+QP09/0F9fcGAgUABwgK/QQB/vcAAAsF/fsB/fn7+gARAgYOAgP/Bv8MAgME//cDCvz9B/L6BAwMAv3+Avz6CPoGAgQQDAr5+QsBBwAK+vgKCPsGAPz9BQn/AgMAAQz//fz0CP8EBvsL+AQDAfQJ+gj8/v8F9/n5+v/1+f38+AgMAwT4AQL3CgoB+/f+AQT++f8D//0BA/n7AfoC/wvyCPsE/gf39wEA/Pz2DAD0AgAI+PwB/QECAP/7/v4G/OwBBgYC/vL/AvkHBfoK//7wAwAGDwEPAvsC/v8J9gX8+f4DBPv/AfYD/An6Af8C//H+BvD/BATz+wT+CQIKBwcD/P0EAfv9AgL5A/X8/wD/AwICDQYCD/sCBv4ACAACAPz8/AH+Bv8DBgYK/gD9Cf/zBwgB/fX9AAMGAgr7/v8F9Prz/hEA/wn/Ag0EBAT/"
+  digest: "5007516b9e8201a3"
+  vector: "/QH7CQ35AP/8BgX+Bv0EAwb6+/P1+gME+goE/gD4BgYIC/8C+vkD/vL9+gUA+ff7+f/z9gL09f4J+fn9AgP9CAkG+Aj//wL+/wgB/PoEBvv+/v4W+wQL//7+CPkIAQED/vkBCQEBAfD1AgkMBQD6Avv8C/kABAQRCAr9+QQBBQAG//sLCP0FBAAABw39AAP/+g0B/Pz2Cf4FAvoN/wIG/vYI+gn7+f0D+P37/gD9//b+/goLBgf7AALwBwYC+PcFAgYA9wIC/f38BPj6/f0A/w7zCgECAgr7+g0A/vr9DgD0/vwF+v76+AcD//wA//YB/+3+BAUK+fUACf0GBvoG+f/1/gAJCv0O/gAA/P0G+QD89/4CAfn/AvgC+Qz8BAAE//IBBfH9BAPz+wP///0EAAUCAQEE//35/gHz/PP+AAD9AAYBDQD9Df4BCAH6CwQC/fv8/gYBAP0NBAgN+gT9BAL2Bv0F/Pn3/AgFBAT/+wIC8fn2AhEG/gsC/AkJBAP9"
 ---
 
 > For "extra credit", use coverage tools to visualise the fraction and content of code that remains unused while traversing a full critical user journey. The results are often harrowing, but thankfully automation can be stood up to track it.5
+
+---
+
+The first commitment of management must be honesty to evidence.
+
+Reward folks who investigate deeply and make changes on the basis of better data (rather than marketing). Sometimes data doesn't make sense, or isn't correct. The job in these cases is to catalyse inquiry.
