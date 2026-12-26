@@ -18,6 +18,11 @@ on:
         description: 'Notes'
         required: false
         type: string
+# Run one at a time so each run checks out the previous run's bookmark before pushing to main.
+# `queue: max` keeps every pending run; the default would cancel all but the newest.
+concurrency:
+  group: ${{ github.workflow }}
+  queue: max
 jobs:
   new_bookmark:
     name: Create new bookmark
