@@ -17,3 +17,7 @@ embedding:
 The first commitment of management must be honesty to evidence.
 
 Reward folks who investigate deeply and make changes on the basis of better data (rather than marketing). Sometimes data doesn't make sense, or isn't correct. The job in these cases is to catalyse inquiry.
+
+---
+
+https://infrequently.org/2026/12/contemporary-web-architecture-repair-playbook/
