@@ -15,7 +15,9 @@ on:
       timezone: "America/Los_Angeles"
 ```
 
-Because GitHub's platform is running zillions of scheduled jobs all the time, they sometimes get a little... backed up and delayed. Sometimes for hours, usually tens of minutes. I did some empirical research to figure out the best times to schedule GitHub Actions to minimize delays.
+Because GitHub's platform is running zillions of scheduled jobs all the time, they sometimes get a little... backed up and delayed. Sometimes for hours, usually tens of minutes. 
+
+I did some empirical research to figure out the best times to schedule GitHub Actions to minimize delays.
 
 Takeaways:
 
