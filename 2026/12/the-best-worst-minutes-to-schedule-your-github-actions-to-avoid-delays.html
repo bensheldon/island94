@@ -96,7 +96,7 @@
   <div class="post-content" itemprop="articleBody">
     <p><a href="/uploads/2026/gha-delay-heatmap.png"><img src="/uploads/2026/gha-delay-heatmap.png" alt="Heatmap of median delay for each minute and hour UTC. Green is a short delay and red is a long delay." /></a></p>
 
-<p>GitHub Actions allow you to schedule when an action will be repeatedly triggered. For example, every morning GitHub Actions automatically scans my Docker images for CVEs using Trivvy, with a configuration block like this:</p>
+<p>GitHub Actions allow you to schedule when an action will be repeatedly triggered. For example, every morning GitHub Actions automatically scans my Docker images for CVEs using Trivy with a configuration block like this:</p>
 
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">on</span><span class="pi">:</span>
   <span class="na">schedule</span><span class="pi">:</span>
@@ -104,7 +104,9 @@
       <span class="na">timezone</span><span class="pi">:</span> <span class="s2">"</span><span class="s">America/Los_Angeles"</span>
 </code></pre></div></div>
 
-<p>Because GitHub’s platform is running zillions of scheduled jobs all the time, they sometimes get a little… backed up and delayed. Sometimes for hours, usually tens of minutes. I did some empirical research to figure out the best times to schedule GitHub Actions to minimize delays.</p>
+<p>Because GitHub’s platform is running zillions of scheduled jobs all the time, they sometimes get a little… backed up and delayed. Sometimes for hours, usually tens of minutes.</p>
+
+<p>I did some empirical research to figure out the best times to schedule GitHub Actions to minimize delays.</p>
 
 <p>Takeaways:</p>
 
@@ -147,9 +149,9 @@
       <ul>
           <li><a href="/2026/12/one-weird-trick-to-start-services-like-postgres-faster-on-github-actions">One weird trick to start services like Postgres faster on GitHub Actions</a></li>
           <li><a href="/2023/10/reflections-on-good-job-for-solid-queue">Reflections on GoodJob for Solid Queue</a></li>
-          <li><a href="/2020/08/goodjob-v1-2-multithreaded-queue-isolation-and-listen-notify">GoodJob v1.2: Multithreaded queue isolation and LISTEN/NOTIFY</a></li>
-          <li><a href="/2021/06/goodjob-updates-v15-v19">GoodJob Updates v1.5 - v1.9: Dashboard, daemonize, async_server, and graceful shutdowns</a></li>
           <li><a href="/2023/01/how-goodjob-s-cron-does-distributed-locks">How GoodJob&#39;s Cron does distributed locks</a></li>
+          <li><a href="/2009/07/different-strokes">Different Strokes</a></li>
+          <li><a href="/2023/06/rebuilding-concurrent-ruby-scheduledtask-event-and-timerset">Rebuilding Concurrent Ruby: ScheduledTask, Event, and TimerSet</a></li>
       </ul>
     </div>
 </div>

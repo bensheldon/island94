@@ -4,7 +4,7 @@ config:
 paths:
   "/":
     build_path: index.html
-    etag: W/"392dcc8f0980ef05037446d16e0ec369"
+    etag: W/"d8f7cabeb215ef36131584d1e1883ca9"
   "/redirects":
     build_path: redirects.html
     etag: W/"c65d6b2a50a008b551b1640f07fe5db5"
@@ -16,10 +16,10 @@ paths:
     etag: W/"a372308d622f573ab4125efbe1287c7b"
   "/search.json":
     build_path: search.json
-    etag: W/"cdc63ab3968f8be53e6bb741eb5860da"
+    etag: W/"79fc3df8cfe6a3112603499bb9e4308b"
   "/feed.xml":
     build_path: feed.xml
-    etag: W/"2de402d2058f570d30124f0fd1267ae3"
+    etag: W/"36730c73dd63c97dea50e44203173db2"
   "/sitemap.xml":
     build_path: sitemap.xml
     etag: W/"2df3adf651cf67dbac82e2d9045b545b"
@@ -42,7 +42,7 @@ paths:
     etag: W/"6c663ec8faad3825788d371e47a4a174"
   "/2026/12/the-best-worst-minutes-to-schedule-your-github-actions-to-avoid-delays":
     build_path: 2026/12/the-best-worst-minutes-to-schedule-your-github-actions-to-avoid-delays.html
-    etag: W/"f9b59189d58812e6742255b0e6b12881"
+    etag: W/"6d61a9f0dd754480d04589815afbbf39"
   "/uploads/2026/gha-delay-heatmap.png":
     build_path: uploads/2026/gha-delay-heatmap.png
   "/uploads/2026/gha-delay-spread-by-minute.png":
@@ -22250,7 +22250,7 @@ paths:
     etag: W/"c5846e7366817cb0fb499f7d264584eb"
   "/posts/1":
     build_path: posts/1.html
-    etag: W/"392dcc8f0980ef05037446d16e0ec369"
+    etag: W/"d8f7cabeb215ef36131584d1e1883ca9"
   "/posts/3":
     build_path: posts/3.html
     etag: W/"16863505fdbb0f2111567a5a7315e9e0"
