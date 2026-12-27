@@ -13,7 +13,7 @@
           <![CDATA[
           <p><a href="https://island94.org/uploads/2026/gha-delay-heatmap.png"><img src="https://island94.org/uploads/2026/gha-delay-heatmap.png" alt="Heatmap of median delay for each minute and hour UTC. Green is a short delay and red is a long delay."></a></p>
 
-<p>GitHub Actions allow you to schedule when an action will be repeatedly triggered. For example she’ll see how, every morning GitHub Actions automatically scans my Docker images for CVEs using Trivvy, with a configuration block like this:</p>
+<p>GitHub Actions allow you to schedule when an action will be repeatedly triggered. For example, every morning GitHub Actions automatically scans my Docker images for CVEs using Trivvy, with a configuration block like this:</p>
 
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">on</span><span class="pi">:</span>
   <span class="na">schedule</span><span class="pi">:</span>
