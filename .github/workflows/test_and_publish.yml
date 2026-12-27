@@ -23,6 +23,8 @@ jobs:
         with:
           bundler-cache: true
       - name: Lint
+        # On main, report lint failures without blocking the site from publishing.
+        continue-on-error: ${{ github.ref == 'refs/heads/main' }}
         run: bin/lint --nofix
       - name: "Node: Setup"
         uses: actions/setup-node@v7
