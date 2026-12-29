@@ -6,8 +6,8 @@ title: Contemporary Web Architecture - Infrequently Noted
 tags: []
 embedding:
   model: "sentence-transformers/all-MiniLM-L6-v2@1110a243:v3"
-  digest: "5007516b9e8201a3"
-  vector: "/QH7CQ35AP/8BgX+Bv0EAwb6+/P1+gME+goE/gD4BgYIC/8C+vkD/vL9+gUA+ff7+f/z9gL09f4J+fn9AgP9CAkG+Aj//wL+/wgB/PoEBvv+/v4W+wQL//7+CPkIAQED/vkBCQEBAfD1AgkMBQD6Avv8C/kABAQRCAr9+QQBBQAG//sLCP0FBAAABw39AAP/+g0B/Pz2Cf4FAvoN/wIG/vYI+gn7+f0D+P37/gD9//b+/goLBgf7AALwBwYC+PcFAgYA9wIC/f38BPj6/f0A/w7zCgECAgr7+g0A/vr9DgD0/vwF+v76+AcD//wA//YB/+3+BAUK+fUACf0GBvoG+f/1/gAJCv0O/gAA/P0G+QD89/4CAfn/AvgC+Qz8BAAE//IBBfH9BAPz+wP///0EAAUCAQEE//35/gHz/PP+AAD9AAYBDQD9Df4BCAH6CwQC/fv8/gYBAP0NBAgN+gT9BAL2Bv0F/Pn3/AgFBAT/+wIC8fn2AhEG/gsC/AkJBAP9"
+  digest: "97c9d5c6a68b01ab"
+  vector: "+gMACAv5+v33BgIEAfgEBQT++/X0AAEE+QsE//z3AwgFCgIH+/gD/vYB9wX//Pf7/P/4+AP7+QEH/PkBCAT+CAgI/AP+/v/9/gb/A/oDA/3//P4VAgYJ/AMABPoL/wIG/fgBCf8CBe71AwkSAf77Av38DPYAAv8PCAn/+gIFBgAFAfwLCvsI/gECDgz7/wL9+QwC/Pv6BvwGBv0P/wEIA/kJ9wX79/kB9gH7/wD3/ff/9wkLBgX2AwXyBAgJ+vkDAwUB9//7/v4ABff2/fr9/Q/yCgEAAQj7+wwC//n6DgD4+/4G+vv4/Qf9/fz9+/QF/ewBAgsK/fr/CfwGCPwI+QL6AAEGCP4IAgH+/QMD+QH89f0AAfkBBfsA+Az3BAMGAPUAA/P9BAXx+gQA/AEFAQP+/gMI/wH6/f3x/fL6/gD8AQACDfn9EwECAQP7Cv7/+wH7AQMDBfsNAwUL+wL7Agf3CP0E/fn5+wgFAgr++gX/8Pv9/A4A/gsDAQcDA/79"
 ---
 
 > For "extra credit", use coverage tools to visualise the fraction and content of code that remains unused while traversing a full critical user journey. The results are often harrowing, but thankfully automation can be stood up to track it.5
