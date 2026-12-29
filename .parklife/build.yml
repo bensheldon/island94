@@ -22,7 +22,7 @@ paths:
     etag: W/"36730c73dd63c97dea50e44203173db2"
   "/sitemap.xml":
     build_path: sitemap.xml
-    etag: W/"fc5c8c35ded1a472b85ae6114b064516"
+    etag: W/"4bf6e48df8e7b1110372c0b5f1420396"
   "/robots.txt":
     build_path: robots.txt
     etag: W/"bc3f5f94fa4fb061f9ba0cfdb5c499cf"
