@@ -23,6 +23,10 @@ if system("which mise")
 
     File.write(".ruby-version", "#{latest_ruby}\n")
     puts "Updated .ruby-version to #{latest_ruby}"
+
+    puts "Re-executing bin/upgrade under Ruby #{latest_ruby}..."
+    # A plain `ruby` would still be the old version, because mise puts its bin directory first in this process's PATH
+    exec("mise", "exec", "ruby@#{latest_ruby}", "--", "ruby", __FILE__)
   else
     puts "Ruby #{current_ruby} is already the latest stable version"
   end
