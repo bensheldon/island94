@@ -22,6 +22,7 @@ gem "rake"
 gem "rouge"
 gem "sassc-rails"
 gem "sprockets-rails"
+gem "tokenizers", github: "ankane/tokenizers-ruby", ref: "1e8b4e064c" # used by informers; 0.7.0 doesn't compile on Ruby 4.1, switch back to a release once 0.7.1 is out
 gem "turbo-rails", "~> 2.0"
 gem "vernier"
 gem "vite_plugin_legacy"
@@ -42,3 +43,10 @@ group :development, :test do
   gem "rubocop-rspec", require: false
   gem "rubocop-rspec_rails", require: false
 end
+
+# Upgrade past dependency limits that are stricter than what the parent gem needs.
+# An override replaces every gem's requirement on its target, so remove each one once its parent allows the new version.
+override "diff-lcs", version: "~> 2.0" # until rspec 4: rspec-expectations and rspec-mocks 3.13 require < 2.0
+override "dry-cli", version: "~> 2.0" # until vite_ruby allows it: 3.11.1 requires < 2
+override "marcel", version: "~> 2.0" # until Rails 8.2: activestorage 8.1 requires ~> 1.0
+override "nokogiri", version: "~> 1.20" # until metainspector allows it: 6.0.1 requires ~> 1.19.5
