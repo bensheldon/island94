@@ -86,6 +86,48 @@ RSpec.describe Editor::Markdown do
     expect(markdown).to include("~5 minutes")
   end
 
+  describe "spaces that Lexxy writes as non-breaking spaces" do
+    it "keeps the original Markdown when they start a line" do
+      original = "Some text.\n  ![Alt](/image.jpg)\n  More text."
+      html = %(<p>Some text.<br>&nbsp;<action-text-attachment content-type="text/html" content='<img src="/image.jpg" alt="Alt">'></action-text-attachment><br>&nbsp;More text.</p>)
+
+      expect(described_class.to_markdown(html, original: original)).to eq original
+    end
+
+    it "turns them back into plain spaces" do
+      expect(described_class.to_markdown("<p>&nbsp;One &nbsp;two.<br><em>&nbsp;Three</em></p>")).to eq "One two.\n _Three_"
+    end
+
+    it "keeps non-breaking spaces the author wrote" do
+      expect(described_class.to_markdown("<p>10&nbsp;km&nbsp;&nbsp;away</p>")).to eq "10\u00a0km\u00a0\u00a0away"
+    end
+  end
+
+  describe "neighboring links to the same address, which Lexxy joins" do
+    let(:original) { "See [Philanthropy, in](https://example.com)_[The Good Society](https://example.com)_ today." }
+    let(:html) { '<p>See <a href="https://example.com">Philanthropy, in<em>The Good Society</em></a> today.</p>' }
+
+    it "keeps the original Markdown when unchanged" do
+      expect(described_class.to_markdown(html, original: original)).to eq original
+    end
+
+    it "keeps the link and emphasis when the paragraph is edited" do
+      markdown = described_class.to_markdown(html.sub("today", "now"), original: original)
+
+      expect(markdown).to eq "See [Philanthropy, in*The Good Society*](https://example.com) now."
+      expect(described_class.to_html(markdown)).to include "in<em>The Good Society</em></a>"
+    end
+
+    it "keeps links to different addresses separate" do
+      markdown = "[a](https://example.com/a)[b](https://example.com/b)"
+      expect(described_class.to_markdown(described_class.to_html(markdown))).to eq markdown
+    end
+  end
+
+  it "uses asterisks for italics that touch a word" do
+    expect(described_class.to_markdown("<p>un<em>frigging</em>believable <em>really </em>so</p>")).to eq "un*frigging*believable _really_ so"
+  end
+
   it "escapes text that would start a heading or list" do
     expect(described_class.to_markdown("<p># not a heading</p><p>1. not a list</p>")).to eq "\\# not a heading\n\n1\\. not a list"
   end
