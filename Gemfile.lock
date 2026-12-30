@@ -1,7 +1,15 @@
+GIT
+  remote: https://github.com/ankane/tokenizers-ruby.git
+  revision: 1e8b4e064c888e3cfee256acf48b2600eda9146f
+  ref: 1e8b4e064c
+  specs:
+    tokenizers (0.7.0)
+      rb_sys
+
 GEM
   remote: https://rubygems.org/
   specs:
-    action_text-trix (2.1.19)
+    action_text-trix (2.1.21)
       railties
     actioncable (8.1.4.1)
       actionpack (= 8.1.4.1)
@@ -75,19 +83,19 @@ GEM
       securerandom (>= 0.3)
       tzinfo (~> 2.0, >= 2.0.5)
       uri (>= 0.13.1)
-    addressable (2.9.2)
+    addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     ast (2.4.3)
     base64 (0.3.0)
-    better_html (2.2.0)
+    better_html (2.2.1)
       actionview (>= 7.0)
       activesupport (>= 7.0)
       ast (~> 2.0)
       erubi (~> 1.4)
       parser (>= 2.4)
       smart_properties
-    bigdecimal (4.1.3)
-    bootsnap (1.26.2)
+    bigdecimal (4.1.4)
+    bootsnap (1.27.1)
       msgpack (~> 1.5)
     bootstrap (5.3.8)
       popper_js (>= 2.11.8, < 3)
@@ -105,17 +113,17 @@ GEM
       concurrent-ruby (>= 1.3.7)
     concurrent-ruby (1.3.8)
     connection_pool (3.0.3)
-    crass (1.0.8)
-    csv (3.3.7)
-    cuprite (0.21)
+    crass (1.0.10)
+    csv (3.4.0)
+    cuprite (1.0)
       capybara (~> 3.0)
-      ferrum (~> 0.21.0)
-    date (3.6.0)
+      ferrum (~> 1.0)
+    date (3.7.1)
     diff-lcs (1.6.2)
-    domain_name (0.7.20261117)
-    drb (2.2.3)
+    domain_name (0.7.20261223)
+    drb (2.3.2)
     dry-cli (1.4.1)
-    erb (6.0.7)
+    erb (6.1.0)
     erb_lint (0.9.0)
       activesupport
       better_html (>= 2.0.1)
@@ -124,7 +132,7 @@ GEM
       rubocop (>= 1)
       smart_properties
     erubi (1.13.1)
-    faraday (2.15.1)
+    faraday (2.17.0)
       faraday-net_http (>= 2.0, < 3.6)
       json
       logger
@@ -138,27 +146,27 @@ GEM
     faraday-gzip (3.2.0)
       faraday (>= 2.0, < 3)
       zlib (~> 3.0)
-    faraday-http-cache (3.0.0)
+    faraday-http-cache (3.0.1)
       faraday (>= 0.8)
     faraday-net_http (3.5.0)
       net-http (~> 0.5)
     faraday-retry (2.4.0)
       faraday (~> 2.0)
     fastimage (2.4.3)
-    ferrum (0.21.0)
-      addressable (~> 2.5)
+    ferrum (1.0.0)
+      addressable (~> 2.10)
       base64 (~> 0.2)
-      concurrent-ruby (~> 1.1)
-      websocket-driver (~> 0.7)
+      concurrent-ruby (~> 1.3, >= 1.3.7)
+      websocket-driver (~> 0.9, >= 0.9.1)
     ffi (1.17.4)
     ffi (1.17.4-arm64-darwin)
     ffi (1.17.4-x86_64-linux-gnu)
     front_matter_parser (1.0.1)
-    globalid (1.4.0)
+    globalid (1.5.0)
       activesupport (>= 6.1)
-    herb (0.11.2)
-    herb (0.11.2-arm64-darwin)
-    herb (0.11.2-x86_64-linux-gnu)
+    herb (0.12.0)
+    herb (0.12.0-arm64-darwin)
+    herb (0.12.0-x86_64-linux-gnu)
     http-cookie (1.1.6)
       domain_name (~> 0.5)
     i18n (1.15.2)
@@ -166,13 +174,13 @@ GEM
     informers (1.3.0)
       onnxruntime (>= 0.9)
       tokenizers (>= 0.6)
-    io-console (0.9.5)
+    io-console (0.9.6)
     irb (1.19.0)
       pp (>= 0.6.0)
       prism (>= 1.3.0)
       rdoc (>= 4.0.0)
       reline (>= 0.4.2)
-    json (3.2.0)
+    json (3.3.2)
     kramdown (2.6.1)
       rexml (>= 3.4.4)
     kramdown-parser-gfm (1.1.0)
@@ -198,8 +206,8 @@ GEM
       mixlib-config
       mixlib-shellout
       uri
-    metainspector (6.0.0)
-      addressable (~> 2.9.1)
+    metainspector (6.0.1)
+      addressable (>= 2.9.1, < 2.11)
       base64 (~> 0.3)
       faraday (~> 2.14, >= 2.14.3)
       faraday-cookie_jar (~> 0.0)
@@ -221,13 +229,13 @@ GEM
       tomlrb
     mixlib-shellout (3.4.10)
       chef-utils
-    msgpack (1.8.7)
+    msgpack (1.8.8)
     mutex_m (0.3.0)
     nesty (1.0.2)
-    net-http (0.10.0)
+    net-http (0.11.1)
       net-protocol (>= 0.3.0)
       uri (>= 0.11.1)
-    net-imap (0.6.8)
+    net-imap (0.7.0)
       date
       net-protocol
     net-pop (0.1.2)
@@ -236,22 +244,18 @@ GEM
       timeout
     net-smtp (0.5.2)
       net-protocol
-    nio4r (2.7.5)
-    nokogiri (1.19.7)
+    nio4r (2.8.1)
+    nokogiri (1.19.8)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
-    nokogiri (1.19.7-arm64-darwin)
-      racc (~> 1.4)
-    nokogiri (1.19.7-x86_64-linux-gnu)
-      racc (~> 1.4)
-    numo-narray-alt (0.12.0)
+    numo-narray-alt (0.12.1)
     onnxruntime (0.11.9)
       ffi
     onnxruntime (0.11.9-arm64-darwin)
       ffi
     onnxruntime (0.11.9-x86_64-linux)
       ffi
-    parallel (2.3.0)
+    parallel (2.3.1)
     parklife (0.9.0)
       nokogiri
       rack-test
@@ -266,11 +270,9 @@ GEM
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)
-    prism (2.1.0)
-    prism (2.1.0-arm64-darwin)
-    prism (2.1.0-x86_64-linux-gnu)
+    prism (2.3.0)
     public_suffix (7.1.0)
-    puma (8.1.3)
+    puma (8.2.1)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
@@ -318,30 +320,30 @@ GEM
     rake-compiler-dock (1.12.0)
     rb_sys (0.9.130)
       rake-compiler-dock (= 1.12.0)
-    rbs (4.2.0)
+    rbs (4.4.1)
       logger
       prism (>= 1.6.0)
       tsort
-    rdoc (8.1.0)
+    rdoc (8.2.0)
       erb
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
       tsort
-    regexp_parser (2.13.4)
-    reline (0.7.0)
-      io-console (~> 0.5)
-    rexml (3.4.4)
+    regexp_parser (2.14.1)
+    reline (0.8.0)
+      io-console (~> 0.9)
+    rexml (3.5.3)
     rouge (5.1.0)
       strscan (~> 3.1)
-    rspec-core (3.13.7)
+    rspec-core (3.13.8)
       rspec-support (~> 3.13.0)
-    rspec-expectations (3.13.6)
+    rspec-expectations (3.13.7)
       diff-lcs (>= 1.2.0, < 2.0)
       rspec-support (~> 3.13.0)
-    rspec-mocks (3.13.9)
+    rspec-mocks (3.13.10)
       diff-lcs (>= 1.2.0, < 2.0)
       rspec-support (~> 3.13.0)
-    rspec-rails (8.1.0)
+    rspec-rails (8.1.2)
       actionpack (>= 7.2)
       activesupport (>= 7.2)
       railties (>= 7.2)
@@ -349,7 +351,7 @@ GEM
       rspec-expectations (>= 3.13.0, < 5.0.0)
       rspec-mocks (>= 3.13.0, < 5.0.0)
       rspec-support (>= 3.13.0, < 5.0.0)
-    rspec-support (3.13.8)
+    rspec-support (3.13.9)
     rubocop (1.93.0)
       json (>= 2.3)
       language_server-protocol (~> 3.17.0.2)
@@ -388,7 +390,7 @@ GEM
     rubocop-rspec (3.11.0)
       lint_roller (~> 1.1)
       rubocop (~> 1.92)
-    rubocop-rspec_rails (2.33.0)
+    rubocop-rspec_rails (2.34.0)
       lint_roller (~> 1.1)
       rubocop (~> 1.89)
       rubocop-rspec (~> 3.5)
@@ -411,14 +413,10 @@ GEM
       actionpack (>= 6.1)
       activesupport (>= 6.1)
       sprockets (>= 3.0.0)
-    strscan (3.1.8)
+    strscan (3.2.1)
     thor (1.5.0)
-    tilt (2.9.0)
+    tilt (2.10.0)
     timeout (0.6.1)
-    tokenizers (0.7.0)
-      rb_sys
-    tokenizers (0.7.0-arm64-darwin)
-    tokenizers (0.7.0-x86_64-linux)
     tomlrb (3.0.0)
     tsort (0.2.0)
     turbo-rails (2.0.23)
@@ -429,9 +427,9 @@ GEM
     unicode-display_width (3.3.0)
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
-    uri (1.1.2)
+    uri (1.1.4)
     useragent (0.16.11)
-    vernier (1.12.0)
+    vernier (1.13.1)
     vite_plugin_legacy (3.0.2)
       vite_ruby (~> 3.0, >= 3.0.4)
     vite_rails (3.11.1)
@@ -449,14 +447,15 @@ GEM
     websocket-extensions (0.3.0)
     xpath (3.2.0)
       nokogiri (~> 1.8)
-    zeitwerk (2.8.3)
-    zlib (3.3.0)
+    zeitwerk (2.8.4)
+    zlib (3.3.3)
 
 PLATFORMS
   arm64-darwin-22
   arm64-darwin-23
   arm64-darwin-24
   arm64-darwin-25
+  arm64-darwin-27
   x86_64-linux
 
 DEPENDENCIES
@@ -491,13 +490,14 @@ DEPENDENCIES
   rubocop-rspec_rails
   sassc-rails
   sprockets-rails
+  tokenizers!
   turbo-rails (~> 2.0)
   vernier
   vite_plugin_legacy
   vite_rails
 
 RUBY VERSION
-  ruby 4.0.6
+  ruby 4.1.0
 
 BUNDLED WITH
-  4.0.17
+  4.1.4

@@ -22,6 +22,7 @@ gem "rake"
 gem "rouge"
 gem "sassc-rails"
 gem "sprockets-rails"
+gem "tokenizers", github: "ankane/tokenizers-ruby", ref: "1e8b4e064c" # used by informers; 0.7.0 doesn't compile on Ruby 4.1, switch back to a release once 0.7.1 is out
 gem "turbo-rails", "~> 2.0"
 gem "vernier"
 gem "vite_plugin_legacy"

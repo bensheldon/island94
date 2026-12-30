@@ -20,9 +20,6 @@ module Island94
     # Initialize configuration defaults for originally generated Rails version.
     config.load_defaults 8.0
 
-    # `to_time` will always preserve the full timezone rather than offset of the receiver in Rails 8.1.
-    config.active_support.to_time_preserves_timezone = :zone
-
     # Please, add to the `ignore` list any other `lib` subdirectories that do
     # not contain `.rb` files, or that should not be reloaded or eager loaded.
     # Common ones are `templates`, `generators`, or `middleware`, for example.

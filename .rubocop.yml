@@ -18,7 +18,7 @@ inherit_mode:
     - Include
 
 AllCops:
-  TargetRubyVersion: "3.4"
+  TargetRubyVersion: "4.1"
   DisplayCopNames: true
   DisplayStyleGuide: true
   Include:
