@@ -104,6 +104,7 @@ module Editor
     # Lexical splits formatting at link boundaries (<em>a </em><a><em>b</em></a>),
     # so hoist formatting out of links and merge adjacent identical formatting.
     def self.normalize_formatting(fragment)
+      merge_adjacent_links(fragment)
       fragment.css("a").each do |link|
         while link.element_children.one? && FORMATTING_TAGS.include?(link.element_children.first.name) && link.children.one?
           format = link.element_children.first
@@ -142,6 +143,31 @@ module Editor
         end
       end
     end
+
+    # Lexxy joins neighboring links to the same address, even when their formatting
+    # differs: <a>a</a><em><a>b</a></em> becomes <a>a<em>b</em></a>.
+    def self.merge_adjacent_links(fragment)
+      move_formatting_into_links(fragment)
+      fragment.css("a").each do |link|
+        while (sibling = link.next_sibling) && sibling.name == "a" && sibling["href"] == link["href"] && sibling["title"] == link["title"]
+          link.add_child(sibling.children)
+          sibling.remove
+        end
+      end
+    end
+    private_class_method :merge_adjacent_links
+
+    def self.move_formatting_into_links(fragment)
+      fragment.css("a").each do |link|
+        while FORMATTING_TAGS.include?(link.parent.name) && link.parent.children.one?
+          format = link.parent
+          format.replace(link)
+          format.children = link.children
+          link.children = format
+        end
+      end
+    end
+    private_class_method :move_formatting_into_links
 
     LIST_ITEM = /\A\s*([-*+]|\d+\.)\s/
     private_constant :LIST_ITEM
@@ -198,6 +224,7 @@ module Editor
 
     class Converter
       HEADINGS = %w[h1 h2 h3 h4 h5 h6].freeze
+      INLINE_TAGS = [*FORMATTING_TAGS, "a", "span"].freeze
 
       def initialize(bullet: "-", italic: "_", html_blockquote: nil)
         @bullet = bullet
@@ -296,11 +323,11 @@ module Editor
       def inline_node(node)
         case node.name
         when "text"
-          text = escape(node.text.gsub(/\s*\n\s*/, " ").squeeze(" "))
+          text = escape(decode_spaces(node).gsub(/\s*\n\s*/, " ").squeeze(" "))
           node.previous_sibling&.name == "br" ? text.lstrip : text
         when "br" then "\n"
         when "strong", "b" then wrap(node, "**", %w[strong b])
-        when "em", "i" then wrap(node, @italic, %w[em i])
+        when "em", "i" then wrap(node, touches_word?(node) ? "*" : @italic, %w[em i])
         when "s", "del", "strike" then wrap(node, "~~", %w[s del strike])
         when "code" then code_span(node.text)
         when "a" then "[#{inline(node.children)}](#{node['href']}#{%( "#{node['title']}") if node['title'].present?})"
@@ -311,6 +338,24 @@ module Editor
           # Keep the content of wrappers like <p> and Lexical's styled <span>s.
           inline(node.children)
         end
+      end
+
+      # Lexxy writes spaces that HTML would collapse as non-breaking spaces: in runs
+      # that mix both kinds, and at the start of a line. Others are the author's own.
+      def decode_spaces(node)
+        text = node.text.gsub(/[ \u00a0]{2,}/) { |run| run.include?(" ") ? " " : run }
+        starts_line?(node) ? text.sub(/\A\u00a0(?!\u00a0)/, " ") : text
+      end
+
+      def starts_line?(node)
+        node = node.parent while node.previous_sibling.nil? && node.parent && INLINE_TAGS.include?(node.parent.name)
+        node.previous_sibling.nil? || node.previous_sibling.name == "br"
+      end
+
+      # Underscores aren't emphasis when they touch a word, but asterisks are.
+      def touches_word?(node)
+        before, after = [node.previous_sibling, node.next_sibling].map { |sibling| sibling.text if sibling&.text? }
+        (before.to_s.match?(/\w\z/) && node.text.match?(/\A\S/)) || (after.to_s.match?(/\A\w/) && node.text.match?(/\S\z/))
       end
 
       # Emphasis markers must hug their content, so edge whitespace is moved outside of them.

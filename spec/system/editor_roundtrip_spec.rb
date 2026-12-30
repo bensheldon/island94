@@ -34,8 +34,17 @@ RSpec.describe "Editor Markdown round-trip", :js do
         false
       end
 
-      # 81 posts currently change, mostly in ways that render identically.
-      expect(changed.size).to be <= 81, "#{changed.size} of #{documents.size} posts changed; see #{output}"
+      # These 79 posts use Markdown that Lexxy or the converter can't represent.
+      # About half still render the same (indented fences, hard-wrapped lines,
+      # list markers, emphasis around links). In the rest:
+      # - items of a loose list lose their paragraphs
+      # - quotes, code, and lists nested in a list item move out of it
+      # - bold and italics split around, or are dropped from, inline code and links
+      # - a <br> in an HTML blockquote or beside a block becomes a plain line or paragraph
+      # - blank lines at the start of a code block, empty quotes, and javascript: links are dropped
+      # If the count grows, compare the new posts' files in tmp/editor-roundtrip
+      # before accepting them: a Lexxy upgrade may have changed the HTML it exports.
+      expect(changed.size).to be <= 79, "#{changed.size} of #{documents.size} posts changed; see #{output}"
     end
   end
 end
