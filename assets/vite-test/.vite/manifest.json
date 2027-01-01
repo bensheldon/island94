@@ -1,48 +1,48 @@
 {
   "../../__vite-optional-peer-dep:@rails/activestorage:@37signals/lexxy-legacy": {
-    "file": "assets/lexxy-legacy-CRoJ7LJF.js",
+    "file": "assets/lexxy-legacy-CzigDBFX.js",
     "name": "lexxy",
     "src": "../../__vite-optional-peer-dep:@rails/activestorage:@37signals/lexxy-legacy",
     "isDynamicEntry": true
   },
   "../../engines/editor/app/javascript/editor-legacy.js": {
-    "file": "assets/editor-legacy-DyJDpVwZ.js",
+    "file": "assets/editor-legacy-DL2vPcbQ.js",
     "name": "engines/editor/app/javascript/editor.js",
     "src": "../../engines/editor/app/javascript/editor-legacy.js",
     "isEntry": true,
     "imports": [
-      "_dist-legacy-COZnWKex.js"
+      "_dist-legacy-CilC1qPv.js"
     ],
     "dynamicImports": [
       "../../__vite-optional-peer-dep:@rails/activestorage:@37signals/lexxy-legacy"
     ]
   },
   "../../node_modules/@rails/actioncable/src/index-legacy.js": {
-    "file": "assets/src-legacy-CQ-iPgvu.js",
+    "file": "assets/src-legacy-C7OlhP9a.js",
     "name": "src",
     "src": "../../node_modules/@rails/actioncable/src/index-legacy.js",
     "isDynamicEntry": true
   },
   "../../vite/legacy-polyfills-legacy": {
-    "file": "assets/polyfills-legacy-Cm6WbT8K.js",
+    "file": "assets/polyfills-legacy-kx1sS_el.js",
     "name": "polyfills",
     "src": "../../vite/legacy-polyfills-legacy",
     "isEntry": true
   },
-  "_dist-legacy-COZnWKex.js": {
-    "file": "assets/dist-legacy-COZnWKex.js",
+  "_dist-legacy-CilC1qPv.js": {
+    "file": "assets/dist-legacy-CilC1qPv.js",
     "name": "dist",
     "dynamicImports": [
       "../../node_modules/@rails/actioncable/src/index-legacy.js"
     ]
   },
   "entrypoints/application-legacy.js": {
-    "file": "assets/application-legacy-CNzWmSuX.js",
+    "file": "assets/application-legacy-B8X-77XG.js",
     "name": "entrypoints/application.js",
     "src": "entrypoints/application-legacy.js",
     "isEntry": true,
     "imports": [
-      "_dist-legacy-COZnWKex.js"
+      "_dist-legacy-CilC1qPv.js"
     ]
   },
   "../../__vite-optional-peer-dep:@rails/activestorage:@37signals/lexxy": {
@@ -52,25 +52,25 @@
     "isDynamicEntry": true
   },
   "../../engines/editor/app/javascript/editor.js": {
-    "file": "assets/editor-CEesXdt5.js",
+    "file": "assets/editor-CjSAilD3.js",
     "name": "engines/editor/app/javascript/editor.js",
     "src": "../../engines/editor/app/javascript/editor.js",
     "isEntry": true,
     "imports": [
-      "_dist-CnXreZ_5.js"
+      "_dist-BB3gz_zR.js"
     ],
     "dynamicImports": [
       "../../__vite-optional-peer-dep:@rails/activestorage:@37signals/lexxy"
     ],
     "css": [
-      "assets/editor--do-0pvw.css"
+      "assets/editor-DHYX8aph.css"
     ],
     "assets": [
       "assets/harper_wasm_bg-BnO2gAsz.wasm"
     ]
   },
   "../../node_modules/@rails/actioncable/src/index.js": {
-    "file": "assets/src-C1JqOUCD.js",
+    "file": "assets/src-ByVtjIh8.js",
     "name": "src",
     "src": "../../node_modules/@rails/actioncable/src/index.js",
     "isDynamicEntry": true
@@ -79,20 +79,20 @@
     "file": "assets/harper_wasm_bg-BnO2gAsz.wasm",
     "src": "../../node_modules/harper.js/dist/harper_wasm_bg.wasm"
   },
-  "_dist-CnXreZ_5.js": {
-    "file": "assets/dist-CnXreZ_5.js",
+  "_dist-BB3gz_zR.js": {
+    "file": "assets/dist-BB3gz_zR.js",
     "name": "dist",
     "dynamicImports": [
       "../../node_modules/@rails/actioncable/src/index.js"
     ]
   },
   "entrypoints/application.js": {
-    "file": "assets/application-CqyPxXAN.js",
+    "file": "assets/application-o-bmXpr-.js",
     "name": "entrypoints/application.js",
     "src": "entrypoints/application.js",
     "isEntry": true,
     "imports": [
-      "_dist-CnXreZ_5.js"
+      "_dist-BB3gz_zR.js"
     ]
   }
 }
