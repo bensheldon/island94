@@ -10,7 +10,7 @@ paths:
     etag: W/"7a518eadce080dbad9eab24a9ee82c87"
   "/bookmarks":
     build_path: bookmarks.html
-    etag: W/"efea16e17b2502c21570ab8a196a87fc"
+    etag: W/"1845ecfcdc64cd2db2bd16f6978078bf"
   "/search":
     build_path: search.html
     etag: W/"a88ba611b411ab4b79d8862a797b78b3"
@@ -3708,6 +3708,9 @@ paths:
     build_path: 2025/1/how-im-thinking-about-ai-llms.html
   "/2025/1/living-parklife-with-rails-coming-from-jekyll":
     build_path: 2025/1/living-parklife-with-rails-coming-from-jekyll.html
+  "/bookmarks/2027/01/randsinrepose-com-archives-badge-commandments":
+    build_path: bookmarks/2027/01/randsinrepose-com-archives-badge-commandments.html
+    etag: W/"ff9b85a1aa63f777325866ecb397a930"
   "/bookmarks/2027/01/rebeccawilliams-info-talking-about-ai-without-talking-about-ai":
     build_path: bookmarks/2027/01/rebeccawilliams-info-talking-about-ai-without-talking-about-ai.html
     etag: W/"1c8494769d00fca454c59ece0af81b2a"
@@ -3869,7 +3872,7 @@ paths:
     etag: W/"3380773c7f5ad900bb44c8c21fa97bca"
   "/bookmarks/2026/10/louisedeason-substack-com-p-seven-phrases-i-stole-from-staff":
     build_path: bookmarks/2026/10/louisedeason-substack-com-p-seven-phrases-i-stole-from-staff.html
-    etag: W/"271b5f5df9bc6b9761e6975321d074ff"
+    etag: W/"7b85bc14c0091922e49f2af945305001"
   "/bookmarks/2026/10/newsletter-techworld-with-milan-com-p-why-most-of-what-you-build-creates":
     build_path: bookmarks/2026/10/newsletter-techworld-with-milan-com-p-why-most-of-what-you-build-creates.html
     etag: W/"bfe41c8789ff278a098840fdabf77688"
@@ -4037,7 +4040,7 @@ paths:
     etag: W/"ae4564a18ac8b45f2513e2ad5c21eb72"
   ? "/bookmarks/2026/09/statmodeling-stat-columbia-edu-2026-09-02-yale-med-school-prof-tells-his-postdocs-work-extra-hours-at-my-command-or-youre-no-better-than-the-guy-who-c"
   : build_path: bookmarks/2026/09/statmodeling-stat-columbia-edu-2026-09-02-yale-med-school-prof-tells-his-postdocs-work-extra-hours-at-my-command-or-youre-no-better-than-the-guy-who-c.html
-    etag: W/"fbb39dc3a168f7bdd746e16a55b8f0e9"
+    etag: W/"e1cfb17eb4062933cac52ed7c6a46048"
   "/bookmarks/2026/08/www-wheresyoured-at-the-ai-haters-manifesto":
     build_path: bookmarks/2026/08/www-wheresyoured-at-the-ai-haters-manifesto.html
     etag: W/"f74fcc6d0934ee70c7340a7e0374d52a"
@@ -4121,7 +4124,7 @@ paths:
     etag: W/"821063c25b325a52bb6b9cb78457e419"
   "/bookmarks/2026/08/www-jonloomer-com-15-years-facebook-meta-advertising":
     build_path: bookmarks/2026/08/www-jonloomer-com-15-years-facebook-meta-advertising.html
-    etag: W/"7d8046f3f01cd65a46f2c76deff32ed8"
+    etag: W/"a369fc1edb28010a7a21e16975201258"
   "/bookmarks/2026/08/bullypulpit-substack-com-p-tuesday-never-comes":
     build_path: bookmarks/2026/08/bullypulpit-substack-com-p-tuesday-never-comes.html
     etag: W/"72571136181c929f39a8bb1627b5bb7a"
@@ -4130,7 +4133,7 @@ paths:
     etag: W/"fbb1a46b49ca44721d1de9e5e520a0cf"
   "/bookmarks/2026/07/dannykatch-substack-com-p-we-used-to-be-able-to-buy-things":
     build_path: bookmarks/2026/07/dannykatch-substack-com-p-we-used-to-be-able-to-buy-things.html
-    etag: W/"a96ef8abd78b185db675c4fb809e4d57"
+    etag: W/"b6ee77429d2c0fbaeebf9d5402a27ccb"
   "/bookmarks/2026/07/www-hamiltonnolan-com-p-i-dont-know-how-you-can-look-at-minneapolis":
     build_path: bookmarks/2026/07/www-hamiltonnolan-com-p-i-dont-know-how-you-can-look-at-minneapolis.html
     etag: W/"271cc4b169fefae6a1a4a394f7557200"
@@ -4496,7 +4499,7 @@ paths:
     etag: W/"e1d960000c870694b1cf36451399d3a9"
   ? "/bookmarks/2025/12/statmodeling-stat-columbia-edu-2025-12-23-the-problems-with-popular-internet-heuristics-such-as-hanlons-razor-steelmanning-and-godwins-law-all-of-which"
   : build_path: bookmarks/2025/12/statmodeling-stat-columbia-edu-2025-12-23-the-problems-with-popular-internet-heuristics-such-as-hanlons-razor-steelmanning-and-godwins-law-all-of-which.html
-    etag: W/"ec7ef708e488ea60d8ae4981f5606941"
+    etag: W/"ac296493a05dc152e80d487133f00855"
   "/bookmarks/2025/12/cutlefish-substack-com-p-tbm-395-words-damned-words":
     build_path: bookmarks/2025/12/cutlefish-substack-com-p-tbm-395-words-damned-words.html
     etag: W/"4c54e9535000a72cbdf7dc10ab584b22"
@@ -4610,7 +4613,7 @@ paths:
     etag: W/"8d14c1a7586de643ad670288e8a0db8e"
   "/bookmarks/2025/09/cutlefish-substack-com-p-tbm-380-but-we-have-to-try-something":
     build_path: bookmarks/2025/09/cutlefish-substack-com-p-tbm-380-but-we-have-to-try-something.html
-    etag: W/"b7e37557b1dadd2f97954ad0cc2bd2ea"
+    etag: W/"c4914c07e4a94fe625de92e5a35bf725"
   "/bookmarks/2025/09/www-lukew-com-ff-entry-asp-2125":
     build_path: bookmarks/2025/09/www-lukew-com-ff-entry-asp-2125.html
     etag: W/"fc3a5b888da8baee547547a8f8ff36ec"
@@ -5147,7 +5150,7 @@ paths:
     etag: W/"0029f3988b635132fedc5ed6996b0465"
   "/bookmarks/2025/02/www-reddit-com-r-simcity4-comments-1ig7jxe-after-17-years-i-fulfilled-one-bat-request-from":
     build_path: bookmarks/2025/02/www-reddit-com-r-simcity4-comments-1ig7jxe-after-17-years-i-fulfilled-one-bat-request-from.html
-    etag: W/"80b71abcdd4d1ea94f4ad9fade0ba92d"
+    etag: W/"905af670aa6e892faa76a75771ad00f8"
   "/bookmarks/2025/02/simonwillison-net-2025-feb-6-the-future-belongs-to-idea-guys-who-can-just-do-things-atom-everything":
     build_path: bookmarks/2025/02/simonwillison-net-2025-feb-6-the-future-belongs-to-idea-guys-who-can-just-do-things-atom-everything.html
     etag: W/"4f9a81b0ac0c63f02f5e7f15a4b30fdf"
@@ -5273,7 +5276,7 @@ paths:
     etag: W/"34196502fef30373612d2e3ca790a45b"
   "/bookmarks/2024/10/statmodeling-stat-columbia-edu-2024-10-04-22-revision-prompts-from-matthew-salesses":
     build_path: bookmarks/2024/10/statmodeling-stat-columbia-edu-2024-10-04-22-revision-prompts-from-matthew-salesses.html
-    etag: W/"2eb64fc3b71eb28676603a16a33d0db0"
+    etag: W/"c0dbfe6610e855c688976c5a5a771f78"
   "/bookmarks/2024/10/www-smashingmagazine-com-2024-10-interview-bjorn-ottosson-creator-oklab-color-space":
     build_path: bookmarks/2024/10/www-smashingmagazine-com-2024-10-interview-bjorn-ottosson-creator-oklab-color-space.html
     etag: W/"4cd14d9592dbac2ff6be8790d04d6c06"
@@ -5576,7 +5579,7 @@ paths:
     etag: W/"68a64c698ccfdc28a60c1ac7164cd4c9"
   "/bookmarks/2024/03/www-youtube-com-watch-v-w8zeoq9ltqu":
     build_path: bookmarks/2024/03/www-youtube-com-watch-v-w8zeoq9ltqu.html
-    etag: W/"35165ac1afde77e484b304ca7975c5aa"
+    etag: W/"f81fdbfce0e6e1f71392fb0168948ed4"
   "/bookmarks/2024/03/alexharri-com-blog-jsdoc-as-an-alternative-typescript-syntax":
     build_path: bookmarks/2024/03/alexharri-com-blog-jsdoc-as-an-alternative-typescript-syntax.html
     etag: W/"c8ef221c65fcbd0025067aa081e4d37e"
@@ -5843,7 +5846,7 @@ paths:
     etag: W/"98a62fc9b23d1e1f1696de46ed44a94c"
   "/bookmarks/2023/08/clearleft-com-thinking-supporting-your-customer-support-staff-with-internal-service-design":
     build_path: bookmarks/2023/08/clearleft-com-thinking-supporting-your-customer-support-staff-with-internal-service-design.html
-    etag: W/"55659ae1d3002ff42ad4dcbefd4de44f"
+    etag: W/"a42de953e185777ac1db44f79d52f990"
   "/bookmarks/2023/08/unwinnable-com-2023-08-16-what-does-it-mean-to-be-wholesome-in-2023-an-analysis-of-the-2023-wholesome-direct":
     build_path: bookmarks/2023/08/unwinnable-com-2023-08-16-what-does-it-mean-to-be-wholesome-in-2023-an-analysis-of-the-2023-wholesome-direct.html
     etag: W/"36e04f663b17ea0d6745309b5ccd8b87"
@@ -5888,7 +5891,7 @@ paths:
     etag: W/"272838428ccd772ccbc1a61b96dfb201"
   "/bookmarks/2023/07/maheshba-bitbucket-io-blog-2023-07-12-design-html-utm-source-programmingdigest-utm-medium-utm-campaign-1688":
     build_path: bookmarks/2023/07/maheshba-bitbucket-io-blog-2023-07-12-design-html-utm-source-programmingdigest-utm-medium-utm-campaign-1688.html
-    etag: W/"fa561ebf42f3608461946bfe9ec2e155"
+    etag: W/"81205e27c730e4d77ea0981e53c2e90a"
   "/bookmarks/2023/07/blog-testdouble-com-talks-2023-07-24-forecasting-the-future":
     build_path: bookmarks/2023/07/blog-testdouble-com-talks-2023-07-24-forecasting-the-future.html
     etag: W/"5fd516565915fe14d6cde18d615a242d"
@@ -5996,7 +5999,7 @@ paths:
     etag: W/"12618a56d1832a030e91faec085bb826"
   "/bookmarks/2023/04/apenwarr-ca-log-20230415":
     build_path: bookmarks/2023/04/apenwarr-ca-log-20230415.html
-    etag: W/"d0b2758d7d67b92c8efe12574916dfee"
+    etag: W/"8ec4ae6d17ba9a8043b75fcadc5e1d7d"
   ? "/bookmarks/2023/04/www-scientificamerican-com-article-a-number-system-invented-by-inuit-schoolchildren-will-make-its-silicon-valley-debut"
   : build_path: bookmarks/2023/04/www-scientificamerican-com-article-a-number-system-invented-by-inuit-schoolchildren-will-make-its-silicon-valley-debut.html
     etag: W/"2be32ba74d652b8d7b53fa7ae39e0764"
@@ -6227,7 +6230,7 @@ paths:
     etag: W/"4661375bf399a91f9c1178579fe645d7"
   "/bookmarks/2022/10/component-gallery":
     build_path: bookmarks/2022/10/component-gallery.html
-    etag: W/"29acdee79bcb5ca8148177bba93b12ae"
+    etag: W/"a55200024e962f6de0e81119be695ff8"
   "/bookmarks/2022/10/interconnected-org-home-2022-10-18-shopping":
     build_path: bookmarks/2022/10/interconnected-org-home-2022-10-18-shopping.html
     etag: W/"fcd925eda542c8e9e0a58da3111a3408"
@@ -6320,7 +6323,7 @@ paths:
     etag: W/"3c22da120c1f720d903d0d3720879089"
   "/bookmarks/2022/07/www-gamesindustry-biz-articles-2022-07-08-the-diablo-is-in-the-details-this-week-in-business":
     build_path: bookmarks/2022/07/www-gamesindustry-biz-articles-2022-07-08-the-diablo-is-in-the-details-this-week-in-business.html
-    etag: W/"72b8f1a036742cc376dd7341446cd99a"
+    etag: W/"cba3cb333eacebd51e785cef35ba674b"
   "/bookmarks/2022/07/cate-blog-2022-07-18-from-visibility-to-representation-rethinking-dei":
     build_path: bookmarks/2022/07/cate-blog-2022-07-18-from-visibility-to-representation-rethinking-dei.html
     etag: W/"7865415f49fa9dae62a0edfa63df2f59"
@@ -6347,7 +6350,7 @@ paths:
     etag: W/"7dca7cdc8fd18f8e23ea55fdeab04f57"
   "/bookmarks/2022/06/docsfordevelopers-com":
     build_path: bookmarks/2022/06/docsfordevelopers-com.html
-    etag: W/"b1535ecca4db0d13e0a70f5256172100"
+    etag: W/"e2a53636ad8b82d887021ac24b523332"
   "/bookmarks/2022/06/addyosmani-com-blog-software-engineering-soft-parts":
     build_path: bookmarks/2022/06/addyosmani-com-blog-software-engineering-soft-parts.html
     etag: W/"a586e6354487c82bad1f200af21cd9f3"
@@ -6386,13 +6389,13 @@ paths:
     etag: W/"72f776a790dde2b7d54a8d34a00f4885"
   "/bookmarks/2022/04/lethain-com-mail-bag-resources-for-engineering-directors":
     build_path: bookmarks/2022/04/lethain-com-mail-bag-resources-for-engineering-directors.html
-    etag: W/"9336346ff5bea3253d9e5d6fb523e54a"
+    etag: W/"692cc2dddf0934bd2c90617aeb757d9e"
   "/bookmarks/2022/04/infraeng-dev-business-review-template":
     build_path: bookmarks/2022/04/infraeng-dev-business-review-template.html
     etag: W/"39b674724ffd44734efc24017575dbd9"
   "/bookmarks/2022/04/twitter-com-johncutlefish-status-1513557745126936577-s-12-t-qdaj-r1glvtwyy7aehgfrw":
     build_path: bookmarks/2022/04/twitter-com-johncutlefish-status-1513557745126936577-s-12-t-qdaj-r1glvtwyy7aehgfrw.html
-    etag: W/"1f19c35b2e44652f4781b36a10c49aaa"
+    etag: W/"4992ec15f2bd296bf63440b854a876e4"
   "/bookmarks/2022/04/cargocollective-com-mlamadrid-change-for-social-design-the-social-design-toolkit":
     build_path: bookmarks/2022/04/cargocollective-com-mlamadrid-change-for-social-design-the-social-design-toolkit.html
     etag: W/"cfaa59cc91f60a3b1988c83c490678e3"
@@ -6569,7 +6572,7 @@ paths:
     etag: W/"a48447c5bb264f0782c1061ec8a9082e"
   "/bookmarks/2021/10/opensourcerails-org":
     build_path: bookmarks/2021/10/opensourcerails-org.html
-    etag: W/"ed1b32e66d4ed68d7ed9ac6aaf8d4610"
+    etag: W/"e7df39e34bc7c9e93067d7f28e74fc20"
   "/bookmarks/2021/10/mjtsai-com-blog-2021-10-15-old-apple-human-interface-guidelines":
     build_path: bookmarks/2021/10/mjtsai-com-blog-2021-10-15-old-apple-human-interface-guidelines.html
     etag: W/"a1f8cd698c1b8cb6dd873b0069f39ad0"
@@ -6791,7 +6794,7 @@ paths:
     etag: W/"25bbec43f9ab28c3e9651fa98a932e29"
   "/bookmarks/2020/12/ishadeed-com-article-css-short-long-content":
     build_path: bookmarks/2020/12/ishadeed-com-article-css-short-long-content.html
-    etag: W/"326bcf729c290d6ff5183f21bd6766f3"
+    etag: W/"8167839bf7bfc45e65f8380d1f0f399f"
   "/bookmarks/2020/12/austingil-com-how-to-build-html-forms-right-security":
     build_path: bookmarks/2020/12/austingil-com-how-to-build-html-forms-right-security.html
     etag: W/"031515ecd54697d14ef6d0fa072cac1e"
@@ -7046,7 +7049,7 @@ paths:
     etag: W/"3f82c9574e3ff2ea180c544b2b0d2526"
   "/bookmarks/2020/05/www-jeremiahlee-com-posts-failed-squad-goals":
     build_path: bookmarks/2020/05/www-jeremiahlee-com-posts-failed-squad-goals.html
-    etag: W/"1abcde3a5636c01bbce9d6a04fbd3f46"
+    etag: W/"e176c59921fbcc184f113604eebb6422"
   "/bookmarks/2020/04/ethanmarcotte-com-wrote-an-accessibility-statement":
     build_path: bookmarks/2020/04/ethanmarcotte-com-wrote-an-accessibility-statement.html
     etag: W/"ceda6414574765d8de6a35767a1bfd5e"
@@ -7070,7 +7073,7 @@ paths:
     etag: W/"3617934eb138448719e9d9d23ec97639"
   "/bookmarks/2020/03/piotrmurach-com-articles-writing-a-ruby-gem-specification":
     build_path: bookmarks/2020/03/piotrmurach-com-articles-writing-a-ruby-gem-specification.html
-    etag: W/"8c70e2a1d0f7ef9430826eaafd603cbf"
+    etag: W/"2f3b0ae1ce8b6349a99fb5b6b00e2911"
   "/bookmarks/2020/03/clearleft-com-posts-telling-the-story-of-performance":
     build_path: bookmarks/2020/03/clearleft-com-posts-telling-the-story-of-performance.html
     etag: W/"0d1d5b01caa1cfff4cee187f147cd4ab"
@@ -7166,7 +7169,7 @@ paths:
     etag: W/"c1bdd9d78b4d415f16a681d7a52aad44"
   "/bookmarks/2020/01/fvsch-com-body-copy-sizes-fnref1-3":
     build_path: bookmarks/2020/01/fvsch-com-body-copy-sizes-fnref1-3.html
-    etag: W/"fffcd5a395acf26b69b7bef7632126d9"
+    etag: W/"7f5336c7cbdc488e7cbf304803b7e826"
   "/bookmarks/2020/01/www-cio-co-uk-it-strategy-simon-wardleys-100-day-corporate-get-fit-plan-3623506":
     build_path: bookmarks/2020/01/www-cio-co-uk-it-strategy-simon-wardleys-100-day-corporate-get-fit-plan-3623506.html
     etag: W/"7704cfd67d48f477c865c59ad0799ed4"
@@ -7280,7 +7283,7 @@ paths:
     etag: W/"5bfa6cffeb818db6c1b254cde71d050b"
   "/bookmarks/2019/10/steamcommunity-com-sharedfiles-filedetails-id-1353439365":
     build_path: bookmarks/2019/10/steamcommunity-com-sharedfiles-filedetails-id-1353439365.html
-    etag: W/"64495f34e196c3d60d7bd1a240b24044"
+    etag: W/"251af96bb2367fb38180b2ee9f1e316b"
   "/bookmarks/2019/10/www-sicpers-info-2019-10-zen-and-the-art-of-software-maintenance":
     build_path: bookmarks/2019/10/www-sicpers-info-2019-10-zen-and-the-art-of-software-maintenance.html
     etag: W/"ac7630652c87e9d184c50f4b1dd7b295"
@@ -7649,7 +7652,7 @@ paths:
     etag: W/"0c2eef9533fd969be3aa3110aba71f37"
   "/bookmarks/2019/05/uppingtheanti-org-journal-article-01-anti-globalization-and-diversity-of-tactics":
     build_path: bookmarks/2019/05/uppingtheanti-org-journal-article-01-anti-globalization-and-diversity-of-tactics.html
-    etag: W/"ed9371aa31831e4b462cb36603d52e41"
+    etag: W/"733ed3b7e11b3ef5e3445ea584f0623e"
   "/bookmarks/2019/05/theblog-adobe-com-why-i-dont-believe-in-empathic-design-don-norman":
     build_path: bookmarks/2019/05/theblog-adobe-com-why-i-dont-believe-in-empathic-design-don-norman.html
     etag: W/"fc4b8d7d8adaaa8a74b587162dad4d2a"
@@ -7709,7 +7712,7 @@ paths:
     etag: W/"52bab252c99a06201614147354ff4316"
   "/bookmarks/2019/04/hbr-org-2019-03-the-feedback-fallacy":
     build_path: bookmarks/2019/04/hbr-org-2019-03-the-feedback-fallacy.html
-    etag: W/"05f47f5f67cdda9d284611564f093dc4"
+    etag: W/"84f4068643ddddea3771ef6ae41e7af0"
   "/bookmarks/2019/04/reallifemag-com-counting-the-countless":
     build_path: bookmarks/2019/04/reallifemag-com-counting-the-countless.html
     etag: W/"2db38b86496fbfe8198b4cf0a40387a0"
@@ -7781,7 +7784,7 @@ paths:
     etag: W/"74a11e335719fe7ec5cbbe5957981efc"
   "/bookmarks/2019/03/uniform-hudl-com-words":
     build_path: bookmarks/2019/03/uniform-hudl-com-words.html
-    etag: W/"555266ee0b52335a416a9f25b756f327"
+    etag: W/"dff04587b74e26ddc62e5cd106859cab"
   "/bookmarks/2019/03/blog-jaredsinclair-com-post-183568059785":
     build_path: bookmarks/2019/03/blog-jaredsinclair-com-post-183568059785.html
     etag: W/"ca5712f3b751252bd7ab6ba9c983ed24"
@@ -7799,7 +7802,7 @@ paths:
     etag: W/"09be7e45ff3702e0e3b465bc9b639754"
   "/bookmarks/2019/03/fs-blog-mental-models":
     build_path: bookmarks/2019/03/fs-blog-mental-models.html
-    etag: W/"68e7f2478bba93afc387659b02095ada"
+    etag: W/"bd500d0eae04fdc921e2577654e4ba9e"
   "/bookmarks/2019/03/timkadlec-com-remembers-2019-03-07-performance-budgets-that-stick":
     build_path: bookmarks/2019/03/timkadlec-com-remembers-2019-03-07-performance-budgets-that-stick.html
     etag: W/"865f7e63f3ada415e7d676d70a76982e"
@@ -7913,10 +7916,10 @@ paths:
     etag: W/"3cd911823abe78f66e805f1053ac2bf7"
   "/bookmarks/2019/01/devtomanager-com":
     build_path: bookmarks/2019/01/devtomanager-com.html
-    etag: W/"fc4ac4aac894ff48f20c2467e068cea1"
+    etag: W/"c0ac30b1bc20dfa8d448f3bcbc32d387"
   "/bookmarks/2019/01/planetruby-github-io-calendar-2019-html":
     build_path: bookmarks/2019/01/planetruby-github-io-calendar-2019-html.html
-    etag: W/"82868e4e634aaaf409caf1fe717988ce"
+    etag: W/"f4e501f0acaa39e0adba0a28416b4e63"
   "/bookmarks/2019/01/people-neilon-software":
     build_path: bookmarks/2019/01/people-neilon-software.html
     etag: W/"2f7945174c6c90c69daba0060eadc590"
@@ -7961,7 +7964,7 @@ paths:
     etag: W/"0aeb78894243bb1120d0c469facaaa36"
   "/bookmarks/2018/12/stackingthebricks-com-6-landing-page-mistakes":
     build_path: bookmarks/2018/12/stackingthebricks-com-6-landing-page-mistakes.html
-    etag: W/"8f1cbf9c3df7aca73c6add89cc51176d"
+    etag: W/"91df247db21d973a9a82c72bb487b60e"
   "/bookmarks/2018/12/24ways-org-2018-build-up-your-leadership-toolbox":
     build_path: bookmarks/2018/12/24ways-org-2018-build-up-your-leadership-toolbox.html
     etag: W/"8809d00596b15f4a2840e8bf9b6a1472"
@@ -8255,7 +8258,7 @@ paths:
     etag: W/"9ec83b216725b16479de0bde2d7e8af0"
   "/bookmarks/2018/04/unfckyourbrain-com-how-to-decide-things":
     build_path: bookmarks/2018/04/unfckyourbrain-com-how-to-decide-things.html
-    etag: W/"223e923e29ad74105dd6e9ef9334d84d"
+    etag: W/"8290b0dd073c62fdb56b5f285d247ad4"
   "/bookmarks/2018/04/medium-com-iotwatch-how-to-work-with-londoners-a-guide-for-foreigners-3214e78d77c1":
     build_path: bookmarks/2018/04/medium-com-iotwatch-how-to-work-with-londoners-a-guide-for-foreigners-3214e78d77c1.html
     etag: W/"99e5f354a8ce77a7bbfacb209f4f8a4b"
@@ -8282,7 +8285,7 @@ paths:
     etag: W/"7465e801c35cee8d31fd3c8eb20b8353"
   "/bookmarks/2018/04/github-com-ankane-the-ultimate-guide-to-ruby-timeouts-mariadb":
     build_path: bookmarks/2018/04/github-com-ankane-the-ultimate-guide-to-ruby-timeouts-mariadb.html
-    etag: W/"16fd5941b4616342387f165ee5e188f7"
+    etag: W/"26988fff20e2a4f43cbf6a2730c4e896"
   "/bookmarks/2018/04/medium-learningbyshipping-com-performance-of-performance-reviews-cd7494eeaef8":
     build_path: bookmarks/2018/04/medium-learningbyshipping-com-performance-of-performance-reviews-cd7494eeaef8.html
     etag: W/"f0de5e3bd08481c236f9565b7a623e37"
@@ -8699,7 +8702,7 @@ paths:
     etag: W/"a06047527159052ef26df36e55254500"
   "/bookmarks/2017/10/blog-pragmaticengineer-com-things-ive-learned-transitioning-from-engineer-to-engineering-manager":
     build_path: bookmarks/2017/10/blog-pragmaticengineer-com-things-ive-learned-transitioning-from-engineer-to-engineering-manager.html
-    etag: W/"0c6629a1c600f1c67a73c2ba98486d29"
+    etag: W/"7af127723cd7197a46b6456c4785a7e5"
   "/bookmarks/2017/09/stackingthebricks-com-nobody-reading-posts-16-steps-best-post":
     build_path: bookmarks/2017/09/stackingthebricks-com-nobody-reading-posts-16-steps-best-post.html
     etag: W/"f8de3fdca37c4209f45469225694af9d"
@@ -9176,7 +9179,7 @@ paths:
     etag: W/"62e0dd56cf3ebb2eba97167052dbe4f5"
   "/bookmarks/2016/09/readysteadycode-com-howto-scrape-websites-with-ruby-and-poltergeist":
     build_path: bookmarks/2016/09/readysteadycode-com-howto-scrape-websites-with-ruby-and-poltergeist.html
-    etag: W/"00f1e50f868743a63df46e3baefcfbd3"
+    etag: W/"0cab59e59eec947d9579fb881a21bb82"
   "/bookmarks/2016/09/hbr-org-2016-07-what-great-listeners-actually-do":
     build_path: bookmarks/2016/09/hbr-org-2016-07-what-great-listeners-actually-do.html
     etag: W/"f3272619384c9e6fc4a59e615af4c949"
@@ -9356,7 +9359,7 @@ paths:
     etag: W/"ef13bd5f685c5b85e48259aac6292c1a"
   "/bookmarks/2015/11/rscss-io":
     build_path: bookmarks/2015/11/rscss-io.html
-    etag: W/"5a8aa8b6cc8ecc4880105fa021245bf9"
+    etag: W/"0bc19aec89280e38c458b4f6e61378d1"
   "/bookmarks/2015/11/blog-mrmeyer-com-2015-if-math-is-the-aspirin-then-how-do-you-create-the-headache":
     build_path: bookmarks/2015/11/blog-mrmeyer-com-2015-if-math-is-the-aspirin-then-how-do-you-create-the-headache.html
     etag: W/"517d54c1bf765e5f3998009a8ee437e4"
@@ -9632,7 +9635,7 @@ paths:
     etag: W/"cde5e66260270e8ed99121e1516d8ecb"
   "/bookmarks/2015/04/hawkins-io-2015-03-on-ruby":
     build_path: bookmarks/2015/04/hawkins-io-2015-03-on-ruby.html
-    etag: W/"da71f329f731f429d15f40217dffae3f"
+    etag: W/"ec6040256dea7e09383736cd4d08ef68"
   "/bookmarks/2015/04/segment-com-blog-gotchas-from-two-years-of-node":
     build_path: bookmarks/2015/04/segment-com-blog-gotchas-from-two-years-of-node.html
     etag: W/"5ae0580ddce0582b89de6f96bc9525fe"
@@ -9776,7 +9779,7 @@ paths:
     etag: W/"2b2234a6e7850934bc6928ac115833fe"
   "/bookmarks/2015/02/bennet-org-blog-tiberian-origins":
     build_path: bookmarks/2015/02/bennet-org-blog-tiberian-origins.html
-    etag: W/"9fdaa0b4eecc31964c7301776c93de4e"
+    etag: W/"211a33b0ffc0b1d0b082781137585c49"
   "/bookmarks/2015/02/www-wetasphalt-com-q-content-2fhow-write-book-three-days-lessons-michael-moorcock":
     build_path: bookmarks/2015/02/www-wetasphalt-com-q-content-2fhow-write-book-three-days-lessons-michael-moorcock.html
     etag: W/"0306cbdff7b85725c76d380ab2e6a711"
@@ -10145,7 +10148,7 @@ paths:
     etag: W/"04501d71ff601d7797372161f3633f69"
   "/bookmarks/2014/11/randsinrepose-com-archives-the-old-guard":
     build_path: bookmarks/2014/11/randsinrepose-com-archives-the-old-guard.html
-    etag: W/"96ea45d205fce156bee7f1e5268bc33b"
+    etag: W/"f660bc7125e780a84c18ef3fe63a3af7"
   "/bookmarks/2014/11/features-jsomers-net-how-i-reverse-engineered-google-docs-23annotations-4302619":
     build_path: bookmarks/2014/11/features-jsomers-net-how-i-reverse-engineered-google-docs-23annotations-4302619.html
     etag: W/"29e3341b6ca45d11054f189a1b3a0c69"
@@ -10196,7 +10199,7 @@ paths:
     etag: W/"0b1f36df4037da418c82079a73f613d7"
   "/bookmarks/2014/10/gist-github-com-gxespino-97924645d1f2f9ec1471":
     build_path: bookmarks/2014/10/gist-github-com-gxespino-97924645d1f2f9ec1471.html
-    etag: W/"42c697f5406db2f058de7069c45489ac"
+    etag: W/"223596f190adf4d8f1e9a74deaa0696c"
   "/bookmarks/2014/10/www-alexeyshmalko-com-2014-7-things-you-should-know-about-make":
     build_path: bookmarks/2014/10/www-alexeyshmalko-com-2014-7-things-you-should-know-about-make.html
     etag: W/"707a5e5ddbc0a22004fa27ee63520062"
@@ -10214,7 +10217,7 @@ paths:
     etag: W/"1390decf570b5f35257e1e0fc8346d38"
   "/bookmarks/2014/10/www-youtube-com-watch-v-uhwx4pg0fny":
     build_path: bookmarks/2014/10/www-youtube-com-watch-v-uhwx4pg0fny.html
-    etag: W/"46ab25b6cb7ca71104be0ffb2c148714"
+    etag: W/"30a78ff4bbaaca2a0bc3e13a49d7c631"
   "/bookmarks/2014/10/kottke-org-14-09-this-is-phil-fish":
     build_path: bookmarks/2014/10/kottke-org-14-09-this-is-phil-fish.html
     etag: W/"e3666398f5a3a6a99e1246a2bd8e9413"
@@ -10226,7 +10229,7 @@ paths:
     etag: W/"fa696bd4ff76387f44254f7f8a2e0899"
   "/bookmarks/2014/10/startbootstrap-com-templates-clean-blog-index-html":
     build_path: bookmarks/2014/10/startbootstrap-com-templates-clean-blog-index-html.html
-    etag: W/"deb3fe6285099a62dfae8714ec763886"
+    etag: W/"90ff1c9858f936d1de27f1985ecf7237"
   "/bookmarks/2014/10/benediktdeicke-com-2013-01-custom-rspec-example-groups":
     build_path: bookmarks/2014/10/benediktdeicke-com-2013-01-custom-rspec-example-groups.html
     etag: W/"83668773f480e750e9f9e06be7990e88"
@@ -10343,7 +10346,7 @@ paths:
     etag: W/"fa20042668e8d3891fb2f624ced91590"
   "/bookmarks/2014/09/medium-com-fat-mediums-css-is-actually-pretty-fucking-good-b8e2a6c78b06":
     build_path: bookmarks/2014/09/medium-com-fat-mediums-css-is-actually-pretty-fucking-good-b8e2a6c78b06.html
-    etag: W/"c5d0721bd2b4af871f3c1ae34932942b"
+    etag: W/"4dcab56e5efae708a82a772363532947"
   "/bookmarks/2014/09/www-thedesignbuzz-net-basic-design-tips-of-a-general-website":
     build_path: bookmarks/2014/09/www-thedesignbuzz-net-basic-design-tips-of-a-general-website.html
     etag: W/"9510e330f920f042c4fc1bdd32563dce"
@@ -10538,7 +10541,7 @@ paths:
     etag: W/"e882f73e94ec00964378f0a7902e823b"
   "/bookmarks/2014/08/blog-plataformatec-com-br-2014-08-css-at-plataformatec":
     build_path: bookmarks/2014/08/blog-plataformatec-com-br-2014-08-css-at-plataformatec.html
-    etag: W/"58c016d1cd865e96c71010462c205086"
+    etag: W/"faa3a062a62b40d2451a0c713fd4580f"
   "/bookmarks/2014/08/nicemohawk-com-blog-2014-08-a-case-study-for-list-app-design":
     build_path: bookmarks/2014/08/nicemohawk-com-blog-2014-08-a-case-study-for-list-app-design.html
     etag: W/"ef8de95b803addb1f26b8076f312f60b"
@@ -10631,7 +10634,7 @@ paths:
     etag: W/"28e25c913510d31653564f92a99df9c5"
   "/bookmarks/2014/07/www-amberbit-com-blog-2013-12-20-similar-images-detection-in-ruby-with-phash":
     build_path: bookmarks/2014/07/www-amberbit-com-blog-2013-12-20-similar-images-detection-in-ruby-with-phash.html
-    etag: W/"7d88b492fca8571c42f48b937a6bd4e4"
+    etag: W/"d309ed291d0da35a1a41bc5175bbe06d"
   "/bookmarks/2014/07/www-newyorker-com-reporting-2013-05-27-130527fa-fact-packer":
     build_path: bookmarks/2014/07/www-newyorker-com-reporting-2013-05-27-130527fa-fact-packer.html
     etag: W/"f637473717f8b6d883f68a9a38be9c55"
@@ -10865,7 +10868,7 @@ paths:
     etag: W/"89a67472c6015381741b766628abc819"
   "/bookmarks/2014/05/scotch-io-bar-talk-bootstrap-3-tips-and-tricks-you-might-not-know":
     build_path: bookmarks/2014/05/scotch-io-bar-talk-bootstrap-3-tips-and-tricks-you-might-not-know.html
-    etag: W/"9918cd1229a4a9a5fb73f30edb45f1c0"
+    etag: W/"8072314c92ac0351401a9aae77bcd01e"
   "/bookmarks/2014/05/www-manton-org-2014-05-the-risk-of-a-small-html":
     build_path: bookmarks/2014/05/www-manton-org-2014-05-the-risk-of-a-small-html.html
     etag: W/"9521142c345c9dfb7d625db3e255af34"
@@ -10892,7 +10895,7 @@ paths:
     etag: W/"c2b6c805a03ed77337261955042432e7"
   "/bookmarks/2014/05/www-sitepoint-com-12-little-known-css-facts":
     build_path: bookmarks/2014/05/www-sitepoint-com-12-little-known-css-facts.html
-    etag: W/"622bb661efa80fa9aca74f46828f55da"
+    etag: W/"42a182906dbb3acaffca44ce38f4c236"
   "/bookmarks/2014/05/brewhouse-io-blog-2014-04-30-gourmet-service-objects-html":
     build_path: bookmarks/2014/05/brewhouse-io-blog-2014-04-30-gourmet-service-objects-html.html
     etag: W/"710a23338e908800c15929ce5a507d15"
@@ -10901,7 +10904,7 @@ paths:
     etag: W/"b211cc23960e124e947ca908dd9b2dd1"
   "/bookmarks/2014/04/www-gamasutra-com-view-feature-132160-atari-the-golden-years-a-php-page-1":
     build_path: bookmarks/2014/04/www-gamasutra-com-view-feature-132160-atari-the-golden-years-a-php-page-1.html
-    etag: W/"796ce9af271e2de83a41491a68cc0bdf"
+    etag: W/"606342d74b106f192c411900187c96f2"
   "/bookmarks/2014/04/www-theatlantic-com-technology-archive-2014-04-silvercar-luxury-361001":
     build_path: bookmarks/2014/04/www-theatlantic-com-technology-archive-2014-04-silvercar-luxury-361001.html
     etag: W/"59e8ec1b81e6a637daf31a51c3a82cfc"
@@ -11192,7 +11195,7 @@ paths:
     etag: W/"1ee08e1e0fd119b071fc65370e76e638"
   "/bookmarks/2013/10/commons-wikimedia-org-wiki-category-3aimages":
     build_path: bookmarks/2013/10/commons-wikimedia-org-wiki-category-3aimages.html
-    etag: W/"46ac261260671594332597a8c60cdaa3"
+    etag: W/"d9b6a361ddf2e284dbcb19ca84dfcef1"
   "/bookmarks/2013/10/arstechnica-com-tech-policy-2013-10-europe-wont-save-you-why-e-mail-is-probably-safer-in-the-us":
     build_path: bookmarks/2013/10/arstechnica-com-tech-policy-2013-10-europe-wont-save-you-why-e-mail-is-probably-safer-in-the-us.html
     etag: W/"813e79deb13a11adcfbcbe902d54b3a9"
@@ -11216,7 +11219,7 @@ paths:
     etag: W/"62fb33f7e20000850c07277b070b41c2"
   "/bookmarks/2013/10/stml-makes-org-thimble-how-to-see-through-the-cloud":
     build_path: bookmarks/2013/10/stml-makes-org-thimble-how-to-see-through-the-cloud.html
-    etag: W/"5e620722397eff8254aac4651f8409e5"
+    etag: W/"f09785bd56ab82941adbe2fdec9517e9"
   "/bookmarks/2013/10/karolgalanciak-com-blog-2013-10-06-structuring-rails-applications":
     build_path: bookmarks/2013/10/karolgalanciak-com-blog-2013-10-06-structuring-rails-applications.html
     etag: W/"775bed6bf3f625a360baa2ad3269094f"
@@ -11264,7 +11267,7 @@ paths:
     etag: W/"329ba682677f538bcb7f083da4d427fd"
   "/bookmarks/2013/09/practicaltypography-com":
     build_path: bookmarks/2013/09/practicaltypography-com.html
-    etag: W/"c240211c37330264edb194cb57652caf"
+    etag: W/"0c1f92d6fad960e742484884fec47eb7"
   "/bookmarks/2013/08/blog-bandzarewicz-com-slides-krug-the-perfect-rspec-1":
     build_path: bookmarks/2013/08/blog-bandzarewicz-com-slides-krug-the-perfect-rspec-1.html
     etag: W/"5b30da7100b0a19bedd10a70704612ef"
@@ -11393,7 +11396,7 @@ paths:
     etag: W/"28b3d8db7536f04502f225ab58d0516b"
   "/bookmarks/2013/07/boingboing-net-2013-07-12-interview-with-a-us-air-force-html":
     build_path: bookmarks/2013/07/boingboing-net-2013-07-12-interview-with-a-us-air-force-html.html
-    etag: W/"549c1d9771dc1119af0883ad070b32cc"
+    etag: W/"2d52dbe4fb44d611f219b0123447b030"
   ? "/bookmarks/2013/07/m-theatlantic-com-sexes-archive-2013-07-men-and-women-often-expect-different-things-when-they-move-in-together-277571"
   : build_path: bookmarks/2013/07/m-theatlantic-com-sexes-archive-2013-07-men-and-women-often-expect-different-things-when-they-move-in-together-277571.html
     etag: W/"10444cba0a0ca14623ea7e986541be51"
@@ -11705,7 +11708,7 @@ paths:
     etag: W/"4dd6680e25c90aac1b612fd0783e0554"
   "/bookmarks/2013/01/www-theverge-com-2013-1-16-3740422-the-life-and-death-of-the-american-arcade-for-amusement-only":
     build_path: bookmarks/2013/01/www-theverge-com-2013-1-16-3740422-the-life-and-death-of-the-american-arcade-for-amusement-only.html
-    etag: W/"865fcedfe0cfb47141b6852853b3bad3"
+    etag: W/"2242f152b9c47e47ac3125b2df033638"
   "/bookmarks/2013/01/tech-slashdot-org-comments-pl-sid-3367991-cid-42528961":
     build_path: bookmarks/2013/01/tech-slashdot-org-comments-pl-sid-3367991-cid-42528961.html
     etag: W/"427d4293128697f4d7e2881155fe70ff"
@@ -11879,7 +11882,7 @@ paths:
     etag: W/"4ecf948e151a75c30c6e19026bec0f23"
   ? "/bookmarks/2012/10/www-nytimes-com-2012-10-14-opinion-sunday-the-self-destruction-of-the-1-percent-html-pagewanted-1-ref-general-src-me-pagewanted-all-r-1"
   : build_path: bookmarks/2012/10/www-nytimes-com-2012-10-14-opinion-sunday-the-self-destruction-of-the-1-percent-html-pagewanted-1-ref-general-src-me-pagewanted-all-r-1.html
-    etag: W/"098d3e9b4263234a4f7114d2fa3197a5"
+    etag: W/"65b1c1c284197b47006392c86032a967"
   "/bookmarks/2012/10/www-tuaw-com-2011-10-31-report-ios-and-android-apps-fighting-for-retention-not-discove":
     build_path: bookmarks/2012/10/www-tuaw-com-2011-10-31-report-ios-and-android-apps-fighting-for-retention-not-discove.html
     etag: W/"606d06eb5187b01277e5f99a68e28635"
@@ -12413,7 +12416,7 @@ paths:
     etag: W/"fc35eb0c90edd61ce1f69680fd6e37a4"
   "/bookmarks/2012/07/artequalswork-com-posts-on-widows-php":
     build_path: bookmarks/2012/07/artequalswork-com-posts-on-widows-php.html
-    etag: W/"ab6575eea76199b0fa2d0393bfd54728"
+    etag: W/"c9d65dadc479968b87d0f293d8f70c62"
   "/bookmarks/2012/07/www-wired-com-threatlevel-2012-05-ff-counterfeiter-all":
     build_path: bookmarks/2012/07/www-wired-com-threatlevel-2012-05-ff-counterfeiter-all.html
     etag: W/"bbbb4ad8927622ffb879ca19addcd48b"
@@ -12476,7 +12479,7 @@ paths:
     etag: W/"9ca41519687d6f2d0409606f2bbd3057"
   "/bookmarks/2012/06/touch-theawl-com-theawl-escaped-fragment-2fentry-2f4fea25597af68a84dccbeb06":
     build_path: bookmarks/2012/06/touch-theawl-com-theawl-escaped-fragment-2fentry-2f4fea25597af68a84dccbeb06.html
-    etag: W/"dd5de0010e88909cdb6dacc292c37d8d"
+    etag: W/"415ff10c158ca4591f6c790802891add"
   "/bookmarks/2012/06/www-popularmechanics-com-technology-gadgets-news-why-product-recalls-make-you-less-safe-8347658":
     build_path: bookmarks/2012/06/www-popularmechanics-com-technology-gadgets-news-why-product-recalls-make-you-less-safe-8347658.html
     etag: W/"bd43f81dd27fb616a23a45ef11f07266"
@@ -12527,7 +12530,7 @@ paths:
     etag: W/"376c91589e4d21661d45e8def51d86f3"
   "/bookmarks/2012/06/m-theatlantic-com-magazine-archive-2012-06-the-perfected-self-8970":
     build_path: bookmarks/2012/06/m-theatlantic-com-magazine-archive-2012-06-the-perfected-self-8970.html
-    etag: W/"f7a70346d0e49c9e0e5b602fa76d5074"
+    etag: W/"9e4276e9982ff56365e70f5a8bcc1dd8"
   "/bookmarks/2012/06/www-thedailybeast-com-newsweek-2012-05-13-ted-sarandos-high-stakes-gamble-to-save-netflix-html":
     build_path: bookmarks/2012/06/www-thedailybeast-com-newsweek-2012-05-13-ted-sarandos-high-stakes-gamble-to-save-netflix-html.html
     etag: W/"67264dac19d5a5a81b7d3f34688a20cc"
@@ -12914,7 +12917,7 @@ paths:
     etag: W/"4826a00f0c4c7efbd8c7904f1f1585d1"
   "/bookmarks/2011/11/boingboing-net-2011-11-26-new-yorker-on-the-origins-of-o-html":
     build_path: bookmarks/2011/11/boingboing-net-2011-11-26-new-yorker-on-the-origins-of-o-html.html
-    etag: W/"5a4c1eecae78bd321f6ff6a23406d261"
+    etag: W/"359fb2c0f64147b1c7ab7786492bdbb4"
   "/bookmarks/2011/11/lareviewofbooks-org-post-12736839518-crimson-front":
     build_path: bookmarks/2011/11/lareviewofbooks-org-post-12736839518-crimson-front.html
     etag: W/"0d27a94950995d7d0caf938853ca4f6e"
@@ -13034,7 +13037,7 @@ paths:
     etag: W/"1c76000b3f5435921cf7bbd008d46f1f"
   "/bookmarks/2011/10/billybrown-tumblr-com-post-11796262809":
     build_path: bookmarks/2011/10/billybrown-tumblr-com-post-11796262809.html
-    etag: W/"3e545226f8f7c69c3d78b44eba679f4b"
+    etag: W/"c46691214be8c3b33b6b056aae9502ef"
   "/bookmarks/2011/10/www-universalhub-com-2011-sketchy-nights-occupy-boston":
     build_path: bookmarks/2011/10/www-universalhub-com-2011-sketchy-nights-occupy-boston.html
     etag: W/"63a91020d4ca69982d0bbc91f6733e31"
@@ -13220,7 +13223,7 @@ paths:
     etag: W/"02ace6d95cc8f179643471a5433dc124"
   "/bookmarks/2011/10/smiller555-tumblr-com-post-11118562291":
     build_path: bookmarks/2011/10/smiller555-tumblr-com-post-11118562291.html
-    etag: W/"ef230b58ff68117e619809d8e93acbc5"
+    etag: W/"a37dd18fe7aac7fd82a1934459f0d1b4"
   "/bookmarks/2011/10/ericstoller-com-blog-2006-03-31-the-common-elements-of-oppressions":
     build_path: bookmarks/2011/10/ericstoller-com-blog-2006-03-31-the-common-elements-of-oppressions.html
     etag: W/"8ee025172d766a1706350c28177e7d9c"
@@ -13349,7 +13352,7 @@ paths:
     etag: W/"d5871011eccde1311de419806fdb6a8a"
   "/bookmarks/2011/09/www-flickr-com-photos-angelinapaz-6164809698":
     build_path: bookmarks/2011/09/www-flickr-com-photos-angelinapaz-6164809698.html
-    etag: W/"bd9ef50a653ba4da4b7518cbbb0abdbc"
+    etag: W/"ea9b4163d736543aff738c6f9af4a580"
   "/bookmarks/2011/09/littlebigdetails-com-post-10403066996":
     build_path: bookmarks/2011/09/littlebigdetails-com-post-10403066996.html
     etag: W/"74a14b5f3bb82cba8a0cbdc7d9dcdf99"
@@ -13496,7 +13499,7 @@ paths:
     etag: W/"d621c9fcf3cfd7af1076f5d0d6af4fb2"
   "/bookmarks/2011/09/twitter-com-paularamsay-status-111634486302740481-photo-1":
     build_path: bookmarks/2011/09/twitter-com-paularamsay-status-111634486302740481-photo-1.html
-    etag: W/"089b9d44f2f97b4552ad0866eb0cf686"
+    etag: W/"6e4729599765fa2a7a268353321b2118"
   "/bookmarks/2011/09/scottchacon-com-2011-08-31-github-flow-html":
     build_path: bookmarks/2011/09/scottchacon-com-2011-08-31-github-flow-html.html
     etag: W/"d1f3c6bdaba214b18962441e2c64e528"
@@ -13751,7 +13754,7 @@ paths:
     etag: W/"1bd2b329cbae61f7a3b20a04abdc627b"
   "/bookmarks/2011/08/css-tricks-com-examples-shapesofcss-derp":
     build_path: bookmarks/2011/08/css-tricks-com-examples-shapesofcss-derp.html
-    etag: W/"0ee2707811d714c6e5cf911fe0362747"
+    etag: W/"4dbe92246fd774af93b68a8c2b70fa23"
   "/bookmarks/2011/08/www-minecraftwiki-net-wiki-server":
     build_path: bookmarks/2011/08/www-minecraftwiki-net-wiki-server.html
     etag: W/"190246eecb4049d0555e3fdeda0f9138"
@@ -13817,10 +13820,10 @@ paths:
     etag: W/"c5aa5f335226e977cba8d3a469be59d7"
   "/bookmarks/2011/08/littlebigdetails-com-post-8537670143":
     build_path: bookmarks/2011/08/littlebigdetails-com-post-8537670143.html
-    etag: W/"a325f66973f89a78c414df4797b923e0"
+    etag: W/"5d2e0ff7312d480edaea581f0f67a699"
   "/bookmarks/2011/08/littlebigdetails-com-post-8537670143-threadless-the-shopping-cart-face-turns-from-sad":
     build_path: bookmarks/2011/08/littlebigdetails-com-post-8537670143-threadless-the-shopping-cart-face-turns-from-sad.html
-    etag: W/"e9fde0e99500ed56a185c485da46cd22"
+    etag: W/"a3fe9692efbe58d33c17cf9d282220ea"
   "/bookmarks/2011/08/www-minnpost-com-donshelby-2011-08-02-30497-rush-limbaugh-global-warming-and-our-weather":
     build_path: bookmarks/2011/08/www-minnpost-com-donshelby-2011-08-02-30497-rush-limbaugh-global-warming-and-our-weather.html
     etag: W/"f61187033ca9848f39b81d6dd85d598c"
@@ -13970,7 +13973,7 @@ paths:
     etag: W/"07cecd6087d09ab7b078425f207766e5"
   "/bookmarks/2011/07/www-futilitycloset-com-2011-07-27-a-personal-touch":
     build_path: bookmarks/2011/07/www-futilitycloset-com-2011-07-27-a-personal-touch.html
-    etag: W/"a0c0daaad158192aa9f18665574c6eb6"
+    etag: W/"75060e5fe8c3594dcce87af428191ac0"
   "/bookmarks/2011/07/bcudesign-tumblr-com-post-8114776461":
     build_path: bookmarks/2011/07/bcudesign-tumblr-com-post-8114776461.html
     etag: W/"896294257d8330649e63dd6934f1b738"
@@ -14057,7 +14060,7 @@ paths:
     etag: W/"e15b598b2727476e910a8ce33cea1347"
   "/bookmarks/2011/07/www-gifthub-org-2011-07-mandatory-drug-tests-for-drug-dealers-html":
     build_path: bookmarks/2011/07/www-gifthub-org-2011-07-mandatory-drug-tests-for-drug-dealers-html.html
-    etag: W/"fb362da3ab94b995e024fba72cde05f3"
+    etag: W/"4522121da566a10d05b6758ea51ad810"
   "/bookmarks/2011/07/billybrown-tumblr-com-post-7930189491":
     build_path: bookmarks/2011/07/billybrown-tumblr-com-post-7930189491.html
     etag: W/"436c95a5524528f889fa4918d44faced"
@@ -14087,7 +14090,7 @@ paths:
     etag: W/"fcfa0c70f1d831d277ee29afd29c0bb9"
   "/bookmarks/2011/07/www-zefrank-com-theshow-replay-p-363":
     build_path: bookmarks/2011/07/www-zefrank-com-theshow-replay-p-363.html
-    etag: W/"02efb15503af9049a3b69b3c0758604d"
+    etag: W/"b9ff58d07b5b0193b9671a4bd85868cb"
   "/bookmarks/2011/07/dashes-com-anil-2011-07-if-your-websites-full-of-assholes-its-your-fault-html":
     build_path: bookmarks/2011/07/dashes-com-anil-2011-07-if-your-websites-full-of-assholes-its-your-fault-html.html
     etag: W/"68f972e5391f2b945d3c424ffea9026a"
@@ -14123,7 +14126,7 @@ paths:
     etag: W/"d177ecaed0e51f46877c1ad4a69c94cb"
   "/bookmarks/2011/07/www-yooouuutuuube-com-v-width-96-height-96-yt-tquqelbteta-flux-1-direction-bottom-left":
     build_path: bookmarks/2011/07/www-yooouuutuuube-com-v-width-96-height-96-yt-tquqelbteta-flux-1-direction-bottom-left.html
-    etag: W/"e8f720f791605ece06fabb1a02fb8a91"
+    etag: W/"8a8c62370fec278e1115d69ab3958145"
   "/bookmarks/2011/07/withabrooklynaccent-blogspot-com-2011-07-time-to-create-progressive-caucus-in-html":
     build_path: bookmarks/2011/07/withabrooklynaccent-blogspot-com-2011-07-time-to-create-progressive-caucus-in-html.html
     etag: W/"e9abc87dd2665371073ac33524f935a3"
@@ -14132,10 +14135,10 @@ paths:
     etag: W/"5bc4b284e8c37feefaf385f042f29ff0"
   "/bookmarks/2011/07/littlebigdetails-com-post-7765654241":
     build_path: bookmarks/2011/07/littlebigdetails-com-post-7765654241.html
-    etag: W/"268e1a6267917c92547cd9658c419c7f"
+    etag: W/"ba229d7b2bd1ffb2acb2e44f8c948cbb"
   "/bookmarks/2011/07/littlebigdetails-com-post-7765654241-microsoft-office-when-editing-rotated-text":
     build_path: bookmarks/2011/07/littlebigdetails-com-post-7765654241-microsoft-office-when-editing-rotated-text.html
-    etag: W/"44765828bf2af7f435a2bd0c47ab470c"
+    etag: W/"e0e30ea59a3601984f2a24da5e91c527"
   "/bookmarks/2011/07/www-richardhowe-com-2011-07-13-this-is-interesting-the-start-up-of-you":
     build_path: bookmarks/2011/07/www-richardhowe-com-2011-07-13-this-is-interesting-the-start-up-of-you.html
     etag: W/"31201d89d209b138634a3cb4d528ce68"
@@ -14201,7 +14204,7 @@ paths:
     etag: W/"eedc4ab7d45d107b7cacb33ff361296f"
   "/bookmarks/2011/07/i-lovebeingblack-tumblr-com-post-7582619028":
     build_path: bookmarks/2011/07/i-lovebeingblack-tumblr-com-post-7582619028.html
-    etag: W/"982e3b2cd5d4a7c63df8ac1ab22abe6a"
+    etag: W/"28c3993908dca078c5bad532ab0e6de7"
   "/bookmarks/2011/07/www-feverbee-com-2011-07-startups-html":
     build_path: bookmarks/2011/07/www-feverbee-com-2011-07-startups-html.html
     etag: W/"5d96ac2cf54cc83d0fe43512fc83dbca"
@@ -14252,7 +14255,7 @@ paths:
     etag: W/"fdce8ebbbaf2593c7e7e5aca1a20a50e"
   "/bookmarks/2011/07/links-evilmadscientist-com-post-7397774952":
     build_path: bookmarks/2011/07/links-evilmadscientist-com-post-7397774952.html
-    etag: W/"d9f0fa6eab47d1fe841d07a2db1509bb"
+    etag: W/"fe1578e11b1e016428ef70c210311486"
   "/bookmarks/2011/07/owni-eu-2011-01-25-fred-wilson-e2-80-99s-10-golden-principles-of-successful-web-apps":
     build_path: bookmarks/2011/07/owni-eu-2011-01-25-fred-wilson-e2-80-99s-10-golden-principles-of-successful-web-apps.html
     etag: W/"af3642e973bf2091127a441ad6424b37"
@@ -14519,7 +14522,7 @@ paths:
     etag: W/"35e404e169365f6bfb8016f5101e92a9"
   ? "/bookmarks/2011/06/www-nytimes-com-2011-06-26-magazine-my-life-as-an-undocumented-immigrant-html-r-2-ref-magazine-pagewanted-print"
   : build_path: bookmarks/2011/06/www-nytimes-com-2011-06-26-magazine-my-life-as-an-undocumented-immigrant-html-r-2-ref-magazine-pagewanted-print.html
-    etag: W/"aa2c2d7d2b589545365d8343bbbf6b51"
+    etag: W/"778fcd9d04ae781566d6c15797f6cb41"
   "/bookmarks/2011/06/www-nataliedee-com-062311":
     build_path: bookmarks/2011/06/www-nataliedee-com-062311.html
     etag: W/"60c598ec7760f8f60777b818167adc63"
@@ -14546,7 +14549,7 @@ paths:
     etag: W/"0bd091d57f5c3250bd87810e9831695d"
   "/bookmarks/2011/06/arstechnica-com-gaming-reviews-2011-06-history-of-sim-gamespart-2-ars-3":
     build_path: bookmarks/2011/06/arstechnica-com-gaming-reviews-2011-06-history-of-sim-gamespart-2-ars-3.html
-    etag: W/"1d67115882963c2a17a294bbe07ec025"
+    etag: W/"6b20ab7d78ad3b8cae9572b796d05714"
   "/bookmarks/2011/06/arstechnica-com-gaming-reviews-2011-06-history-of-sim-gamespart-2-ars-2":
     build_path: bookmarks/2011/06/arstechnica-com-gaming-reviews-2011-06-history-of-sim-gamespart-2-ars-2.html
     etag: W/"8d8cde3a04234eb2b3aaf2d76e59948c"
@@ -15086,13 +15089,13 @@ paths:
     etag: W/"910413fa4ebea4f6c0b7ce7fc1bcf812"
   "/bookmarks/2011/05/venturebeat-com-2011-05-11-location-based-gaming-coming-to-location-near-you":
     build_path: bookmarks/2011/05/venturebeat-com-2011-05-11-location-based-gaming-coming-to-location-near-you.html
-    etag: W/"6744c9ffe7ffec9a60494f28e64e1e91"
+    etag: W/"4d5d7644551ad56837bcfa33e6eafed1"
   ? "/bookmarks/2011/05/venturebeat-com-2011-05-11-location-based-gaming-coming-to-location-near-you-utm-source-pulsenews-utm-medium-referral-utm-campaign-feed-3a-v"
   : build_path: bookmarks/2011/05/venturebeat-com-2011-05-11-location-based-gaming-coming-to-location-near-you-utm-source-pulsenews-utm-medium-referral-utm-campaign-feed-3a-v.html
     etag: W/"e8212794e5f7bfcd8b24f8614b068d21"
   ? "/bookmarks/2011/05/venturebeat-com-2011-05-11-location-based-gaming-coming-to-location-near-you-utm-source-feedburner-utm-medium-feed-utm-campaign-feed-3a-vent"
   : build_path: bookmarks/2011/05/venturebeat-com-2011-05-11-location-based-gaming-coming-to-location-near-you-utm-source-feedburner-utm-medium-feed-utm-campaign-feed-3a-vent.html
-    etag: W/"4e1a152cdad3550d9f32da7e44b4d10a"
+    etag: W/"56cb44a6bfd65bd775f6cacde1b3edfa"
   "/bookmarks/2011/05/www-gyford-com-phil-writing-2011-05-12-plimsoll-terrorist-php":
     build_path: bookmarks/2011/05/www-gyford-com-phil-writing-2011-05-12-plimsoll-terrorist-php.html
     etag: W/"1c7efd4f287f976a7c8c019a85307e22"
@@ -15158,7 +15161,7 @@ paths:
     etag: W/"256a680c340901f70266d9b9237ef971"
   "/bookmarks/2011/05/www-masks-wigs-and-costumes-com-theme-party-supplies-images-uncle-sam-jpg":
     build_path: bookmarks/2011/05/www-masks-wigs-and-costumes-com-theme-party-supplies-images-uncle-sam-jpg.html
-    etag: W/"6977430aa4c9b57095ae5b2b2bdbb438"
+    etag: W/"5f6c217e30cf42714c58a4a34abb8be4"
   "/bookmarks/2011/05/feeds-infosthetics-com-r-infosthetics-3-hax-beoppks-foodpairing-identifying-which-foods-go-well-together-html":
     build_path: bookmarks/2011/05/feeds-infosthetics-com-r-infosthetics-3-hax-beoppks-foodpairing-identifying-which-foods-go-well-together-html.html
     etag: W/"c1f34ad067ba4426b1aeaf721a7bfa97"
@@ -15302,7 +15305,7 @@ paths:
     etag: W/"8a36b9f9c6d49dc37ad38e3a4155645f"
   "/bookmarks/2011/04/nprfreshair-tumblr-com-post-4931415362-nobody-tells-this-to-people-who-are-beginners-i":
     build_path: bookmarks/2011/04/nprfreshair-tumblr-com-post-4931415362-nobody-tells-this-to-people-who-are-beginners-i.html
-    etag: W/"51b1971f0241e2af1313040c9504db65"
+    etag: W/"f52dd0f6e9514d9fd8d841fcacd4fa01"
   "/bookmarks/2011/04/hoitycoity-com-post-4992991920":
     build_path: bookmarks/2011/04/hoitycoity-com-post-4992991920.html
     etag: W/"a286c610dc2404ce3f8bbc2d4fa303b6"
@@ -15443,7 +15446,7 @@ paths:
     etag: W/"e1948f44fecb0765fc2d9848185af871"
   "/bookmarks/2011/04/www-flickr-com-photos-stopherjones-5627643451-in-pool-95477519-n00":
     build_path: bookmarks/2011/04/www-flickr-com-photos-stopherjones-5627643451-in-pool-95477519-n00.html
-    etag: W/"21135b37d94db12aaed6c56e7cebded8"
+    etag: W/"e81d66822fe68afe09aa394c70cc3f08"
   "/bookmarks/2011/04/bostoncyclistsunion-org-uncategorized-mass-ave-bike-lanes":
     build_path: bookmarks/2011/04/bostoncyclistsunion-org-uncategorized-mass-ave-bike-lanes.html
     etag: W/"223163a5f24e600f100a2b85db87dc23"
@@ -15551,7 +15554,7 @@ paths:
     etag: W/"61f0fa62951297a22c41215a8f99b201"
   "/bookmarks/2011/04/i-imgur-com-cgjsl-png":
     build_path: bookmarks/2011/04/i-imgur-com-cgjsl-png.html
-    etag: W/"600cf8b1ac57912748d6d389e1792257"
+    etag: W/"fd6fa5487652a97067c09f6b81f9d973"
   "/bookmarks/2011/04/www-flickr-com-photos-mary-mary-5604615046":
     build_path: bookmarks/2011/04/www-flickr-com-photos-mary-mary-5604615046.html
     etag: W/"4a79287b1b70fd2c38a3b3cf60150272"
@@ -15572,7 +15575,7 @@ paths:
     etag: W/"14ab1c360eeb21cab7c974b089555874"
   "/bookmarks/2011/04/mentalflossr-tumblr-com-post-4422426827":
     build_path: bookmarks/2011/04/mentalflossr-tumblr-com-post-4422426827.html
-    etag: W/"2dc2d6aa2a779211be113d1c7d2e6231"
+    etag: W/"acf139266f9363fa1e926e38ddc17bb3"
   "/bookmarks/2011/04/www-webmonkey-com-2011-04-openstreetblock-gives-geodata-the-human-touch":
     build_path: bookmarks/2011/04/www-webmonkey-com-2011-04-openstreetblock-gives-geodata-the-human-touch.html
     etag: W/"269d8b0dd06b773dcee78de4be80a724"
@@ -15707,7 +15710,7 @@ paths:
     etag: W/"985e91cdf82444633cf15a477326f405"
   "/bookmarks/2011/03/www-flickr-com-photos-joseduarteq-5559812386-in-pool-95477519-n00":
     build_path: bookmarks/2011/03/www-flickr-com-photos-joseduarteq-5559812386-in-pool-95477519-n00.html
-    etag: W/"ca428d0a8620b2a4c5051e10d3e75b83"
+    etag: W/"321b41441957182a1cc53eb252a7310a"
   "/bookmarks/2011/03/feedproxy-google-com-r-bigfatblog-3-kwm8jhkc0la":
     build_path: bookmarks/2011/03/feedproxy-google-com-r-bigfatblog-3-kwm8jhkc0la.html
     etag: W/"7b0bc8f6b67ce5a281f589b53ca9a50b"
@@ -15992,7 +15995,7 @@ paths:
     etag: W/"29acd4d38e83777329bf73170dbbec4d"
   "/bookmarks/2011/02/blog-cosmocatalano-com-post-3393675574":
     build_path: bookmarks/2011/02/blog-cosmocatalano-com-post-3393675574.html
-    etag: W/"7fe96cfffddcd5a2ab2a3e3f97cd1f3b"
+    etag: W/"ecafac5bafd0644b955fb9b36d379324"
   "/bookmarks/2011/02/www-huffingtonpost-com-2011-02-18-planned-parenthood-fundin-n-825258-html":
     build_path: bookmarks/2011/02/www-huffingtonpost-com-2011-02-18-planned-parenthood-fundin-n-825258-html.html
     etag: W/"13ab1bc8c7fa214a7748f4c15958e823"
@@ -16013,7 +16016,7 @@ paths:
     etag: W/"ef3d0c7b6664a55197a43b2a13ad9a7e"
   "/bookmarks/2011/02/furnished-tumblr-com-post-3357330261":
     build_path: bookmarks/2011/02/furnished-tumblr-com-post-3357330261.html
-    etag: W/"5d57cb83e725d62409d2f6178c8ed94d"
+    etag: W/"9f1f51f8bebd98ff6eeaf2df225bec0a"
   "/bookmarks/2011/02/alanstorm-com-drupal-module-hooks":
     build_path: bookmarks/2011/02/alanstorm-com-drupal-module-hooks.html
     etag: W/"44f61876ab13a88b91dd6475040b3ef4"
@@ -16256,7 +16259,7 @@ paths:
     etag: W/"e26045590a02c421c6d81b2109fbcc8f"
   "/bookmarks/2011/01/en-wikipedia-org-wiki-toilet-paper-orientation":
     build_path: bookmarks/2011/01/en-wikipedia-org-wiki-toilet-paper-orientation.html
-    etag: W/"57a5a6aa5ac59682acf1d425106c7165"
+    etag: W/"fcc96b79313b92c3ca101942225245df"
   "/bookmarks/2011/01/feedproxy-google-com-r-wired27b-3-z5tyefc7b7k":
     build_path: bookmarks/2011/01/feedproxy-google-com-r-wired27b-3-z5tyefc7b7k.html
     etag: W/"daf7fbadce5d052ddba6bd7a1c448ad1"
@@ -16268,7 +16271,7 @@ paths:
     etag: W/"41f56cc22b5c2d4478bf999b315a13e6"
   "/bookmarks/2011/01/mentalflossr-tumblr-com-post-3002100500":
     build_path: bookmarks/2011/01/mentalflossr-tumblr-com-post-3002100500.html
-    etag: W/"80fb5c50431617af83cc8834b6e4eb98"
+    etag: W/"0365fca1c0dc846e611622ff49db437a"
   "/bookmarks/2011/01/feeds-boingboing-net-r-boingboing-ibag-3-4g1bdnnaeu8-rickshaws-mini-commu-html":
     build_path: bookmarks/2011/01/feeds-boingboing-net-r-boingboing-ibag-3-4g1bdnnaeu8-rickshaws-mini-commu-html.html
     etag: W/"caa51dbb2c2e24d1766ed45bf5d44509"
@@ -16640,7 +16643,7 @@ paths:
     etag: W/"4d9efdecd54172508668f7a4c08e843a"
   "/bookmarks/2011/01/debuggable-com-posts-requestaction-considered-harmful-48abb514-1f9c-4443-b91c-6d0f4834cda3":
     build_path: bookmarks/2011/01/debuggable-com-posts-requestaction-considered-harmful-48abb514-1f9c-4443-b91c-6d0f4834cda3.html
-    etag: W/"a26d039e972dab419c7c21232b2b0a44"
+    etag: W/"fba0e910f9de5cf54914cc3a3584c7ce"
   "/bookmarks/2011/01/www-marriedtothesea-com-010511":
     build_path: bookmarks/2011/01/www-marriedtothesea-com-010511.html
     etag: W/"335156dbb46d5acdc66d2f05b4772982"
@@ -16649,7 +16652,7 @@ paths:
     etag: W/"14d1b46d6dc97ecbf6c4fe16460cf3e6"
   "/bookmarks/2011/01/mrgan-tumblr-com-post-2602474224":
     build_path: bookmarks/2011/01/mrgan-tumblr-com-post-2602474224.html
-    etag: W/"d7e62457515298a30cabd2ecdb1f0f14"
+    etag: W/"3dfe29d678511d787f3148cddaa04340"
   "/bookmarks/2011/01/my-cakephp-blogspot-com-2009-11-creating-complete-user-registration-html":
     build_path: bookmarks/2011/01/my-cakephp-blogspot-com-2009-11-creating-complete-user-registration-html.html
     etag: W/"f3a6a5fa1bbe4d3fe722539898657afa"
@@ -17063,7 +17066,7 @@ paths:
     etag: W/"6c683102fc8bdd526d85bb2da31a75ad"
   "/bookmarks/2010/06/redditgifts-com-gallery-gift-arbitrary-stuff":
     build_path: bookmarks/2010/06/redditgifts-com-gallery-gift-arbitrary-stuff.html
-    etag: W/"fe9833129caf8f45c3db07b0c314f9a5"
+    etag: W/"e3bc31cf407361731fbee88c3bac1930"
   "/bookmarks/2010/06/mrgan-com-gb":
     build_path: bookmarks/2010/06/mrgan-com-gb.html
     etag: W/"a33e925fbe107e951d96aefea26fbd63"
@@ -17108,7 +17111,7 @@ paths:
     etag: W/"0fed5fd62abb060367dddd13ec09081a"
   "/bookmarks/2010/03/www-mactricksandtips-com-2008-09-32-coda-tips-and-tricks-html":
     build_path: bookmarks/2010/03/www-mactricksandtips-com-2008-09-32-coda-tips-and-tricks-html.html
-    etag: W/"42af7a7d2c2902ebc079b60af289c3aa"
+    etag: W/"02fa4cf2616c6a446df6072e8e7ea6f9"
   "/bookmarks/2010/03/danielwang-wordpress-com-2009-11-03-css-font-size-conversion-chart":
     build_path: bookmarks/2010/03/danielwang-wordpress-com-2009-11-03-css-font-size-conversion-chart.html
     etag: W/"24d1adf487b83d47cc020bd0856b27d8"
@@ -17192,7 +17195,7 @@ paths:
     etag: W/"24ffa39f2c6cd2adc03d40fc18f8765a"
   "/bookmarks/2009/06/feeds-feedburner-com-blackcover":
     build_path: bookmarks/2009/06/feeds-feedburner-com-blackcover.html
-    etag: W/"355290155d124f42e58b4adc20c0ec17"
+    etag: W/"c7d92a3b9f76302d180615057145900b"
   "/bookmarks/2009/05/www-chadwickwood-com-2008-12-crucial-drupal-modules-that-im-just-finding-out-about":
     build_path: bookmarks/2009/05/www-chadwickwood-com-2008-12-crucial-drupal-modules-that-im-just-finding-out-about.html
     etag: W/"a13d7f4e6ffb8ec79acc577fadc23d41"
@@ -17354,7 +17357,7 @@ paths:
     etag: W/"66c79dcd744a631c1304dcdd243865e2"
   "/bookmarks/2008/08/podcasts-sesamestreet-org-sesamestreetpodcast":
     build_path: bookmarks/2008/08/podcasts-sesamestreet-org-sesamestreetpodcast.html
-    etag: W/"4544fd7fe494714c8ff0b3e6e03a930f"
+    etag: W/"c7cd27b40843af854c960f84b3c0c159"
   "/bookmarks/2008/08/www-vcn-bc-ca-citizens-handbook-welcome-html":
     build_path: bookmarks/2008/08/www-vcn-bc-ca-citizens-handbook-welcome-html.html
     etag: W/"ea21e83bc6670261a64b28a922a852fe"
@@ -17600,7 +17603,7 @@ paths:
     etag: W/"d8572e28a1c21018ead8b4a089ba4027"
   "/bookmarks/2007/12/www-badscience-net-p-593":
     build_path: bookmarks/2007/12/www-badscience-net-p-593.html
-    etag: W/"8b1523a96dd247a5082838319c8a036d"
+    etag: W/"fff4ad900b12a03dd7d3cfc36d20bf1d"
   "/bookmarks/2007/12/www-10zenmonkeys-com-2007-12-25-miracles":
     build_path: bookmarks/2007/12/www-10zenmonkeys-com-2007-12-25-miracles.html
     etag: W/"6763b7862530c5af283b94f90fb40166"
@@ -17813,7 +17816,7 @@ paths:
     etag: W/"91395c6d97d8de21593f3bcdde9f22c0"
   "/bookmarks/2007/09/www-w3-org-tr-rec-css2-selector-html-q1":
     build_path: bookmarks/2007/09/www-w3-org-tr-rec-css2-selector-html-q1.html
-    etag: W/"7a5f63d88e1966545a5ee8efbdc08b7c"
+    etag: W/"e73282568f25898eb01e63bb8b5cf221"
   "/bookmarks/2007/08/www-college-ucla-edu-personnel-jobdesc":
     build_path: bookmarks/2007/08/www-college-ucla-edu-personnel-jobdesc.html
     etag: W/"72805dc506c4f9cf40a55257429938e4"
@@ -18002,7 +18005,7 @@ paths:
     etag: W/"f024792256f8f7a4e53e69f2a50fbfb7"
   "/bookmarks/2007/03/webtypography-net-sxsw2007":
     build_path: bookmarks/2007/03/webtypography-net-sxsw2007.html
-    etag: W/"949281ee2990857629090b676b86572c"
+    etag: W/"05b18e33106f00953dbacf1594211efe"
   "/bookmarks/2007/03/raygunrobot-com-archives-on-democracy-player-whats-in-a-name":
     build_path: bookmarks/2007/03/raygunrobot-com-archives-on-democracy-player-whats-in-a-name.html
     etag: W/"b1f9c49a940270808796428326cbed2f"
@@ -18125,7 +18128,7 @@ paths:
     etag: W/"200730fd14c60c2c4e181ecae227d828"
   "/bookmarks/2007/01/www-noenemies-com-archives-241":
     build_path: bookmarks/2007/01/www-noenemies-com-archives-241.html
-    etag: W/"954ce849f9be3d9d9c7a1ef8a23fbe8b"
+    etag: W/"00049739a30c42d17a54df8ac0a4c0aa"
   "/bookmarks/2007/01/www-netbusinessblog-com-2007-01-09-building-a-niche-minisite":
     build_path: bookmarks/2007/01/www-netbusinessblog-com-2007-01-09-building-a-niche-minisite.html
     etag: W/"052fefc232426f85f90b19a1ecd41e6a"
@@ -18167,7 +18170,7 @@ paths:
     etag: W/"761c3be942ecbce44428c403047ea168"
   "/bookmarks/2006/11/www-smashingmagazine-com-2006-11-11-css-based-forms-modern-solutions":
     build_path: bookmarks/2006/11/www-smashingmagazine-com-2006-11-11-css-based-forms-modern-solutions.html
-    etag: W/"3145e47f3cc484a2b48d18655dccc970"
+    etag: W/"9db0938f323fb5e39309cd66ad92393e"
   "/bookmarks/2006/11/www-psconclave-com-wiki-main-page":
     build_path: bookmarks/2006/11/www-psconclave-com-wiki-main-page.html
     etag: W/"1abd3e6f1bd6762eaf81afd6f2234151"
@@ -18176,7 +18179,7 @@ paths:
     etag: W/"a78db78fe1e07097e6118d6be3bc38d2"
   "/bookmarks/2006/11/www-markboulton-co-uk-journal-comments-five-simple-steps-to-better-typography":
     build_path: bookmarks/2006/11/www-markboulton-co-uk-journal-comments-five-simple-steps-to-better-typography.html
-    etag: W/"737c4fc389879de990d9b5bca846ad03"
+    etag: W/"6ad08d163925972c3c020022f3c26663"
   "/bookmarks/2006/11/particletree-com-notebook-a-guide-to-email-roundup":
     build_path: bookmarks/2006/11/particletree-com-notebook-a-guide-to-email-roundup.html
     etag: W/"5e7755b556dd4d25f91b4bf0c85a8001"
@@ -18317,7 +18320,7 @@ paths:
     etag: W/"dc76635a19426d78bd6416c43d126af5"
   "/bookmarks/2006/07/www-fadingred-org-senuti-download":
     build_path: bookmarks/2006/07/www-fadingred-org-senuti-download.html
-    etag: W/"9ebe86876036f7f7f8c73c5d67e9df43"
+    etag: W/"f75abf4646d52cc85da0a4b68dc4f664"
   "/bookmarks/2006/06/www-kenstone-net-fcp-homepage-tutorial-reviews-html":
     build_path: bookmarks/2006/06/www-kenstone-net-fcp-homepage-tutorial-reviews-html.html
     etag: W/"d7356c5411a6a2f2e20e4976f2f162c2"
@@ -18353,7 +18356,7 @@ paths:
     etag: W/"36661057fae8d672362ec3732252c8ce"
   "/bookmarks/2006/04/21stcenturylit-com-category-lit-radio-podcast":
     build_path: bookmarks/2006/04/21stcenturylit-com-category-lit-radio-podcast.html
-    etag: W/"d9753d1ad9601aa740865503ece14dd3"
+    etag: W/"1fdbedc23cf2641057a36d9d9e38e49f"
   "/bookmarks/2006/04/www-easyrgb-com-harmonies-php":
     build_path: bookmarks/2006/04/www-easyrgb-com-harmonies-php.html
     etag: W/"a73a3b07ef147b1ec8b25c16c72774de"
@@ -18473,7 +18476,7 @@ paths:
     etag: W/"aca940f59ee4bac3314dfe8313ca2a20"
   "/bookmarks/2005/12/www-developersdigest-org-wiki-index-php-intro-to-css":
     build_path: bookmarks/2005/12/www-developersdigest-org-wiki-index-php-intro-to-css.html
-    etag: W/"5206a8e3d060dca8e910517c0e73d4a6"
+    etag: W/"c38c1befbe78af960c2d107cea253b42"
   "/bookmarks/2005/12/typographi-com":
     build_path: bookmarks/2005/12/typographi-com.html
     etag: W/"aca282e9a18529f275ec374ed8dd4e0c"
@@ -18551,7 +18554,7 @@ paths:
     etag: W/"6f8b11e8865ab946345190408ec5f83a"
   "/bookmarks/2005/08/developers-slashdot-org-developers-05-08-15-0051234-shtml-tid-95-tid-8":
     build_path: bookmarks/2005/08/developers-slashdot-org-developers-05-08-15-0051234-shtml-tid-95-tid-8.html
-    etag: W/"77dd3b633f5f7cfcad841466b8dab52b"
+    etag: W/"144ac287fdcfe09286deaa91cce6a692"
   "/bookmarks/2005/08/www-mini-minty-com-index-html":
     build_path: bookmarks/2005/08/www-mini-minty-com-index-html.html
     etag: W/"29e7b9ea497a23e8461627f494042d82"
@@ -18566,7 +18569,7 @@ paths:
     etag: W/"2564b17de29c143efbafbb9231c7ffa1"
   "/bookmarks/2005/07/www-krages-com-phoright-htm":
     build_path: bookmarks/2005/07/www-krages-com-phoright-htm.html
-    etag: W/"4ef57dfcb6585181dc1b11f139fbf24d"
+    etag: W/"9df2ae28c939a1c891fadb67f66919a6"
   "/bookmarks/2005/07/overheardintheuk-com":
     build_path: bookmarks/2005/07/overheardintheuk-com.html
     etag: W/"1a5fb8cfecfa5129a28ceb0fd2ed557b"
@@ -18695,7 +18698,7 @@ paths:
     etag: W/"19e9d46dbd00117bf0fbfa12be042f27"
   "/bookmarks/2005/04/www-pixies-ca-archives-2005-03-05-active-css-navigation-bar-formatting":
     build_path: bookmarks/2005/04/www-pixies-ca-archives-2005-03-05-active-css-navigation-bar-formatting.html
-    etag: W/"d231ef2399e676a29f96f8ed41c7fdd3"
+    etag: W/"98500fbef5f11d8b41b757060ac3bd5e"
   "/bookmarks/2005/04/tracker-piratbyran-org-frame-html":
     build_path: bookmarks/2005/04/tracker-piratbyran-org-frame-html.html
     etag: W/"bb91840cd4b6b5eb3e04cd0c80c22abf"
@@ -18716,7 +18719,7 @@ paths:
     etag: W/"248d6634eb827dd98f46880719d110be"
   "/bookmarks/2005/04/www-bbc-co-uk-radio4-hitchhikers-game-nolan-shtml":
     build_path: bookmarks/2005/04/www-bbc-co-uk-radio4-hitchhikers-game-nolan-shtml.html
-    etag: W/"eeb44d8b8ee9a09da8842e848077c0e1"
+    etag: W/"c5a1e539fe18a8c3bc8402dfcdd6da0d"
   "/bookmarks/2005/04/blog-atomicworkshop-org":
     build_path: bookmarks/2005/04/blog-atomicworkshop-org.html
     etag: W/"b83087e0829255096dfdd1cc7a769bcd"
